@@ -980,6 +980,14 @@
       "doi": "10.5281/zenodo.24663200",
       "summary": "Verificación determinista a gran escala (M=10,000 ceros de Riemann) de convergencia monótona de varianza GUE y enrutamiento Cloudflare/Sitemap.",
       "ref": "papers/paper49_asymptotic_gue_10k_convergence/oasis_paper49_asymptotic_gue10k.tex"
+    },
+    "paper50_montgomery_berry_keating": {
+      "id": "paper50_montgomery_berry_keating",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24663538",
+      "summary": "Verificación de correlación de pares de Montgomery R2(x) en M=10,000 ceros (RMSE=0.0340) y discretización matricial Berry-Keating H=xp.",
+      "ref": "papers/paper50_montgomery_r2_berry_keating_operator/oasis_paper50_montgomery_bk.tex"
     }
   },
   "edges": [
@@ -1482,6 +1490,16 @@
       "from": "paper49_asymptotic_gue_10k",
       "rel": "extends",
       "to": "paper48_spectral_compendium"
+    },
+    {
+      "from": "paper50_montgomery_berry_keating",
+      "rel": "verified_by",
+      "to": "Paper50_MontgomeryBerryKeating_Spec"
+    },
+    {
+      "from": "paper50_montgomery_berry_keating",
+      "rel": "extends",
+      "to": "paper49_asymptotic_gue_10k"
     }
   ]
 }

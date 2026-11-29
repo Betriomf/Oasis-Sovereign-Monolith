@@ -61,6 +61,7 @@ CANONICAL_DOIS = {
     "Paper 47: Arithmetic–Spectral Discreteness Duality, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657855",
     "Paper 48: Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros (Papers 42, 43, 47, CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657943",
     "Paper 49: Large-Scale Deterministic Verification of Monotonic GUE Spacing-Variance Convergence Across M=10,000 Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24663200",
+    "Paper 50: Deterministic Verification of Montgomery Pair Correlation R2(x) Across M=10,000 Zeros and Finite Matrix Discretization of the Berry–Keating Operator (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24663538",
     "Paper 35: ATP-Driven Iterative Annealing and Kinetic Trap Rescue in High-Contact-Order Protein Folding (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24595638",
 }
 

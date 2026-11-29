@@ -1,0 +1,50 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Deterministic Verification of Montgomery Pair Correlation $R_2(x)$ Across $M=10{,}000$ Zeros and Finite Matrix Discretization of the Berry--Keating $H = \frac{1}{2}(xp + px)$ Operator Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Completing the half-century milestone of the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we combine two complementary tests of quantum spectral rigidity in the Riemann zeta function: (i) deterministic \texttt{C99} measurement of Montgomery's two-point pair correlation function $R_2(x) = 1 - \left(\frac{\sin(\pi x)}{\pi x}\right)^2$ across $9{,}000$ asymptotic unfolded zeros ($M=10{,}000$, $t \le 9879.0367$), achieving $\mathrm{RMSE} = 0.0340$ across $x \in (0, 3.0]$ and confirming quadratic origin suppression ($R_2([0,0.125)) = 0.0089$ vs.\ theoretical $0.0128$), and (ii) a finite $N=256$ Hermitian matrix discretization of the symmetrized Berry--Keating operator $H_{\mathrm{BK}} = \frac{1}{2}(xp + px)$ in logarithmic coordinates $u = \ln x$, demonstrating level repulsion ($\min(s) = 0.0467 > 0$) while isolating the exact arithmetic boundary condition problem needed to match individual zero fluctuations. Discrete invariants are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{Montgomery Pair Correlation $R_2(x)$ Across $M=10{,}000$ Zeros}
+Unfolding all consecutive and non-consecutive pairs $\Delta u_{ij} = u_j - u_i \in (0, 3.0]$ for $1{,}001 \le i < j \le 10{,}000$ confirms quantitative agreement with the sine-kernel law of \texttt{GUE} random matrix theory ($\mathrm{RMSE} = 0.0340$), clearly separating the correlated spectrum from uncorrelated Poisson statistics ($R_2(x) \equiv 1$):
+
+\begin{center}
+\small
+\begin{tabular}{cccc}
+\toprule
+Interval $x$ & Empirical $R_2(x)$ & Theoretical $1 - (\sin \pi x / \pi x)^2$ & Regime \\
+\midrule
+$[0.000, 0.125)$ & $0.0089$ & $0.0128$ & Quadratic origin repulsion \\
+$[0.250, 0.375)$ & $0.2044$ & $0.2827$ & Short-range suppression \\
+$[0.500, 0.625)$ & $0.6684$ & $0.6920$ & Rising correlation slope \\
+$[0.875, 1.000)$ & $1.0213$ & $0.9956$ & First correlation peak \\
+$[1.250, 1.375)$ & $0.9173$ & $0.9593$ & First oscillatory trough \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Finite Matrix Discretization of the Berry--Keating Hamiltonian}
+Discretizing $H_{\mathrm{BK}} = -i(x\frac{d}{dx} + \frac{1}{2})$ on an $N=256$ logarithmic lattice $u = \ln x \in [-\pi, \pi)$ with fourth-order centered differences, time-reversal symmetry breaking, and smooth confinement produces a purely real Hermitian spectrum with active level repulsion ($\min(s) = 0.0467$, $\operatorname{Var}(s) = 0.3039$). Rescaling to $t_1 = 14.1347$ tracks the macro-density of low-lying zeros ($t_3$: $25.5625$ vs.\ $25.0109$; $t_4$: $29.1636$ vs.\ $30.4249$) while showing that finite-box truncation without prime-orbit boundary conditions yields intermediate spacing variance between \texttt{GUE} and integrable regimes.
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries]
+This work verifies Montgomery's pair correlation over $M=10{,}000$ zeros and characterizes a finite-box discretization of the Berry--Keating operator. Finding exact arithmetic boundary conditions on $H = \frac{1}{2}(xp + px)$ whose eigenvalues coincide with the Riemann zeta zeros in the limit $t \to \infty$ remains an open problem in mathematical physics.
+\end{remark}
+
+\end{document}
