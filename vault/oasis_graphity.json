@@ -1012,6 +1012,14 @@
       "doi": "10.5281/zenodo.24664256",
       "summary": "Reducción del 81.2% en fluctuaciones de mesetas proteostáticas bajo repulsión cuántica GUE frente a ruido térmico de Poisson.",
       "ref": "papers/paper53_gue_vs_thermal_proteostatic_plateaus/oasis_paper53_gue_proteostasis.tex"
+    },
+    "paper54_master_compendium": {
+      "id": "paper54_master_compendium",
+      "type": "compendium",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24664544",
+      "summary": "Compendio Maestro OVRP cerrando el ciclo espectral-biofísico (Papers 42, 43, 47, 48, 49, 50, 51, 52 y 53).",
+      "ref": "papers/paper54_spectral_biophysical_master_compendium/oasis_paper54_master_compendium.tex"
     }
   },
   "edges": [
@@ -1559,6 +1567,41 @@
       "from": "paper53_gue_proteostasis",
       "rel": "bridges",
       "to": "paper52_p53_clinical_triage"
+    },
+    {
+      "from": "paper54_master_compendium",
+      "rel": "compiles",
+      "to": "paper48_spectral_compendium"
+    },
+    {
+      "from": "paper54_master_compendium",
+      "rel": "compiles",
+      "to": "paper49_asymptotic_gue_10k"
+    },
+    {
+      "from": "paper54_master_compendium",
+      "rel": "compiles",
+      "to": "paper50_montgomery_berry_keating"
+    },
+    {
+      "from": "paper54_master_compendium",
+      "rel": "compiles",
+      "to": "paper51_multi_decade_weil"
+    },
+    {
+      "from": "paper54_master_compendium",
+      "rel": "compiles",
+      "to": "paper52_p53_clinical_triage"
+    },
+    {
+      "from": "paper54_master_compendium",
+      "rel": "compiles",
+      "to": "paper53_gue_proteostasis"
+    },
+    {
+      "from": "paper54_master_compendium",
+      "rel": "verified_by",
+      "to": "Paper54_MasterCompendium_Spec"
     }
   ]
 }

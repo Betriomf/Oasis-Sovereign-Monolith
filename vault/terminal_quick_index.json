@@ -1,6 +1,6 @@
 {
-  "graphity_nodes": 156,
-  "graphity_edges": 109,
+  "graphity_nodes": 157,
+  "graphity_edges": 116,
   "papers_count": 50,
   "papers": [
     {
@@ -607,10 +607,10 @@
     "Campos, Celosías, Constantes y Fronteras Abiertas": 20,
     "Q-OS, Sistemas Cuánticos y Ruido/Entropía": 6,
     "OVRP, Verificación Formal y Auditoría": 24,
-    "Teoría de Números, Primos y Hipótesis de Riemann": 7,
+    "Teoría de Números, Primos y Hipótesis de Riemann": 8,
     "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2
   },
-  "zenodo_total_records": 118,
-  "zenodo_published": 117,
+  "zenodo_total_records": 119,
+  "zenodo_published": 118,
   "zenodo_drafts": 1
 }
