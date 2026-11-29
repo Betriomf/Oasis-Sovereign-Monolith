@@ -325,6 +325,12 @@
       "instruction": "Resume la fuente verificada: Paper 52 Clinical TP53 Hotspot Proteostatic Triage DOI Zenodo (CC-BY-SA-4.0)",
       "output": "Triaje clínico proteostático de mutaciones hotspot TP53 (R175H, R248Q, R273H, R249S, G245S, R282W) (DOI: 10.5281/zenodo.24663900).",
       "source": "https://doi.org/10.5281/zenodo.24663900"
+    },
+    {
+      "id": "ref_54",
+      "instruction": "Resume la fuente verificada: Paper 53 GUE vs Thermal Noise in Proteostasis DOI Zenodo (CC-BY-SA-4.0)",
+      "output": "Reducción del 81.2% en fluctuaciones de mesetas proteostáticas bajo repulsión cuántica GUE frente a ruido térmico (DOI: 10.5281/zenodo.24664256).",
+      "source": "https://doi.org/10.5281/zenodo.24664256"
     }
   ]
 }

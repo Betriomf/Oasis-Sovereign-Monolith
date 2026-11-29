@@ -57,6 +57,7 @@ CANONICAL_DOIS = {
     "Paper 40: Thermodynamic Destabilization (ΔΔG) in p53 Core Variants and Discrete Chaperone Energetic Budgets (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24605051",
     "Paper 41: Closed-Form Energetic-Proteostatic Stability Thresholds in p53 Variants and Synthesis (Papers 37–41, CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24605536",
     "Paper 52: Discrete Chaperone Energetic Triage of Clinical TP53 Hotspot Variants (R175H, R248Q, R273H, R249S, G245S, R282W) (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24663900",
+    "Paper 53: Suppression of Proteostatic Stress-Plateau Fluctuations Under GUE Quantum Level Repulsion Versus Uncorrelated Thermal Poisson Noise (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24664256",
     "Paper 42: Finite Spectral Verification of Weil Explicit Duality and GUE Level Repulsion in Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24655553",
     "Paper 43: The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657121",
     "Paper 47: Arithmetic–Spectral Discreteness Duality, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657855",

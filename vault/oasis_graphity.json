@@ -1004,6 +1004,14 @@
       "doi": "10.5281/zenodo.24663900",
       "summary": "Triaje clínico proteostático de mutaciones hotspot TP53 (R175H, R248Q, R273H, R249S, G245S, R282W) bajo presupuestos discretos de ATP.",
       "ref": "papers/paper52_p53_clinical_hotspot_triage/oasis_paper52_p53_clinical_triage.tex"
+    },
+    "paper53_gue_proteostasis": {
+      "id": "paper53_gue_proteostasis",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24664256",
+      "summary": "Reducción del 81.2% en fluctuaciones de mesetas proteostáticas bajo repulsión cuántica GUE frente a ruido térmico de Poisson.",
+      "ref": "papers/paper53_gue_vs_thermal_proteostatic_plateaus/oasis_paper53_gue_proteostasis.tex"
     }
   },
   "edges": [
@@ -1536,6 +1544,21 @@
       "from": "paper52_p53_clinical_triage",
       "rel": "extends",
       "to": "paper41_p53_analytic_thresholds"
+    },
+    {
+      "from": "paper53_gue_proteostasis",
+      "rel": "verified_by",
+      "to": "Paper53_GUEProteostaticStability_Spec"
+    },
+    {
+      "from": "paper53_gue_proteostasis",
+      "rel": "bridges",
+      "to": "paper50_montgomery_berry_keating"
+    },
+    {
+      "from": "paper53_gue_proteostasis",
+      "rel": "bridges",
+      "to": "paper52_p53_clinical_triage"
     }
   ]
 }
