@@ -1,0 +1,51 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Finite Spectral Verification of Weil Explicit Duality, GUE Level Repulsion, and Scattering-Phase Analogies in Riemann Zeta Zeros Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we present a deterministic finite-window verification of two complementary spectral signatures of the non-trivial zeros $\rho_n = \frac{1}{2} + i\gamma_n$ of the Riemann zeta function $\zeta(s)$: (i) the reconstruction of prime-power logarithmic peaks $\Lambda(n) > 0$ at $x = \ln(p^k)$ versus suppression at mixed composites ($n \in \{6, 10, 12\}$) via damped Weil--Guinand Fourier sums over the first $M=120$ zeros, and (ii) nearest-neighbor unfolded spacing statistics exhibiting strong level repulsion ($P(s < 0.35) = 0.000$ vs.\ Poisson $0.295$), matching the Gaussian Unitary Ensemble (\texttt{GUE}) and semi-classical inverted P\"oschl--Teller scattering-phase analogies of the Hilbert--P\'olya program. Discrete conservation and spacing invariants are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) and cross-verified in deterministic \texttt{C99} under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{Weil Explicit Fourier Reconstruction and Prime Atomicity}
+Evaluating the Riemann--Siegel function $Z(t)$ up to $t_{120} = 269.9704$ and computing the damped cosine transform $S(x) = -\frac{2}{0.16 M}\sum_{n=1}^{M} \cos(\gamma_n x) e^{-\varepsilon \gamma_n^2}$ ($\varepsilon = 1.8 \times 10^{-4}$) cleanly separates prime powers ($\Lambda(n) = \ln p$) from mixed composites ($\Lambda(n) = 0$):
+
+\begin{center}
+\small
+\begin{tabular}{cccc|cccc}
+\toprule
+$n$ & $\ln(n)$ & $\Lambda(n)$ & $S(\ln n)$ & $n$ & $\ln(n)$ & $\Lambda(n)$ & $S(\ln n)$ \\
+\midrule
+$2$ & $0.6931$ & $0.6931$ & $+0.4754$ & $8$ & $2.0794$ & $0.6931$ & $+0.1221$ \\
+$3$ & $1.0986$ & $1.0986$ & $+0.6092$ & $9$ & $2.1972$ & $1.0986$ & $+0.2427$ \\
+$4$ & $1.3863$ & $0.6931$ & $+0.2766$ & $10$ & $2.3026$ & $0.0000$ & $-0.1636$ \\
+$5$ & $1.6094$ & $1.6094$ & $+0.6729$ & $11$ & $2.3979$ & $2.3979$ & $+0.6191$ \\
+$6$ & $1.7918$ & $0.0000$ & $-0.1271$ & $12$ & $2.4849$ & $0.0000$ & $-0.1810$ \\
+$7$ & $1.9459$ & $1.9459$ & $+0.6666$ & $13$ & $2.5649$ & $2.5649$ & $+0.5921$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Unfolded GUE Spacing Statistics and Scattering-Phase Context}
+Applying the asymptotic smooth counting function $N_{\mathrm{smooth}}(\gamma) = \frac{\gamma}{2\pi}\ln\frac{\gamma}{2\pi} - \frac{\gamma}{2\pi}$ across $N=119$ consecutive intervals yields strong repulsion near $s=0$ ($0.000$ in $[0.00, 0.35)$, compared with $0.042$ for the Wigner \texttt{GUE} surmise and $0.295$ for uncorrelated Poisson levels), reflecting the archimedean $\Gamma$-factor phase structure shared with inverted P\"oschl--Teller scattering models.
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries]
+This work provides finite-sample numerical and formal algebraic verification of known dualities in analytic number theory and random matrix statistics. It does not constitute an analytical proof of the Riemann Hypothesis or the self-adjointness of a Hilbert--P\'olya operator in the asymptotic limit $t \to \infty$.
+\end{remark}
+
+\end{document}

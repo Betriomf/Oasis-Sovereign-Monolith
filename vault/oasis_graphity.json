@@ -940,6 +940,14 @@
       "doi": "10.5281/zenodo.24605536",
       "summary": "Derivación analítica cerrada del umbral crítico ΔΔG_crit^(N) y síntesis de proteostasis (Papers 37-41).",
       "ref": "papers/paper41_p53_analytic_stability_threshold/oasis_paper41_p53_analytic_threshold.tex"
+    },
+    "paper42_weil_gue_duality": {
+      "id": "paper42_weil_gue_duality",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24655553",
+      "summary": "Verificación espectral finita de dualidad de Weil, repulsión GUE y analogías Pöschl-Teller en ceros de Riemann.",
+      "ref": "papers/paper42_riemann_weil_gue_duality/oasis_paper42_weil_gue_duality.tex"
     }
   },
   "edges": [
@@ -1372,6 +1380,16 @@
       "from": "paper41_p53_analytic_threshold",
       "rel": "compiles",
       "to": "paper40_p53_energetic_stability"
+    },
+    {
+      "from": "paper42_weil_gue_duality",
+      "rel": "verified_by",
+      "to": "Paper42_WeilGUE_Spec"
+    },
+    {
+      "from": "paper42_weil_gue_duality",
+      "rel": "extends",
+      "to": "paper_rh_audit"
     }
   ]
 }
