@@ -1,0 +1,47 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros: Weil Explicit Duality, the $\ln(10)$ Informational Horizon, and Hilbert--P\'olya Level Repulsion (Papers 42, 43, and 47)}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present an integrated synthesis of the Oasis spectral verification triad under the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), unifying \texttt{Paper~42} (\texttt{DOI: 10.5281/zenodo.24655553}), \texttt{Paper~43} (\texttt{DOI: 10.5281/zenodo.24657121}), and \texttt{Paper~47} (\texttt{DOI: 10.5281/zenodo.24657855}). Across a deterministic sample of $M=120$ non-trivial zeros of the Riemann zeta function ($t_1 = 14.1372$ to $t_{120} = 269.9704$), the framework connects three verified layers: (i) damped Weil--Guinand Fourier reconstruction of prime-power logarithmic peaks $\Lambda(p^k) = \ln p$, (ii) confinement of the first arithmetic decade $[2,10]$ beneath the dimensionless informational entropy ceiling $X_{\max} = \ln(10) \approx 2.302585$ (net primary spectral weight $+3.0655$ vs.\ $-0.2907$ on mixed composites), and (iii) the dual separation between arithmetic prime frequencies ($\omega_p = \ln p$) and chaotic quantum eigenvalues ($\min(s)_{\mathrm{GUE}} = 0.3859$, $\operatorname{Var}(s)_{\mathrm{GUE}} = 0.1241$) contrasted against an integrable bound P\"oschl--Teller well ($\min(s)_{\mathrm{PT}} = 0.0328$, $\operatorname{Var}(s)_{\mathrm{PT}} = 0.3171$). All discrete invariants are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) and cross-validated in \texttt{C99} under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{Architectural Synthesis of Papers 42, 43, and 47}
+\begin{center}
+\small
+\begin{tabular}{llll}
+\toprule
+Work & Zenodo DOI & Core Domain & Sealed Invariant / Metric \\
+\midrule
+\texttt{Paper 42} & \texttt{10.5281/zenodo.24655553} & Weil Fourier Duality \& \texttt{GUE} & $P(s < 0.35) = 0.000$ ($M=120$) \\
+\texttt{Paper 43} & \texttt{10.5281/zenodo.24657121} & $\ln(10)$ Informational Horizon & $\sum_{p^k \le 10} S_{\mathrm{Weil}} = +3.0655$ \\
+\texttt{Paper 47} & \texttt{10.5281/zenodo.24657855} & Hilbert--P\'olya Dual Rigidity & $\operatorname{Var}_{\mathrm{GUE}} = 0.1241 < 0.3171$ \\
+\texttt{Paper 48} & Master Compendium & Unified Spectral Triad & Combined rigidity margin $\ge 2$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Unified Deterministic Verification and Open Boundaries}
+A single deterministic \texttt{C99} probe reproduces both the $\ln(10)$ decade separation ($+3.0655$ on prime powers vs.\ $-0.2907$ on $\{6,10\}$) and the level-repulsion gap between the unfolded Riemann zeros and the integrable bound P\"oschl--Teller spectrum, while \texttt{Lean~4.36.0} certifies the discrete decade balance and combined rigidity inequalities without custom axioms.
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries]
+This compendium consolidates finite-sample numerical and formal algebraic verifications across $M=120$ non-trivial zeros. It does not claim an analytical proof of the Riemann Hypothesis, a closed-form self-adjoint Hilbert--P\'olya operator, or asymptotic convergence as $t \to \infty$.
+\end{remark}
+
+\end{document}

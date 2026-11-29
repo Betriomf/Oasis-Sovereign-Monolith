@@ -59,6 +59,7 @@ CANONICAL_DOIS = {
     "Paper 42: Finite Spectral Verification of Weil Explicit Duality and GUE Level Repulsion in Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24655553",
     "Paper 43: The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657121",
     "Paper 47: Arithmetic–Spectral Discreteness Duality, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657855",
+    "Paper 48: Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros (Papers 42, 43, 47, CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657943",
     "Paper 35: ATP-Driven Iterative Annealing and Kinetic Trap Rescue in High-Contact-Order Protein Folding (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24595638",
 }
 

@@ -964,6 +964,14 @@
       "doi": "10.5281/zenodo.24657855",
       "summary": "Dualidad discreta aritmético-espectral (primos vs. autovalores Hilbert-Pólya, repulsión GUE y dispersión Pöschl-Teller).",
       "ref": "papers/paper47_hilbert_polya_arithmetic_spectral_duality/oasis_paper47_hilbert_polya_duality.tex"
+    },
+    "paper48_spectral_compendium": {
+      "id": "paper48_spectral_compendium",
+      "type": "compendium",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24657943",
+      "summary": "Compendio maestro OVRP integrando los Papers 42, 43 y 47 (dualidad Weil, horizonte ln(10) y rigidez GUE/Hilbert-Pólya).",
+      "ref": "papers/paper48_spectral_series_master_compendium/oasis_paper48_spectral_compendium.tex"
     }
   },
   "edges": [
@@ -1436,6 +1444,26 @@
       "from": "paper47_hilbert_polya_duality",
       "rel": "extends",
       "to": "paper43_ln10_zeta_potential"
+    },
+    {
+      "from": "paper48_spectral_compendium",
+      "rel": "verified_by",
+      "to": "Paper48_SpectralCompendium_Spec"
+    },
+    {
+      "from": "paper48_spectral_compendium",
+      "rel": "compiles",
+      "to": "paper42_weil_gue_duality"
+    },
+    {
+      "from": "paper48_spectral_compendium",
+      "rel": "compiles",
+      "to": "paper43_ln10_zeta_potential"
+    },
+    {
+      "from": "paper48_spectral_compendium",
+      "rel": "compiles",
+      "to": "paper47_hilbert_polya_duality"
     }
   ]
 }
