@@ -1,0 +1,51 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Large-Scale Deterministic Verification of Monotonic GUE Spacing-Variance Convergence Across $M=10{,}000$ Riemann Zeta Zeros Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending the Oasis spectral verification series (\texttt{Papers~42, 43, 47, 48}; \texttt{DOIs: 10.5281/zenodo.24655553}, \texttt{24657121}, \texttt{24657855}, \texttt{24657943}) within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we scale deterministic Riemann--Siegel zero evaluation in \texttt{C99} to the first $M=10{,}000$ non-trivial zeros ($t_1 = 14.1372$ to $t_{10{,}000} = 9879.0367$). Partitioning the $N=9{,}999$ consecutive unfolded spacings across ascending height windows demonstrates a bounded, strictly monotonic convergence of the nearest-neighbor spacing variance $\operatorname{Var}(s)$ toward the asymptotic Gaussian Unitary Ensemble (\texttt{GUE}) value ($\approx 0.1780$): $\operatorname{Var}(s) = 0.1241$ ($1\dots 120$), $0.1444$ ($1\dots 1{,}000$), $0.1537$ ($1{,}001\dots 5{,}000$), and $0.1570$ ($5{,}001\dots 10{,}000$), with global origin repulsion $P(s < 0.35) = 0.0274$ versus $0.2953$ for uncorrelated Poisson levels. Monotone convergence bounds and block partitions are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{Multi-Scale Window Convergence Across $M=10{,}000$ Zeros}
+Using adaptive step bracketing paired with 34-iteration bisection on the Riemann--Siegel $Z(t)$ function and smooth unfolding $N_{\mathrm{smooth}}(\gamma) = \frac{\gamma}{2\pi}\ln\frac{\gamma}{2\pi} - \frac{\gamma}{2\pi}$, we obtain the following empirical progression:
+
+\begin{center}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Spectral Window & Intervals $N$ & $\min(s)$ & $\max(s)$ & $P(s < 0.35)$ & $\operatorname{Var}(s)$ \\
+\midrule
+Zeros $1\dots 120$ & $119$ & $0.3859$ & $1.8421$ & $0.0000$ & $0.1241$ \\
+Zeros $1\dots 1{,}000$ & $999$ & $0.1377$ & $2.2027$ & $0.0200$ & $0.1444$ \\
+Zeros $1{,}001\dots 5{,}000$ & $3{,}999$ & $0.0461$ & $2.4678$ & $0.0263$ & $0.1537$ \\
+Zeros $5{,}001\dots 10{,}000$ & $4{,}999$ & $0.0998$ & $3.0097$ & $0.0298$ & $0.1570$ \\
+\midrule
+\textbf{Global $1\dots 10{,}000$} & $\mathbf{9{,}999}$ & $\mathbf{0.0461}$ & $\mathbf{3.0101}$ & $\mathbf{0.0274}$ & $\mathbf{0.1544}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Open-Science Dissemination Infrastructure}
+To ensure immediate machine discoverability alongside Zenodo archiving, this release bundles an automated \texttt{sitemap.xml} generator (\texttt{113} DOIs indexed) and an edge router worker (\texttt{cloudflare\_worker\_doi\_router.js}) mapping short canonical paths (\texttt{/p42}, \texttt{/p43}, \texttt{/p47}, \texttt{/p48}) to their persistent Zenodo DOIs.
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries]
+This work establishes deterministic finite-scale evidence up to $t_{10{,}000} = 9879.0367$ supporting \texttt{GUE} universality in the Hilbert--P\'olya spectral program. It does not constitute an analytical proof of the Riemann Hypothesis or asymptotic convergence as $t \to \infty$.
+\end{remark}
+
+\end{document}

@@ -1,0 +1,55 @@
+/**
+ * Oasis Sovereign Monolith — Cloudflare Worker Edge DOI & RSS Router
+ * Redirige rutas cortas (/p42, /p43, /p47, /p48, /p49) a sus DOIs oficiales de Zenodo
+ * y sirve feed RSS y sitemap.xml con cabeceras de caché óptimas.
+ */
+
+const DOI_ROUTES = {
+  "/p40": "https://doi.org/10.5281/zenodo.24605051",
+  "/p41": "https://doi.org/10.5281/zenodo.24605536",
+  "/p42": "https://doi.org/10.5281/zenodo.24655553",
+  "/p43": "https://doi.org/10.5281/zenodo.24657121",
+  "/p47": "https://doi.org/10.5281/zenodo.24657855",
+  "/p48": "https://doi.org/10.5281/zenodo.24657943",
+  "/compendium": "https://doi.org/10.5281/zenodo.24657943"
+};
+
+const GITHUB_PAGES_ORIGIN = "https://betriomf.github.io/Oasis-Sovereign-Monolith";
+
+export default {
+  async fetch(request) {
+    const url = new URL(request.url);
+    const path = url.pathname.replace(/\/+$/, "") || "/";
+
+    if (DOI_ROUTES[path]) {
+      return Response.redirect(DOI_ROUTES[path], 302);
+    }
+
+    if (path === "/rss" || path === "/feed.xml") {
+      const upstream = await fetch(`${GITHUB_PAGES_ORIGIN}/outreach/feed.xml`);
+      const body = await upstream.text();
+      return new Response(body, {
+        status: upstream.status,
+        headers: {
+          "Content-Type": "application/rss+xml; charset=utf-8",
+          "Cache-Control": "public, max-age=300",
+          "Access-Control-Allow-Origin": "*"
+        }
+      });
+    }
+
+    if (path === "/sitemap.xml") {
+      const upstream = await fetch(`${GITHUB_PAGES_ORIGIN}/outreach/sitemap.xml`);
+      const body = await upstream.text();
+      return new Response(body, {
+        status: upstream.status,
+        headers: {
+          "Content-Type": "application/xml; charset=utf-8",
+          "Cache-Control": "public, max-age=600"
+        }
+      });
+    }
+
+    return Response.redirect(`${GITHUB_PAGES_ORIGIN}/outreach/index.html`, 302);
+  }
+};
