@@ -129,7 +129,7 @@ echo "ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY."
 <!-- OASIS_THEMATIC_INDEX_START -->
 ## Índice Temático por Áreas de Investigación (Catálogo Zenodo)
 
-Navegación estructurada de los **116 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
+Navegación estructurada de los **117 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
 
 ### Teoría de Números, Primos e Hipótesis de Riemann (17 publicaciones)
 
@@ -151,8 +151,9 @@ Navegación estructurada de los **116 DOIs** publicados bajo licencias abiertas 
 - **[2026-03-30]** MASTER PAPER: Information Orthogonality and Fibonacci Swarms in Riemann Hypothesis (`AGPL-3.0-OR-LATER`) — https://doi.org/10.5281/zenodo.19335057
 - **[2026-03-30]** MASTER PAPER: Information Orthogonality and the Riemann Hypothesis (`AGPL-3.0-OR-LATER`) — https://doi.org/10.5281/zenodo.19335032
 
-### Biofísica, Plegamiento Proteico y Proteostasis (p53) (10 publicaciones)
+### Biofísica, Plegamiento Proteico y Proteostasis (p53) (11 publicaciones)
 
+- **[2026-11-29]** Discrete Chaperone Energetic Triage of Clinical TP53 Hotspot Variants (R175H, R248Q, R273H, R249S, G245S, R282W) Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24663900
 - **[2026-11-27]** Closed-Form Energetic-Proteostatic Stability Thresholds in p53 Variants and Integrated Synthesis of Crowding and Amyloid Regimes (Papers 37–41) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24605536
 - **[2026-11-27]** Thermodynamic Destabilization (ΔΔG) in p53 Core Variants and Discrete Chaperone Energetic Budgets Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24605051
 - **[2026-11-27]** Master OVRP Compendium on Informational Protein Folding, Empirical PDB Kinetics, Cellular Crowding, and Amyloid Proteostasis Thresholds (Papers 32–38) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24600415
@@ -264,3 +265,4 @@ Navegación estructurada de los **116 DOIs** publicados bajo licencias abiertas 
 - **Paper 49: Large-Scale Deterministic Verification of Monotonic GUE Spacing-Variance Convergence Across M=10,000 Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24663200
 - **Paper 50: Deterministic Verification of Montgomery Pair Correlation R2(x) Across M=10,000 Zeros and Finite Matrix Discretization of the Berry–Keating Operator (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24663538
 - **Paper 51: Multi-Decade Spectral Resolution of the Weil Explicit Formula Across ln(10), ln(100), and ln(1000) (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24663856
+- **Paper 52: Discrete Chaperone Energetic Triage of Clinical TP53 Hotspot Variants (R175H, R248Q, R273H, R249S, G245S, R282W) (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24663900

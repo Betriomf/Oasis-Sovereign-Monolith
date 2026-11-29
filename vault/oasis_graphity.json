@@ -996,6 +996,14 @@
       "doi": "10.5281/zenodo.24663856",
       "summary": "Resolución multidecada de la fórmula explícita de Weil en ln(10), ln(100) y ln(1000) y estabilización asintótica en M=2,000 ceros.",
       "ref": "papers/paper51_weil_multi_decade_resolution/oasis_paper51_multi_decade_weil.tex"
+    },
+    "paper52_p53_clinical_triage": {
+      "id": "paper52_p53_clinical_triage",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24663900",
+      "summary": "Triaje clínico proteostático de mutaciones hotspot TP53 (R175H, R248Q, R273H, R249S, G245S, R282W) bajo presupuestos discretos de ATP.",
+      "ref": "papers/paper52_p53_clinical_hotspot_triage/oasis_paper52_p53_clinical_triage.tex"
     }
   },
   "edges": [
@@ -1518,6 +1526,16 @@
       "from": "paper51_multi_decade_weil",
       "rel": "extends",
       "to": "paper43_ln10_zeta_potential"
+    },
+    {
+      "from": "paper52_p53_clinical_triage",
+      "rel": "verified_by",
+      "to": "Paper52_P53ClinicalTriage_Spec"
+    },
+    {
+      "from": "paper52_p53_clinical_triage",
+      "rel": "extends",
+      "to": "paper41_p53_analytic_thresholds"
     }
   ]
 }

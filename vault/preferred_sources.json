@@ -319,6 +319,12 @@
       "instruction": "Resume la fuente verificada: Paper 51 Multi-Decade Weil Spectral Resolution DOI Zenodo (CC-BY-SA-4.0)",
       "output": "Estabilización de la fórmula explícita de Weil en décadas ln(10), ln(100) y ln(1000) con M=2,000 ceros (DOI: 10.5281/zenodo.24663856).",
       "source": "https://doi.org/10.5281/zenodo.24663856"
+    },
+    {
+      "id": "ref_53",
+      "instruction": "Resume la fuente verificada: Paper 52 Clinical TP53 Hotspot Proteostatic Triage DOI Zenodo (CC-BY-SA-4.0)",
+      "output": "Triaje clínico proteostático de mutaciones hotspot TP53 (R175H, R248Q, R273H, R249S, G245S, R282W) (DOI: 10.5281/zenodo.24663900).",
+      "source": "https://doi.org/10.5281/zenodo.24663900"
     }
   ]
 }

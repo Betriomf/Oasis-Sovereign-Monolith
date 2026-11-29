@@ -1,0 +1,47 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Discrete Chaperone Energetic Triage of Clinical \texttt{TP53} Hotspot Variants (\texttt{R175H}, \texttt{R248Q}, \texttt{R273H}, \texttt{R249S}, \texttt{G245S}, \texttt{R282W}) Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building on our closed-form energetic-proteostatic stability model for tumor suppressor \texttt{p53} (\texttt{Papers~40, 41}; \texttt{DOIs: 10.5281/zenodo.24605051}, \texttt{24605536}) within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we calibrate discrete chaperone ATP-cycle triage against experimental thermodynamic destabilization values ($\Delta\Delta G$) for six major clinical \texttt{TP53} hotspot mutations from the IARC/TP53 database. Under a basal HSP70/HSP90 rescue budget of $B_{\mathrm{crit}} = 2.50\text{ kcal/mol}$ ($N_{\max} = 4$ discrete ATP cycles at $e_{\mathrm{ATP}} = 0.625\text{ kcal/mol}$ per cycle), the deterministic \texttt{C99} triage cleanly separates DNA-contact variants (\texttt{R273H}: $\Delta\Delta G = 0.45\text{ kcal/mol}$, $1/4$ cycles; \texttt{R248Q}: $1.90\text{ kcal/mol}$, $4/4$ cycles) and moderate L3-loop mutants (\texttt{G245S}, \texttt{R249S}: $4/4$ cycles) from severe core-unfolding structural mutants (\texttt{R175H}: $3.50\text{ kcal/mol}$, $6/4$ cycles; \texttt{R282W}: $3.80\text{ kcal/mol}$, $7/4$ cycles) that exceed chaperone capacity and undergo proteostatic collapse. Triage inequalities are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{Clinical Hotspot Stratification Table}
+\begin{center}
+\small
+\begin{tabular}{llccc}
+\toprule
+Variant & Structural / Functional Class & $\Delta\Delta G$ ($\text{kcal/mol}$) & ATP Cycles Req. & Triage Outcome \\
+\midrule
+Wild-Type & Native folded core & $0.00$ & $0 / 4$ & Stable native \\
+\texttt{R273H} & DNA-contact (Class I) & $0.45$ & $1 / 4$ & Rescuable (folded LOF) \\
+\texttt{R248Q} & DNA-contact (Class I) & $1.90$ & $4 / 4$ & Rescuable (borderline) \\
+\texttt{G245S} & L3-loop structural & $2.10$ & $4 / 4$ & Rescuable (borderline) \\
+\texttt{R249S} & L3-loop structural & $2.35$ & $4 / 4$ & Rescuable (borderline) \\
+\texttt{R175H} & Zn-binding structural & $3.50$ & $6 / 4$ & Proteostatic collapse \\
+\texttt{R282W} & $\beta$-sandwich core structural & $3.80$ & $7 / 4$ & Proteostatic collapse \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries]
+This computational triage model provides a quantitative biophysical stratification framework for research purposes only. It is not a medical device or clinical diagnostic protocol and requires experimental validation in cellular proteostasis assays.
+\end{remark}
+
+\end{document}
