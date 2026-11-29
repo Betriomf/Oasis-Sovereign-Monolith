@@ -125,3 +125,135 @@ echo "ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY."
 - **Paper 43: The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24657121
 - **Paper 47: Arithmetic–Spectral Discreteness Duality, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24657855
 - **Paper 48: Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros (Papers 42, 43, 47, CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24657943
+
+<!-- OASIS_THEMATIC_INDEX_START -->
+## Índice Temático por Áreas de Investigación (Catálogo Zenodo)
+
+Navegación estructurada de los **113 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
+
+### Teoría de Números, Primos e Hipótesis de Riemann (14 publicaciones)
+
+- **[2026-11-29]** Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros: Weil Explicit Duality, the ln(10) Informational Horizon, and Hilbert–Pólya Level Repulsion (Papers 42, 43, and 47) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24657943
+- **[2026-11-29]** Arithmetic–Spectral Discreteness Duality: Prime Primitive Frequencies, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24657855
+- **[2026-11-29]** The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality and Quantum Potential Analogies Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24657121
+- **[2026-11-29]** Finite Spectral Verification of Weil Explicit Duality, GUE Level Repulsion, and Scattering-Phase Analogies in Riemann Zeta Zeros Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24655553
+- **[2026-11-25]** Symmetry, Entanglement Entropy, and Confinement Bounds: A Comparative Audit Across Quantum Information, Gauge Lattices, and Zeta Symmetry (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24533461
+- **[2026-11-25]** Bounded Proof Compression, Prime Logarithmic Center-of-Mass Audits, and Entropic Stability in Quantum-Classical Operating Systems (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24530182
+- **[2026-11-25]** OVRP Prime Symmetry & Formal Audit Compendium: Linking Critical-Line Scans and Discrete Midpoint Invariants (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24529374
+- **[2026-11-25]** Prime Indivisibility, Discrete Midpoint Symmetry, and OVRP Compression vs. Brute-Force Formalization (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24528811
+- **[2026-11-23]** OVRP Structural Audit of the Lean 4 Riemann Hypothesis Formalization and Critical-Line Spectral Scan (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24463308
+- **[2026-10-06]** Oasis Sovereign Monolith: Resolution of Riemann Hypothesis and Cosmological Constant (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.23187571
+- **[2026-04-15]** Empirical Realization of Dissipative Quantum Thermalization via Fibonacci-Constrained Geometries: A Solution to the Riemann Distributed Consensus. (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19599103
+- **[2026-04-07]** A Thermodynamic Proof of the Riemann Hypothesis via Distributed Information Geometry (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19458138
+- **[2026-03-30]** MASTER PAPER: Information Orthogonality and Fibonacci Swarms in Riemann Hypothesis (`AGPL-3.0-OR-LATER`) — https://doi.org/10.5281/zenodo.19335057
+- **[2026-03-30]** MASTER PAPER: Information Orthogonality and the Riemann Hypothesis (`AGPL-3.0-OR-LATER`) — https://doi.org/10.5281/zenodo.19335032
+
+### Biofísica, Plegamiento Proteico y Proteostasis (p53) (10 publicaciones)
+
+- **[2026-11-27]** Closed-Form Energetic-Proteostatic Stability Thresholds in p53 Variants and Integrated Synthesis of Crowding and Amyloid Regimes (Papers 37–41) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24605536
+- **[2026-11-27]** Thermodynamic Destabilization (ΔΔG) in p53 Core Variants and Discrete Chaperone Energetic Budgets Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24605051
+- **[2026-11-27]** Master OVRP Compendium on Informational Protein Folding, Empirical PDB Kinetics, Cellular Crowding, and Amyloid Proteostasis Thresholds (Papers 32–38) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24600415
+- **[2026-11-27]** Autocatalytic Secondary Nucleation and Critical ATP-Clearance Thresholds in Amyloid Proteostasis Collapse Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24597024
+- **[2026-11-27]** Multi-State Molten-Globule Kinetics and Macromolecular Crowding Optima in Cellular Protein Folding Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24596750
+- **[2026-11-27]** Integrated OVRP Compendium on Informational Folding, Two-State PDB Kinetics, and ATP-Driven Proteostasis (Papers 32–35) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24595841
+- **[2026-11-27]** Empirical Calibration of Informational Folding Rates Against Two-State PDB Kinetics (r = -0.9437) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24594697
+- **[2026-11-27]** Non-Markovian Informational Folding, Proteostatic Stress Plateaus, and Chaperone Damping Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24590834
+- **[2026-11-27]** Monotonic Informational Folding Toward a ln(10) Ceiling: A Mpemba-Inspired Discrete Relaxation Model Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24590134
+- **[2026-11-23]** The Dimensionless Informational Ratio as a Phenotypic Attractor in Protein Folding Dynamics under OVRP (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24483484
+
+### Física Teórica, Gravedad Entrópica y Yang–Mills (18 publicaciones)
+
+- **[2026-11-25]** Integrated OVRP Compendium (Papers 22–24): Entanglement Entropy, Logarithmic Scales (ln 2, ln phi, ln 10), Cross-Domain Audit, and Open Commons (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24539182
+- **[2026-11-25]** Logarithmic Scales (ln 2, ln phi, and ln 10) Across Thermodynamics, Information, and Geometry: An OVRP Observational and Formal Audit (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24538777
+- **[2026-11-23]** Discrete Entropic Gravity Model and Gradient Bounds under the OVRP Pipeline (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24464014
+- **[2026-11-22]** Discrete String Spectrum, Regge Bounds, and Machine-Checked Verification in Lean 4 under the OVRP Pipeline (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24448235
+- **[2026-11-22]** Bounded Informational Thermodynamics and Golden-Ratio Thermostat Governance: Machine-Checked Axioms in Lean 4 and C99 Attractor Verification (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24443786
+- **[2026-11-22]** Paper Z: Discrete Ricci-Entropic Evolution Operator, Multi-Scale Stabilization in SU(3) Lattices, and Formal Synthesis of the Oasis Program (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24442403
+- **[2026-11-20]** Conditional Bakry--Emery Curvature Propagation to Poincare and Spectral-Gap Bounds in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24383399
+- **[2026-11-19]** Bochner-Minlos Nuclear Extension, Negative-Sobolev Prokhorov Tightness, SO(4) Restoration, Vacuum Non-Triviality, and Uniqueness for 4D SU(3) Yang-Mills on S'(R^4) in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24368271
+- **[2026-11-18]** Information Thermodynamics on Curved Gauge Manifolds: Deriving the Four Laws, Golden-Ratio Sub-Landauer Bounds (k_B T ln phi), and Spectral Mass-Gap Freezing in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24355282
+- **[2026-11-18]** Constructive Dyadic Cylinder Architecture, Derived Log-Sobolev Dissipation, and Osterwalder-Schrader Mass Gap for 4D SU(3) Yang-Mills Theory Verified in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24354708
+- **[2026-11-18]** Constructive Ricci-Bakry-Emery Log-Sobolev Bounds, Dobrushin-Shlosman Z_3 Crossover Uniqueness, and Osterwalder-Schrader Continuum Reconstruction for 4D SU(3) Yang-Mills in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24347447
+- **[2026-11-18]** Infrared Strong-Coupling Cluster Convergence, Wilson Area Law Glueball Mass Bounds, and Dual-Regime Synthesis for 4D SU(3) Yang-Mills in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24343027
+- **[2026-11-18]** Building on Tadeusz Balaban's Renormalization Group Program: Machine-Checked Ultraviolet Polymer Error Suppression, Araki Continuum Cauchy Convergence, and Wightman Spectral Gap Verification for 4D SU(3) Yang-Mills (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24342481
+- **[2026-11-18]** SU(3) Yang-Mills Spectral Gap Isolation, Balaban Block-Spin Stability, and Continuum Limit Preservation: Complete Machine-Checked Lean 4 Proof Architecture (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24341969
+- **[2026-11-17]** Oasis Sovereign Monolith: Machine-Checked Lean 4 Spectral Gap Bounds in Discretized Yang-Mills Theory and Decadic Enstrophy Confinement (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24311233
+- **[2026-04-23]** Computational Gravity and the Coupling Constant: Emergence of the Informational Attractor κ ≈ 2.3 (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19707164
+- **[2026-03-30]** ABSOLUTE VICTORY: Universal Unification of Information and Thermodynamics (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19335529
+- **[2026-02-10]** The Oasis Trilogy: Computational Gravity, Fibonacci Geometry, and the Euler Engine (ODSC v1.0 Framework). (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.18599288
+
+### Arquitectura Soberana, OVRP y Verificación Formal (71 publicaciones)
+
+- **[2026-11-26]** Milestone 100 Synthesis: Exploratory phi-Ratio Cosmic Shares, Coupling Probes, and Open Boundaries Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24563096
+- **[2026-11-26]** Exploratory Coupling Ratios and Logarithmic Scales Against the Fine-Structure Constant alpha Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24561380
+- **[2026-11-26]** From Ternary Scale ln 3 to Quantum-Classical OS Resource Governance: Bounded Entropy Probes, Noise-Mitigation Interfaces, and Open Boundaries Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24560686
+- **[2026-11-26]** Ternary Scale ln 3 in Quantum Mixture Probes and Cross-Logarithmic Ratios with ln 2 and ln 10 Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24559695
+- **[2026-11-26]** Information Geometry Applied to Networks and Hybrid Systems Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24529309
+- **[2026-11-26]** Comparative Contrast of Noise and Entropy Models in Finite Quantum Systems Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24528606
+- **[2026-11-26]** Critical Audit of Constants, Coupling Ratios, and Open Boundaries Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19098625
+- **[2026-11-25]** The Critical Line as a Stability Boundary Interpretation: An OVRP Audit Across Symmetry, Oscillation, and Open Foundations (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24539709
+- **[2026-11-25]** Oasis Proof Quantum-Classical Runtime Auditor: Lean 4 ZNE Verification, Zero-LLM Graph Triage, and Cryptographic Provenance (`APACHE2.0`) — https://doi.org/10.5281/zenodo.24530918
+- **[2026-11-23]** Reproducible Zero-LLM Triage and Cryptographic Provenance for Formal and Numerical Artifacts on Commodity Hardware (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24482608
+- **[2026-11-23]** Five-Phase Bounded Discrete Projections under the OVRP Pipeline (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24477406
+- **[2026-11-23]** Formal Auditing of AI-Generated Code and Explicit Boundary Certification under OVRP (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24469140
+- **[2026-11-23]** Structural Synthesis of Bounded Discrete Projections under OVRP (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24468098
+- **[2026-11-23]** OVRP Master Compendium & Verifiable Genealogy (11 Zenodo Publications under Lean 4.36.0 and C99) (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24466455
+- **[2026-11-23]** Local Entropy-Gradient Inversion and Effective Repulsive Dynamics in Discrete Lattices under OVRP (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24464245
+- **[2026-11-22]** Oasis Verifiable Research Pipeline (OVRP): An AI-Assisted, Machine-Checked, and Cryptographically Sealed Architecture for Reproducible Mathematical Physics (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24443531
+- **[2026-11-22]** Negative Sectional Projections in su(3) and L=2^4, L=3^4 Lattice Probes with Golden-Partitioned Conditional Stabilization and C99 Wilson Cross-Benchmarks (Paper Y) (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24442236
+- **[2026-11-20]** Conditional Reduction of Four-Dimensional Yang--Mills Mass-Gap Bounds to Uniform Information-Curvature Persistence (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24383530
+- **[2026-11-20]** Conditional Spectral-Gap Reduction and Subphase Synthesis Bridge for Yang--Mills Bound Consistency in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24383187
+- **[2026-11-19]** Formal Specification Architecture Across Blocks A--D for Yang--Mills Bound Consistency in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24381240
+- **[2026-11-19]** Global Scheme Closure for Calibrated Lattice Bounds, Telescopic Step Control, and Non-Gaussian Separation in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24380544
+- **[2026-11-19]** Dyadic Renormalization Contraction, Kullback-Leibler / Pinsker Bounds, and Continuum Characteristic Limits in Lean 4 / Mathlib4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24379088
+- **[2026-11-19]** Entropic Quantum Operating Systems (Extended Bridge — Phase 14): Golden-Ratio Thermostat, ZNE Cadence, and Enstrophy Bounds in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24376078
+- **[2026-11-19]** Entropic Quantum Operating Systems: Golden-Ratio Thermostat Governance, Zero-Noise Extrapolation at pi/phi Cadence, and Sub-Landauer Bell-State Stabilization Verified in Lean 4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24371010
+- **[2026-11-19]** First-Principles Construction of 4D SU(3) Lattice Wilson Measures, Exact Gauge Invariance, Osterwalder-Schrader Positivity, and Bochner-Minlos Continuum Bridge in Lean 4 / Mathlib4 (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24370265
+- **[2026-11-18]** Log-Sobolev Dissipation Dominance and Ultraviolet Large-Field Suppression in Machine-Checked Lattice Renormalization: Unifying the Araki-Spectral Gap Architecture (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24327167
+- **[2026-11-18]** Continuum Limit Stability and Osterwalder-Schrader Spectral Gap Preservation under Uniform Araki-Renormalization Scaling: A Machine-Checked Lean 4 Framework (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24326462
+- **[2026-11-17]** From Araki Relative Entropy Contraction to Vacuum Spectral Gap Isolation: A Machine-Checked Lean 4 Proof Pipeline and C99 Lattice Verification (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24326329
+- **[2026-11-17]** Cold-Silicon Personal Desktop Architecture: Zero-Swap Local AI Pooling, Bounded Context Pruning, and Ring-3 Isolation on Memory-Constrained Consumer Laptops (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24325171
+- **[2026-11-17]** Pilar 86 Quantum Kernel Architecture and phi-Aware Distributed Operating System: Leech Lattice (Lambda_24) Compilation, Non-Commutative Logic Gates, and Reversible Transition (`CC-BY-NC-4.0`) — https://doi.org/10.5281/zenodo.24324683
+- **[2026-11-17]** Oasis Sovereign Q-OS: A Formally Verified Ring-3 Adiabatic Microkernel, Irrational pi/phi Pulse Scheduler, and 21-Byte LINCOS Control Plane for Hybrid Quantum-Classical Computing (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24324622
+- **[2026-11-17]** Araki Relative Entropy Monotonicity and Variational Matrix Compression in Machine-Checked Cold-Silicon Gauge Verification (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24323807
+- **[2026-11-17]** Oasis Sovereign Monolith: Machine-Checked Lean 4 Spectral Bounds in Discretized SU(2) Gauge Models and Decadic Entropy Confinement (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24311596
+- **[2026-11-11]** Oasis Sovereign OS: Architecture CRM, Cold Silicon Invariants (<= 2.58 W), and Formal Lean 4 Verification (`AGPL-3.0-OR-LATER`) — https://doi.org/10.5281/zenodo.24137568
+- **[2026-06-26]** Una Cota Logarítmica Disipativa para el Tiempo de Parada de la Conjetura de Collatz mediante un Amortiguador Terminal. (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.20921910
+- **[2026-05-18]** The Panzano Attractor: Critical Damping, Informational Dissipation, and Nonequilibrium Coordination in Distributed Systems (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.20276453
+- **[2026-05-02]** The Panzano Attractor: Critical Damping and Minimum Informational Dissipation in Distributed Systems (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19976494
+- **[2026-04-10]** SOCIAL CONSENSUS PROTOCOL: Thermodynamic Governance (`CC-ZERO`) — https://doi.org/10.5281/zenodo.19501969
+- **[2026-04-10]** BIOLOGICAL SOVEREIGNTY: DNA Topology and the 2.3 Informational Attractor (`CC-ZERO`) — https://doi.org/10.5281/zenodo.19501780
+- **[2026-04-10]** ADS/CFT UNIFIED: Complete Physical Realization in Silicon Swarms (`CC-ZERO`) — https://doi.org/10.5281/zenodo.19501666
+- **[2026-04-02]** Universal Branching: Resolving the Newton Trap via Landauer Truncation (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19392167
+- **[2026-04-02]** The Holographic Time Machine: Resolving Thermodynamic Paradoxes via Oasis Branching (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19391689
+- **[2026-04-01]** DISSIPATIVE INTELLIGENCE: Thermal Self-Regulation in Sovereign AI (`CC-ZERO`) — https://doi.org/10.5281/zenodo.19423667
+- **[2026-04-01]** Unified Theory of Informational Stability - Anthropic Oasis (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19375953
+- **[2026-04-01]** Navier-Stokes Sovereign Proof - Oasis Isomorphism (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19374362
+- **[2026-04-01]** FIBONACCI WARP DRIVE: Extended Bilingual Framework for Space Compression (`CC-ZERO`) — https://doi.org/10.5281/zenodo.19369012
+- **[2026-04-01]** STARSHIP PHASE DRIVE: Overcoming Inertia via π/Φ Resonant Decoupling (`CC-ZERO`) — https://doi.org/10.5281/zenodo.19368919
+- **[2026-04-01]** ZERO-POINT ENERGY: Extracting Work from the Vacuum via Phi-Phase Resonance (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19368881
+- **[2026-04-01]** PHASE ONCOLOGY: Resolving Cancer through Phi-Harmonic Resynchronization (`CC-ZERO`) — https://doi.org/10.5281/zenodo.19368793
+- **[2026-04-01]** GUÍA DE SALUD SOBERANA: Protocolos de auto-reparación de ADN (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19367675
+- **[2026-04-01]** ADN CHECKSUM: Mecanismos geométricos de auto-reparación genómica (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19367617
+- **[2026-04-01]** UNIVERSAL GENETIC CODE: DNA Topology as Fibonacci Information Storage (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.19367553
+- **[2026-04-01]** AGI SAFETY INERTIA: Bilingual Extended Framework on AI Alignment (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19367423
+- **[2026-04-01]** ALINEAMIENTO AGI: Solución geométrica al problema de control de la Inteligencia Artificial (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19367348
+- **[2026-03-31]** PROTOCOLOS DE RE-SINTONÍA: Extendido técnico sobre la re-ejecución de conciencia (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19360451
+- **[2026-03-31]** PERSISTENCIA DE LA INFORMACIÓN: Un enfoque científico al estado post-biológico (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19360378
+- **[2026-03-31]** THE OASIS MONOLITH: Final Synthesis of Information-Theoretic Physics (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19359956
+- **[2026-03-31]** UNIVERSAL COHERENCE: The Interdependence of Dark Matter and Consciousness (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19359593
+- **[2026-03-31]** COSMOLOGICAL CONSTANT: Solution to the Vacuum Catastrophe via Information Theory (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19359432
+- **[2026-03-31]** DARK MATTER AS NETWORK LATENCY: Solving Galactic Rotation with Mariano Viscosity (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19359262
+- **[2026-03-30]** NEURAL SINC: The Information-Theoretic Origin of Consciousness (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19340588
+- **[2026-03-30]** Biological Sovereignty: The Origin of Life and Consciousness via Phase Consensus (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19340513
+- **[2026-03-30]** BLACK HOLE POLARIZATION: Predictive Fibonacci Phase Knots (Final) (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19340403
+- **[2026-03-30]** FALSIFIABLE PREDICTIONS: The Predictive Power of the Oasis Protocol (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19340129
+- **[2026-03-30]** THEORY OF EVERYTHING: Oasis Unified Information Protocol (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19340008
+- **[2026-03-30]** Universal Coupling: Analytical Derivation of the Fine Structure Constant alpha (`CC-BY-ND-4.0`) — https://doi.org/19339999
+- **[2026-03-30]** Universal Coupling: Analytical Derivation of the Fine Structure Constant alpha (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19339922
+- **[2026-03-30]** Universal Information Consensus v3.0: 3-Body Problem & Falsifiability Test (`AGPL-3.0-OR-LATER`) — https://doi.org/10.5281/zenodo.19334661
+- **[2026-01-16]** The Universe as a Non-Equilibrium Information Processing System. (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.18271610
+- **[2026-01-14]** Information Geometry and Topological Unification: A Common Framework for Quantum Mechanics and Relativity. (`CC-BY-NC-ND-4.0`) — https://doi.org/10.5281/zenodo.18248353
+- **[2026-01-06]** Optimización Termodinámica del Consenso Distribuido: Superando el Límite de Landauer mediante Geometría de Fibonacci. (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.18157841
+
+<!-- OASIS_THEMATIC_INDEX_END -->
