@@ -956,6 +956,14 @@
       "doi": "10.5281/zenodo.24657121",
       "summary": "Horizonte entrópico ln(10) en dualidad de Fourier de Riemann y analogía de pozo cuántico Pöschl-Teller.",
       "ref": "papers/paper43_ln10_entropic_zeta_potential/oasis_paper43_ln10_zeta_potential.tex"
+    },
+    "paper47_hilbert_polya_duality": {
+      "id": "paper47_hilbert_polya_duality",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24657855",
+      "summary": "Dualidad discreta aritmético-espectral (primos vs. autovalores Hilbert-Pólya, repulsión GUE y dispersión Pöschl-Teller).",
+      "ref": "papers/paper47_hilbert_polya_arithmetic_spectral_duality/oasis_paper47_hilbert_polya_duality.tex"
     }
   },
   "edges": [
@@ -1413,6 +1421,21 @@
       "from": "paper43_ln10_zeta_potential",
       "rel": "extends",
       "to": "paper42_weil_gue_duality"
+    },
+    {
+      "from": "paper47_hilbert_polya_duality",
+      "rel": "verified_by",
+      "to": "Paper47_HilbertPolyaDuality_Spec"
+    },
+    {
+      "from": "paper47_hilbert_polya_duality",
+      "rel": "extends",
+      "to": "paper42_weil_gue_duality"
+    },
+    {
+      "from": "paper47_hilbert_polya_duality",
+      "rel": "extends",
+      "to": "paper43_ln10_zeta_potential"
     }
   ]
 }
