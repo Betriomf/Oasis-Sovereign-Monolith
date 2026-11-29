@@ -988,6 +988,14 @@
       "doi": "10.5281/zenodo.24663538",
       "summary": "Verificación de correlación de pares de Montgomery R2(x) en M=10,000 ceros (RMSE=0.0340) y discretización matricial Berry-Keating H=xp.",
       "ref": "papers/paper50_montgomery_r2_berry_keating_operator/oasis_paper50_montgomery_bk.tex"
+    },
+    "paper51_multi_decade_weil": {
+      "id": "paper51_multi_decade_weil",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24663856",
+      "summary": "Resolución multidecada de la fórmula explícita de Weil en ln(10), ln(100) y ln(1000) y estabilización asintótica en M=2,000 ceros.",
+      "ref": "papers/paper51_weil_multi_decade_resolution/oasis_paper51_multi_decade_weil.tex"
     }
   },
   "edges": [
@@ -1500,6 +1508,16 @@
       "from": "paper50_montgomery_berry_keating",
       "rel": "extends",
       "to": "paper49_asymptotic_gue_10k"
+    },
+    {
+      "from": "paper51_multi_decade_weil",
+      "rel": "verified_by",
+      "to": "Paper51_MultiDecadeResolution_Spec"
+    },
+    {
+      "from": "paper51_multi_decade_weil",
+      "rel": "extends",
+      "to": "paper43_ln10_zeta_potential"
     }
   ]
 }

@@ -129,10 +129,11 @@ echo "ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY."
 <!-- OASIS_THEMATIC_INDEX_START -->
 ## Índice Temático por Áreas de Investigación (Catálogo Zenodo)
 
-Navegación estructurada de los **115 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
+Navegación estructurada de los **116 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
 
-### Teoría de Números, Primos e Hipótesis de Riemann (16 publicaciones)
+### Teoría de Números, Primos e Hipótesis de Riemann (17 publicaciones)
 
+- **[2026-11-29]** Multi-Decade Spectral Resolution of the Weil Explicit Formula Across ln(10), ln(100), and ln(1000): Bandwidth Scaling and Asymptotic Stabilization Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24663856
 - **[2026-11-29]** Deterministic Verification of Montgomery Pair Correlation R2(x) Across M=10,000 Zeros and Finite Matrix Discretization of the Berry–Keating H = 1/2(xp + px) Operator Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24663538
 - **[2026-11-29]** Large-Scale Deterministic Verification of Monotonic GUE Spacing-Variance Convergence Across M=10,000 Riemann Zeta Zeros Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24663200
 - **[2026-11-29]** Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros: Weil Explicit Duality, the ln(10) Informational Horizon, and Hilbert–Pólya Level Repulsion (Papers 42, 43, and 47) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24657943
@@ -262,3 +263,4 @@ Navegación estructurada de los **115 DOIs** publicados bajo licencias abiertas 
 
 - **Paper 49: Large-Scale Deterministic Verification of Monotonic GUE Spacing-Variance Convergence Across M=10,000 Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24663200
 - **Paper 50: Deterministic Verification of Montgomery Pair Correlation R2(x) Across M=10,000 Zeros and Finite Matrix Discretization of the Berry–Keating Operator (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24663538
+- **Paper 51: Multi-Decade Spectral Resolution of the Weil Explicit Formula Across ln(10), ln(100), and ln(1000) (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24663856

@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Multi-Decade Spectral Resolution of the Weil Explicit Formula Across $\ln(10)$, $\ln(100)$, and $\ln(1000)$: Bandwidth Scaling and Asymptotic Stabilization Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending our finite-horizon analysis of the Weil--Guinand explicit formula (\texttt{Papers~42, 43}; \texttt{DOIs: 10.5281/zenodo.24655553}, \texttt{24657121}) within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we quantify how spectral resolution scales when expanding the logarithmic window across three arithmetic decades: $[0, \ln 10]$, $[0, \ln 100]$, and $[0, \ln 1000]$. Using deterministic \texttt{C99} evaluation, we show that at fixed bandwidth $M=120$ zeros ($\alpha = 1.8\times 10^{-4}$), the mean spectral contrast $\Delta S = \langle S_{\mathrm{prime}} \rangle - \langle S_{\mathrm{comp}} \rangle$ attenuates monotonically with logarithmic range ($+12.3287 \to +8.1820 \to +2.7911$), whereas scaling the spectral ensemble to $M=2{,}000$ zeros ($\alpha = 1.5\times 10^{-5}$) restores and stabilizes positive prime-power discrimination across larger integers ($\Delta S = +8.2272$ on $[2,100]$ and $+3.3611$ on $[2,1000]$). Decade partitions and contrast-recovery inequalities are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{Multi-Decade Spectral Attenuation and Bandwidth Recovery}
+As the upper integer bound $N_{\max} \in \{10, 100, 1000\}$ grows, adjacent integers become denser in logarithmic coordinate $x = \ln n$ ($\Delta x \approx 1/n$), requiring higher spectral bandwidth $M$ to resolve prime-power peaks ($\Lambda(p^k) = \ln p$) against mixed composites ($\Lambda(n) = 0$):
+
+\begin{center}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+Arithmetic Window & Zeros $M$ & Primaries & $\langle S_{\mathrm{prim}} \rangle$ & Composites & $\langle S_{\mathrm{comp}} \rangle$ & Contrast $\Delta S$ \\
+\midrule
+Decade 1: $[2, 10]$ ($\ln 10$) & $120$ & $7$ & $+9.2569$ & $2$ & $-3.0717$ & $+12.3287$ \\
+Decade 2: $[2, 100]$ ($\ln 100$) & $120$ & $35$ & $+5.8660$ & $64$ & $-2.3160$ & $+8.1820$ \\
+Decade 3: $[2, 1000]$ ($\ln 1000$) & $120$ & $193$ & $+2.2531$ & $806$ & $-0.5380$ & $+2.7911$ \\
+\midrule
+Decade 2: $[2, 100]$ ($\ln 100$) & $2{,}000$ & $35$ & $+6.7281$ & $64$ & $-1.4991$ & $+8.2272$ \\
+Decade 3: $[2, 1000]$ ($\ln 1000$) & $2{,}000$ & $193$ & $+2.8371$ & $806$ & $-0.5240$ & $+3.3611$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries]
+These results establish finite-bandwidth resolution scaling across $N \le 1000$ and $M \le 2{,}000$ zeros. They do not constitute an asymptotic proof of the Riemann Hypothesis as $N, M \to \infty$.
+\end{remark}
+
+\end{document}

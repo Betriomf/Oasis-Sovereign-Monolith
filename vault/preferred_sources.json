@@ -313,6 +313,12 @@
       "instruction": "Resume la fuente verificada: Paper 50 Montgomery R2 & Berry-Keating Operator DOI Zenodo (CC-BY-SA-4.0)",
       "output": "Verificación de correlación de pares de Montgomery R2(x) (RMSE=0.0340) y operador matricial Berry-Keating H=xp (DOI: 10.5281/zenodo.24663538).",
       "source": "https://doi.org/10.5281/zenodo.24663538"
+    },
+    {
+      "id": "ref_52",
+      "instruction": "Resume la fuente verificada: Paper 51 Multi-Decade Weil Spectral Resolution DOI Zenodo (CC-BY-SA-4.0)",
+      "output": "Estabilización de la fórmula explícita de Weil en décadas ln(10), ln(100) y ln(1000) con M=2,000 ceros (DOI: 10.5281/zenodo.24663856).",
+      "source": "https://doi.org/10.5281/zenodo.24663856"
     }
   ]
 }
