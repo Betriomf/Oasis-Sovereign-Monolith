@@ -1,6 +1,6 @@
 {
-  "graphity_nodes": 148,
-  "graphity_edges": 88,
+  "graphity_nodes": 149,
+  "graphity_edges": 91,
   "papers_count": 50,
   "papers": [
     {
@@ -607,9 +607,9 @@
     "Campos, Celosías, Constantes y Fronteras Abiertas": 20,
     "Q-OS, Sistemas Cuánticos y Ruido/Entropía": 6,
     "OVRP, Verificación Formal y Auditoría": 24,
-    "Teoría de Números, Primos y Hipótesis de Riemann": 1
+    "Teoría de Números, Primos y Hipótesis de Riemann": 2
   },
-  "zenodo_total_records": 110,
-  "zenodo_published": 109,
+  "zenodo_total_records": 111,
+  "zenodo_published": 110,
   "zenodo_drafts": 1
 }

@@ -283,6 +283,12 @@
       "instruction": "Resume la fuente verificada: Paper 42 Weil Duality & GUE Level Repulsion DOI Zenodo (CC-BY-SA-4.0)",
       "output": "Verificación espectral finita de dualidad de Weil (ln p^k) y repulsión GUE en los primeros 120 ceros de Riemann (DOI: 10.5281/zenodo.24655553).",
       "source": "https://doi.org/10.5281/zenodo.24655553"
+    },
+    {
+      "id": "ref_47",
+      "instruction": "Resume la fuente verificada: Paper 43 ln(10) Entropic Horizon & Zeta Potential DOI Zenodo (CC-BY-SA-4.0)",
+      "output": "Horizonte entrópico ln(10) conectando cinética informacional con la dualidad espectral de Riemann y analogía de pozo cuántico (DOI: 10.5281/zenodo.24657121).",
+      "source": "https://doi.org/10.5281/zenodo.24657121"
     }
   ]
 }

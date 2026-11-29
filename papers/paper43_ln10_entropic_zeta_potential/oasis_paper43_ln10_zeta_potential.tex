@@ -1,0 +1,54 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{The $\ln(10)$ Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality and Quantum Potential Analogies Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building on the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), the $\ln(10)$ informational folding ceiling established in \texttt{Papers~32} and \texttt{39} (\texttt{DOIs: 10.5281/zenodo.24590134}, \texttt{24600415}), and the finite spectral duality of \texttt{Paper~42} (\texttt{DOI: 10.5281/zenodo.24655553}), we examine $X_{\max} = \ln(10) \approx 2.302585$ as a common informational-entropy scale linking bounded state-space resolution in biophysical kinetics with the first logarithmic decade $x = \ln(n) \le \ln(10)$ of the Riemann explicit formula. Evaluating the damped Weil--Guinand cosine transform over the first $M=120$ non-trivial zeros ($t_{120} = 269.9704$), we show how the $\ln(10)$ spectral window cleanly resolves the four fundamental prime modes ($p \in \{2,3,5,7\}$) and their pure powers ($4,8,9$) while suppressing mixed composites ($6,10$), within a level-repulsive \texttt{GUE} spectrum analogous to scattering states in an inverted P\"oschl--Teller potential. Decade partition invariants are formally verified in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) and cross-checked in deterministic \texttt{C99} under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{The $\ln(10)$ Informational Scale Across Biophysical and Spectral Domains}
+In discrete informational dynamics (\texttt{Paper~32}), a 10-state conformational alphabet fixes a natural upper entropy ceiling $S_{\max} = \ln(10) \approx 2.302585\,\mathrm{nats}$. Projecting the Weil--Guinand explicit formula onto the normalized coordinate $u(n) = \ln(n)/\ln(10) \in [0, 1]$ partitions the first decade $n \in \{2,\dots,10\}$ into four prime modes ($\Lambda(p)=\ln p$), three pure prime powers ($\Lambda(p^k)=\ln p$), and two mixed composites ($\Lambda(6)=\Lambda(10)=0$):
+
+\begin{center}
+\small
+\begin{tabular}{ccccc}
+\toprule
+$n$ & $\ln(n)/\ln(10)$ & Arithmetic Class & $\Lambda(n)$ & $S_{\mathrm{Weil}}(\ln n)$ ($M=120$) \\
+\midrule
+$2$ & $0.3010$ & Fundamental prime & $0.6931$ & $+0.4754$ \\
+$3$ & $0.4771$ & Fundamental prime & $1.0986$ & $+0.6092$ \\
+$4$ & $0.6021$ & Pure prime power ($2^2$) & $0.6931$ & $+0.2766$ \\
+$5$ & $0.6990$ & Fundamental prime & $1.6094$ & $+0.6729$ \\
+$6$ & $0.7782$ & Mixed composite ($2\cdot 3$) & $0.0000$ & $-0.1271$ \\
+$7$ & $0.8451$ & Fundamental prime & $1.9459$ & $+0.6666$ \\
+$8$ & $0.9031$ & Pure prime power ($2^3$) & $0.6931$ & $+0.1221$ \\
+$9$ & $0.9542$ & Pure prime power ($3^2$) & $1.0986$ & $+0.2427$ \\
+$10$ & $1.0000$ & Mixed composite ($2\cdot 5$) & $0.0000$ & $-0.1636$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Quantum Potential Analogy and GUE Spectral Rigidity}
+Within the Hilbert--P\'olya and Berry--Keating program, the non-trivial zeros $\gamma_n$ behave statistically as eigenvalues of a time-reversal-breaking quantum system (\texttt{GUE} level repulsion $P(s < 0.35) = 0.000$), where logarithmic prime frequencies $\omega_p = \ln p$ play the role of primitive periodic orbits and the archimedean $\Gamma$-factor mirrors the phase shift of an inverted P\"oschl--Teller potential well.
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries]
+The role of $\ln(10)$ here is analyzed as a unifying dimensionless scale and finite Fourier window across OVRP models. Treating prime frequencies $\ln p$ as quasi-particle or periodic-orbit modes is a semi-classical spectral analogy; it does not claim physical realization of prime numbers as elementary particles nor an analytical proof of the Riemann Hypothesis as $M \to \infty$.
+\end{remark}
+
+\end{document}

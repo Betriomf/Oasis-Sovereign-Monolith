@@ -948,6 +948,14 @@
       "doi": "10.5281/zenodo.24655553",
       "summary": "Verificación espectral finita de dualidad de Weil, repulsión GUE y analogías Pöschl-Teller en ceros de Riemann.",
       "ref": "papers/paper42_riemann_weil_gue_duality/oasis_paper42_weil_gue_duality.tex"
+    },
+    "paper43_ln10_zeta_potential": {
+      "id": "paper43_ln10_zeta_potential",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24657121",
+      "summary": "Horizonte entrópico ln(10) en dualidad de Fourier de Riemann y analogía de pozo cuántico Pöschl-Teller.",
+      "ref": "papers/paper43_ln10_entropic_zeta_potential/oasis_paper43_ln10_zeta_potential.tex"
     }
   },
   "edges": [
@@ -1390,6 +1398,21 @@
       "from": "paper42_weil_gue_duality",
       "rel": "extends",
       "to": "paper_rh_audit"
+    },
+    {
+      "from": "paper43_ln10_zeta_potential",
+      "rel": "verified_by",
+      "to": "Paper43_Ln10ZetaPotential_Spec"
+    },
+    {
+      "from": "paper43_ln10_zeta_potential",
+      "rel": "bridges",
+      "to": "paper32_informational_folding_ln10"
+    },
+    {
+      "from": "paper43_ln10_zeta_potential",
+      "rel": "extends",
+      "to": "paper42_weil_gue_duality"
     }
   ]
 }

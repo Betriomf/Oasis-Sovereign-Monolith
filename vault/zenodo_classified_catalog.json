@@ -1,6 +1,6 @@
 {
-  "total_records": 110,
-  "published_count": 109,
+  "total_records": 111,
+  "published_count": 110,
   "draft_count": 1,
   "counts_by_category": {
     "Exploratorios y Temas Diversos": 33,
@@ -8,7 +8,7 @@
     "Campos, Celosías, Constantes y Fronteras Abiertas": 20,
     "Q-OS, Sistemas Cuánticos y Ruido/Entropía": 6,
     "OVRP, Verificación Formal y Auditoría": 24,
-    "Teoría de Números, Primos y Hipótesis de Riemann": 1
+    "Teoría de Números, Primos y Hipótesis de Riemann": 2
   },
   "records": [
     {
@@ -1000,6 +1000,15 @@
       "license": "CC-BY-SA-4.0",
       "category": "Teoría de Números, Primos y Hipótesis de Riemann",
       "title": "Finite Spectral Verification of Weil Explicit Duality, GUE Level Repulsion, and Scattering-Phase Analogies in Riemann Zeta Zeros Under OVRP"
+    },
+    {
+      "id": "24657121",
+      "doi": "10.5281/zenodo.24657121",
+      "date": "2026-11-29",
+      "state": "published",
+      "license": "CC-BY-SA-4.0",
+      "category": "Teoría de Números, Primos y Hipótesis de Riemann",
+      "title": "The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality and Quantum Potential Analogies Under OVRP"
     }
   ]
 }
