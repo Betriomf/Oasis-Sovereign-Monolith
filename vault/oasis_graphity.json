@@ -972,6 +972,14 @@
       "doi": "10.5281/zenodo.24657943",
       "summary": "Compendio maestro OVRP integrando los Papers 42, 43 y 47 (dualidad Weil, horizonte ln(10) y rigidez GUE/Hilbert-Pólya).",
       "ref": "papers/paper48_spectral_series_master_compendium/oasis_paper48_spectral_compendium.tex"
+    },
+    "paper49_asymptotic_gue_10k": {
+      "id": "paper49_asymptotic_gue_10k",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24663200",
+      "summary": "Verificación determinista a gran escala (M=10,000 ceros de Riemann) de convergencia monótona de varianza GUE y enrutamiento Cloudflare/Sitemap.",
+      "ref": "papers/paper49_asymptotic_gue_10k_convergence/oasis_paper49_asymptotic_gue10k.tex"
     }
   },
   "edges": [
@@ -1464,6 +1472,16 @@
       "from": "paper48_spectral_compendium",
       "rel": "compiles",
       "to": "paper47_hilbert_polya_duality"
+    },
+    {
+      "from": "paper49_asymptotic_gue_10k",
+      "rel": "verified_by",
+      "to": "Paper49_AsymptoticGUE10k_Spec"
+    },
+    {
+      "from": "paper49_asymptotic_gue_10k",
+      "rel": "extends",
+      "to": "paper48_spectral_compendium"
     }
   ]
 }
