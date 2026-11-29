@@ -1,0 +1,18 @@
+name = "oasis-spectral-series"
+defaultTargets = ["OasisSpectralSeries"]
+
+[[lean_lib]]
+name = "OasisSpectralSeries"
+srcDir = "formal_proofs"
+roots = [
+  "Paper42_WeilGUE_Spec",
+  "Paper43_Ln10ZetaPotential_Spec",
+  "Paper47_HilbertPolyaDuality_Spec",
+  "Paper48_SpectralCompendium_Spec",
+  "Paper49_AsymptoticGUE10k_Spec",
+  "Paper50_MontgomeryBerryKeating_Spec",
+  "Paper51_MultiDecadeResolution_Spec",
+  "Paper52_P53ClinicalTriage_Spec",
+  "Paper53_GUEProteostaticStability_Spec",
+  "OasisSpectralSeries"
+]
