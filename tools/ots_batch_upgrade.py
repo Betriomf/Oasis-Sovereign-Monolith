@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """
-Revisa todos los certificados .ots en vault/, ejecuta `ots upgrade` sobre ellos
-y consolida en git (commit + push) únicamente si algún certificado recibió
-atestación de bloque en Bitcoin.
+Demonio ligero y ejecutor bajo demanda para certificados OpenTimestamps en vault/.
+Uso:
+  python3 tools/ots_batch_upgrade.py            # Pasada única
+  python3 tools/ots_batch_upgrade.py --daemon 300  # Bucle ligero cada 300s
 """
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 VAULT_DIR = Path("vault")
 
-def main() -> None:
+def run_once() -> int:
     ots_files = sorted(VAULT_DIR.glob("*.ots"))
     if not ots_files:
         print("ℹ️ No se encontraron archivos .ots en vault/.")
-        return
+        return 0
 
     print(f"⛓️  Auditando {len(ots_files)} certificados OpenTimestamps en {VAULT_DIR}/...")
     upgraded_count = 0
@@ -28,18 +30,17 @@ def main() -> None:
 
     if upgraded_count == 0:
         print("⏳ Ningún certificado .ots nuevo recibió confirmación de bloque en esta pasada.")
-        return
+        return 0
 
     subprocess.run(["git", "add", "vault/*.ots"], check=True)
-    diff_check = subprocess.run(["git", "diff", "--cached", "--quiet"])
-    if diff_check.returncode == 0:
-        return
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        return 0
 
     subprocess.run([
         sys.executable, "tools/oasis_crm.py", "incident", "v25",
         f"Actualizados {upgraded_count} certificados Bitcoin OTS en vault/ mediante ots_batch_upgrade.py",
         f"Consolidados en main {upgraded_count} certificados .ots tras confirmación de bloque en Bitcoin",
-        "Certificados OTS actualizados en batch y consolidados en main"
+        "Certificados OTS actualizados y consolidados en main"
     ], check=True)
     subprocess.run([sys.executable, "tools/oasis_crm.py", "sync"], check=True)
     subprocess.run([
@@ -48,9 +49,23 @@ def main() -> None:
         "vault/bitacora_arquitectura_crm.md",
         "vault/datasets/oasis_crm_sft_dataset.jsonl"
     ], check=True)
-    subprocess.run(["git", "commit", "-m", f"chore(vault): batch upgrade {upgraded_count} Bitcoin OTS attestations"], check=True)
+    subprocess.run(["git", "commit", "-m", f"chore(vault): upgrade {upgraded_count} Bitcoin OTS attestations"], check=True)
     subprocess.run(["git", "push", "origin", "main"], check=True)
     print(f"🚀 {upgraded_count} certificados .ots consolidados en origin/main.")
+    return upgraded_count
+
+def main() -> None:
+    if len(sys.argv) >= 2 and sys.argv[1] == "--daemon":
+        interval = int(sys.argv[2]) if len(sys.argv) >= 3 else 600
+        print(f"🔄 Demonio OTS iniciado (intervalo={interval}s). Pulsa Ctrl+C para detener.")
+        try:
+            while True:
+                run_once()
+                time.sleep(interval)
+        except KeyboardInterrupt:
+            print("\n🛑 Demonio OTS detenido limpiamente.")
+    else:
+        run_once()
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oasis Graphity — Mapa Interactivo de Conocimiento</title>
+  <style>
+    body { margin: 0; background: #0b0f17; color: #e2e8f0; font-family: system-ui, -apple-system, sans-serif; overflow: hidden; }
+    #hud { position: fixed; top: 14px; left: 14px; z-index: 10; background: rgba(15, 23, 42, 0.88); border: 1px solid #334155; border-radius: 10px; padding: 12px 16px; max-width: 360px; backdrop-filter: blur(6px); }
+    #hud h1 { font-size: 15px; margin: 0 0 6px; color: #38bdf8; }
+    #stats { font-size: 12px; color: #94a3b8; margin-bottom: 8px; }
+    #search { width: 100%; box-sizing: border-box; padding: 6px 10px; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; font-size: 13px; }
+    #detail { margin-top: 10px; font-size: 12px; line-height: 1.45; color: #cbd5e1; border-top: 1px solid #1e293b; padding-top: 8px; }
+    a { color: #38bdf8; text-decoration: none; }
+    canvas { display: block; width: 100vw; height: 100vh; cursor: grab; }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <h1>🕸️ Oasis Graphity Explorer</h1>
+    <div id="stats">Cargando grafo...</div>
+    <input id="search" type="text" placeholder="Filtrar nodo, paper o DOI..." />
+    <div id="detail">Haz clic en cualquier nodo para inspeccionar su DOI, tipo y conexiones.</div>
+  </div>
+  <canvas id="c"></canvas>
+  <script>
+    const canvas = document.getElementById("c");
+    const ctx = canvas.getContext("2d");
+    const statsEl = document.getElementById("stats");
+    const detailEl = document.getElementById("detail");
+    const searchEl = document.getElementById("search");
+
+    let W = canvas.width = window.innerWidth;
+    let H = canvas.height = window.innerHeight;
+    window.addEventListener("resize", () => { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; });
+
+    const COLORS = { paper: "#38bdf8", compendium: "#f59e0b", lean: "#a855f7", module: "#10b981", default: "#94a3b8" };
+    let nodes = [], edges = [], nodeMap = {}, selected = null, query = "";
+    let cam = { x: 0, y: 0, zoom: 1 }, dragging = false, dragNode = null, lastMouse = { x: 0, y: 0 };
+
+    fetch("../vault/oasis_graphity.json").then(r => r.json()).then(data => {
+      const rawNodes = data.nodes || {};
+      const keys = Object.keys(rawNodes);
+      keys.forEach((k, i) => {
+        const angle = (2 * Math.PI * i) / Math.max(1, keys.length);
+        const rad = 180 + (i % 7) * 35;
+        const n = Object.assign({ id: k, x: Math.cos(angle) * rad, y: Math.sin(angle) * rad, vx: 0, vy: 0 }, rawNodes[k]);
+        nodes.push(n);
+        nodeMap[k] = n;
+      });
+      edges = (data.edges || []).filter(e => nodeMap[e.from] && nodeMap[e.to]);
+      statsEl.textContent = `${nodes.length} nodos · ${edges.length} aristas · Rueda: zoom · Arrastrar: mover`;
+      requestAnimationFrame(tick);
+    });
+
+    searchEl.addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); });
+
+    function toWorld(sx, sy) {
+      return { x: (sx - W / 2) / cam.zoom - cam.x, y: (sy - H / 2) / cam.zoom - cam.y };
+    }
+
+    canvas.addEventListener("mousedown", e => {
+      const p = toWorld(e.clientX, e.clientY);
+      dragNode = nodes.find(n => Math.hypot(n.x - p.x, n.y - p.y) < 12 / cam.zoom) || null;
+      if (dragNode) {
+        selected = dragNode;
+        const doiLink = selected.doi ? `<br><a href="https://doi.org/${selected.doi}" target="_blank">https://doi.org/${selected.doi}</a>` : "";
+        detailEl.innerHTML = `<strong>${selected.id}</strong> (${selected.type || "nodo"})<br>${selected.summary || selected.title || ""}${doiLink}`;
+      } else {
+        dragging = true;
+      }
+      lastMouse = { x: e.clientX, y: e.clientY };
+    });
+
+    window.addEventListener("mousemove", e => {
+      if (dragNode) {
+        const p = toWorld(e.clientX, e.clientY);
+        dragNode.x = p.x; dragNode.y = p.y; dragNode.vx = 0; dragNode.vy = 0;
+      } else if (dragging) {
+        cam.x += (e.clientX - lastMouse.x) / cam.zoom;
+        cam.y += (e.clientY - lastMouse.y) / cam.zoom;
+        lastMouse = { x: e.clientX, y: e.clientY };
+      }
+    });
+
+    window.addEventListener("mouseup", () => { dragging = false; dragNode = null; });
+    canvas.addEventListener("wheel", e => {
+      e.preventDefault();
+      cam.zoom = Math.max(0.2, Math.min(4.0, cam.zoom * (e.deltaY < 0 ? 1.12 : 0.89)));
+    }, { passive: false });
+
+    function tick() {
+      // Fuerzas ligeras (O(N^2) suave para ~155 nodos)
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        a.vx += -a.x * 0.0015;
+        a.vy += -a.y * 0.0015;
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const dx = b.x - a.x, dy = b.y - a.y;
+          const d2 = dx * dx + dy * dy + 25;
+          const f = 140 / d2;
+          const inv = 1 / Math.sqrt(d2);
+          a.vx -= dx * inv * f; a.vy -= dy * inv * f;
+          b.vx += dx * inv * f; b.vy += dy * inv * f;
+        }
+      }
+      for (const e of edges) {
+        const a = nodeMap[e.from], b = nodeMap[e.to];
+        const dx = b.x - a.x, dy = b.y - a.y;
+        a.vx += dx * 0.008; a.vy += dy * 0.008;
+        b.vx -= dx * 0.008; b.vy -= dy * 0.008;
+      }
+      for (const n of nodes) {
+        if (n === dragNode) continue;
+        n.vx *= 0.85; n.vy *= 0.85;
+        n.x += n.vx; n.y += n.vy;
+      }
+
+      ctx.clearRect(0, 0, W, H);
+      ctx.save();
+      ctx.translate(W / 2, H / 2);
+      ctx.scale(cam.zoom, cam.zoom);
+      ctx.translate(cam.x, cam.y);
+
+      ctx.strokeStyle = "rgba(148, 163, 184, 0.22)";
+      ctx.lineWidth = 1 / cam.zoom;
+      for (const e of edges) {
+        const a = nodeMap[e.from], b = nodeMap[e.to];
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      }
+
+      for (const n of nodes) {
+        const match = !query || n.id.toLowerCase().includes(query) || (n.doi && n.doi.toLowerCase().includes(query)) || (n.summary && n.summary.toLowerCase().includes(query));
+        ctx.globalAlpha = match ? 1.0 : 0.15;
+        ctx.fillStyle = (n === selected) ? "#f43f5e" : (COLORS[n.type] || COLORS.default);
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, (n === selected ? 8 : 5.5) / Math.sqrt(cam.zoom), 0, Math.PI * 2);
+        ctx.fill();
+        if (cam.zoom > 0.85 || n === selected || (query && match)) {
+          ctx.fillStyle = "#e2e8f0";
+          ctx.font = `${10 / Math.sqrt(cam.zoom)}px system-ui`;
+          ctx.fillText(n.id, n.x + 8 / Math.sqrt(cam.zoom), n.y + 3 / Math.sqrt(cam.zoom));
+        }
+      }
+      ctx.restore();
+      requestAnimationFrame(tick);
+    }
+  </script>
+</body>
+</html>
