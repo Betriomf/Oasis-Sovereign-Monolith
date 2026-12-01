@@ -66,6 +66,7 @@ CANONICAL_DOIS = {
     "Paper 59: Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL and OpenQASM 3.0 Quantum Circuit Synthesis (CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24724024",
     "Paper 60: Hybrid Quantum-Classical T_phi Task Scheduling: Zero-Leakage Rydberg State-Vector and RTL Fibonacci Execution (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24724612",
     "Paper 61: Master OVRP Compendium on Hardware Synthesis and Physical Implementation of T_phi Computing (Papers 59–60, CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24725233",
+    "Paper 62: QuantumOS Real-Time Kernel Dispatch and Calmed Spectral Vorticity Damping in T_phi (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24726061",
     "Paper 42: Finite Spectral Verification of Weil Explicit Duality and GUE Level Repulsion in Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24655553",
     "Paper 43: The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657121",
     "Paper 47: Arithmetic–Spectral Discreteness Duality, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657855",

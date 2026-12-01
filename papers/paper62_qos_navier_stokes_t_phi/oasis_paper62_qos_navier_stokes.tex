@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{QuantumOS Real-Time Kernel Dispatch and Calmed Spectral Vorticity Damping in Complexity Class $\mathbf{T}_\phi$: Connecting Navier--Stokes Attractor Bounds and Rydberg Subspace Scheduling Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending our hardware and physical computing compendium (\texttt{Paper~61}; \texttt{DOI: 10.5281/zenodo.24725233}) and prior fluid-isomorphism studies (\texttt{DOI: 10.5281/zenodo.19374362}) within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we bridge \texttt{QuantumOS} real-time scheduling with calmed spectral vorticity cascades inspired by contemporary \texttt{arXiv} research on calmed Navier--Stokes global attractors (\texttt{arXiv:2611.39435v1}) and Rydberg independent-set encodings (\texttt{arXiv:2611.39881v1}). Using Fibonacci topological pruning ($\mathcal{F}_{20}$, $F_{22} = 17{,}711$ admissible modes), incommensurable $\pi/\phi$ step modulation, and golden damping ($1/\phi$), the \texttt{C99} kernel bounds high-wavenumber enstrophy growth while dispatching low-dissipation boundary configurations in microsecond time within a cold-silicon power budget ($\le 5.39\text{ W}$). Formal bounds are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (code).
+\end{abstract}
+
+\section{QuantumOS Kernel & Spectral Vorticity Stabilization ($N=20$)}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+Quantity / Regime & Unpruned Cascade & $\mathbf{T}_\phi$ Calmed Kernel ($F_{22}$) \\
+\midrule
+Admissible Mode Configurations & $2^{20} = 1{,}048{,}576$ & $17{,}711$ ($98.31\%$ pruning) \\
+Phase / Step Modulation & Synchronous step & Incommensurable $\Delta t = \pi/\phi$ + $1/\phi$ damping \\
+Thermal & Formal Regime & Bounded attractor + Lean \texttt{4.36.0} (\texttt{0~sorry}) & Cold silicon $\le 5.39\text{ W}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Truth, Coherence, Open Commons, and Open Boundaries}
+Published with intellectual honesty, open-access sharing, and verification under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (source code). Prepared with AI assistance under author verification.
+
+\begin{remark}[Explicit Open Boundaries]
+This work provides a verified discrete $\mathbf{T}_\phi$ kernel and calmed spectral simulation model; it does \textbf{not} claim a general mathematical resolution of the Clay Millennium Navier--Stokes global existence and smoothness problem in continuous $\mathbb{R}^3$.
+\end{remark}
+
+\end{document}

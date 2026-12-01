@@ -379,6 +379,12 @@
       "instruction": "Resume la fuente verificada: Paper 61 Hardware & Physical Implementation Master Compendium DOI Zenodo",
       "output": "Compendio Maestro OVRP unificando Papers 59 y 60 (DOI: 10.5281/zenodo.24725233).",
       "source": "https://doi.org/10.5281/zenodo.24725233"
+    },
+    {
+      "id": "ref_63",
+      "instruction": "Resume la fuente verificada: Paper 62 QuantumOS Kernel & Calmed Navier-Stokes T_phi DOI Zenodo",
+      "output": "Despacho QuantumOS en T_phi y amortiguamiento espectral de vorticidad (DOI: 10.5281/zenodo.24726061).",
+      "source": "https://doi.org/10.5281/zenodo.24726061"
     }
   ]
 }

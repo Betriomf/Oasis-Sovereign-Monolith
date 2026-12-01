@@ -1076,6 +1076,14 @@
       "doi": "10.5281/zenodo.24725233",
       "summary": "Compendio Maestro OVRP unificando la síntesis hardware RTL/OpenQASM (Paper 59) y el simulador híbrido Apple Silicon (Paper 60).",
       "ref": "papers/paper61_hardware_physical_implementation_compendium/oasis_paper61_hardware_compendium.tex"
+    },
+    "paper62_qos_navier_stokes": {
+      "id": "paper62_qos_navier_stokes",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24726061",
+      "summary": "Despacho del kernel QuantumOS en T_phi y amortiguamiento espectral de vorticidad (con frontera abierta Navier-Stokes).",
+      "ref": "papers/paper62_qos_navier_stokes_t_phi/oasis_paper62_qos_navier_stokes.tex"
     }
   },
   "edges": [
@@ -1743,6 +1751,16 @@
       "from": "paper61_hardware_compendium",
       "rel": "verified_by",
       "to": "Paper61_HardwareCompendium_Spec"
+    },
+    {
+      "from": "paper62_qos_navier_stokes",
+      "rel": "verified_by",
+      "to": "Paper62_QOSNavierStokes_Spec"
+    },
+    {
+      "from": "paper62_qos_navier_stokes",
+      "rel": "extends",
+      "to": "paper61_hardware_compendium"
     }
   ]
 }

@@ -22,5 +22,6 @@ roots = [
   "Paper59_FPGAQuantumHardware_Spec",
   "Paper60_HybridRTLRydberg_Spec",
   "Paper61_HardwareCompendium_Spec",
+  "Paper62_QOSNavierStokes_Spec",
   "OasisSpectralSeries"
 ]

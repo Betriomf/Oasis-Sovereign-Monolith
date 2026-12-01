@@ -1,6 +1,6 @@
 {
-  "total_records": 126,
-  "published_count": 125,
+  "total_records": 127,
+  "published_count": 126,
   "draft_count": 1,
   "counts_by_category": {
     "Exploratorios y Temas Diversos": 33,
@@ -10,7 +10,7 @@
     "OVRP, Verificación Formal y Auditoría": 24,
     "Teoría de Números, Primos y Hipótesis de Riemann": 8,
     "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2,
-    "Arquitectura Soberana, OVRP y Verificación Formal": 7
+    "Arquitectura Soberana, OVRP y Verificación Formal": 8
   },
   "records": [
     {
@@ -1146,6 +1146,15 @@
       "license": "CC-BY-SA-4.0",
       "category": "Arquitectura Soberana, OVRP y Verificación Formal",
       "title": "Master OVRP Compendium on Hardware Synthesis and Physical Implementation of T_phi Computing: Unifying FPGA RTL, OpenQASM 3.0 Rydberg Circuits, and Apple Silicon Emulation (Papers 59–60)"
+    },
+    {
+      "id": "24726061",
+      "doi": "10.5281/zenodo.24726061",
+      "date": "2026-12-01",
+      "state": "published",
+      "license": "CC-BY-SA-4.0",
+      "category": "Arquitectura Soberana, OVRP y Verificación Formal",
+      "title": "QuantumOS Real-Time Kernel Dispatch and Calmed Spectral Vorticity Damping in Complexity Class T_phi: Connecting Navier-Stokes Attractor Bounds and Rydberg Subspace Scheduling Under OVRP"
     }
   ]
 }
