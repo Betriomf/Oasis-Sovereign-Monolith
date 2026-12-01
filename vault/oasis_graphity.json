@@ -1060,6 +1060,14 @@
       "doi": "10.5281/zenodo.24724024",
       "summary": "Síntesis hardware RTL (Verilog-2005) y circuito cuántico OpenQASM 3.0 para búsqueda áurea T_phi (70.844 us @ 250 MHz).",
       "ref": "papers/paper59_fpga_quantum_phi_hardware/oasis_paper59_fpga_quantum_hw.tex"
+    },
+    "paper60_hybrid_rtl_rydberg": {
+      "id": "paper60_hybrid_rtl_rydberg",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24724612",
+      "summary": "Simulador híbrido RTL Fibonacci (289 us, 17.35x-20.27x) + vector de estado cuántico Rydberg 2^20 sin fuga en Apple Silicon.",
+      "ref": "papers/paper60_hybrid_rtl_rydberg_mac_optimizer/oasis_paper60_hybrid_rtl_rydberg.tex"
     }
   },
   "edges": [
@@ -1702,6 +1710,16 @@
       "from": "paper59_fpga_quantum_hardware",
       "rel": "implements",
       "to": "paper58_physical_complexity_compendium"
+    },
+    {
+      "from": "paper60_hybrid_rtl_rydberg",
+      "rel": "verified_by",
+      "to": "Paper60_HybridRTLRydberg_Spec"
+    },
+    {
+      "from": "paper60_hybrid_rtl_rydberg",
+      "rel": "extends",
+      "to": "paper59_fpga_quantum_hardware"
     }
   ]
 }

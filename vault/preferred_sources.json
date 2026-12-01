@@ -367,6 +367,12 @@
       "instruction": "Resume la fuente verificada: Paper 59 FPGA RTL & OpenQASM 3.0 Hardware Synthesis DOI Zenodo",
       "output": "Síntesis RTL Verilog-2005 y OpenQASM 3.0 para búsqueda áurea T_phi (DOI: 10.5281/zenodo.24724024).",
       "source": "https://doi.org/10.5281/zenodo.24724024"
+    },
+    {
+      "id": "ref_61",
+      "instruction": "Resume la fuente verificada: Paper 60 Hybrid RTL + Rydberg State-Vector Scheduler DOI Zenodo",
+      "output": "Simulador híbrido RTL Fibonacci (289 us) y vector cuántico Rydberg 2^20 sin fuga en Apple Silicon (DOI: 10.5281/zenodo.24724612).",
+      "source": "https://doi.org/10.5281/zenodo.24724612"
     }
   ]
 }

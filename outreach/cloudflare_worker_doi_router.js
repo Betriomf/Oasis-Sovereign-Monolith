@@ -22,6 +22,7 @@ const DOI_ROUTES = {
   "/p57": "https://doi.org/10.5281/zenodo.24723269",
   "/p58": "https://doi.org/10.5281/zenodo.24723329",
   "/p59": "https://doi.org/10.5281/zenodo.24724024",
+  "/p60": "https://doi.org/10.5281/zenodo.24724612",
   "/compendium": "https://doi.org/10.5281/zenodo.24657943"
 };
 

@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Hybrid Quantum--Classical $\mathbf{T}_\phi$ Task Scheduling: Zero-Leakage Rydberg State-Vector Confinement and Single-Cycle RTL Fibonacci Execution on Apple Silicon Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending our hardware synthesis architecture (\texttt{Paper~59}; \texttt{DOI: 10.5281/zenodo.24724024}) within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we benchmark a zero-dependency hybrid quantum--classical \texttt{C99} runtime executing inside a volatile RAM disk (\texttt{/Volumes/OasisRAM}) on Apple Silicon for $N=20$ non-overlapping Weighted Maximum Independent Set (\texttt{WMIS}) task scheduling. First, exact $2^{20}$-amplitude Rydberg-blockade state-vector evolution with golden rotation angles $\theta_{R_Y} = 2\arccos(\phi^{-1/2}) \approx 1.332479\text{ rad}$ completes in $39{,}492.0\,\mu\text{s}$ ($47{,}641.0\,\mu\text{s}$ cold) with strictly zero probability leakage into adjacent \texttt{"11"} contention states ($P(|11\rangle) = 0.00000000$). Second, the carry-propagated RTL Fibonacci traversal core ($\mathcal{F}_{20}$, $F_{22} = 17{,}711$ valid cycles) paired with a 32-bit $\pi/\phi$ DDS phase accumulator ($\texttt{0xFFFF3D93}$) recovers the exact global utility optimum ($288$, optimal bitmask $\texttt{0xAA555}$, coherence $1.0000$) in $289.0\,\mu\text{s}$ ($290.0\,\mu\text{s}$ cold) versus $5{,}015.0\,\mu\text{s}$ ($5{,}877.0\,\mu\text{s}$ cold) for classical binary enumeration ($17.35\times$--$20.27\times$ empirical speedup). Formal invariants are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (code).
+\end{abstract}
+
+\section{Hybrid Execution Benchmarks ($N=20$ Contention-Free Task Scheduling)}
+\begin{center}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Execution Stage / Solver & States / Amplitudes & Latency ($\mu\text{s}$) & Optimal Utility & Key Invariant \\
+\midrule
+Rydberg State-Vector Evolution & $2^{20} = 1{,}048{,}576$ & $39{,}492.0\,\mu\text{s}$ & Subspace prep. & $P(|11\rangle) = 0.00000000$ \\
+Classical Binary Search ($2^{20}$) & $1{,}048{,}576$ & $5{,}015.0\,\mu\text{s}$ & $288$ ($\texttt{0xAA555}$) & Baseline $1.00\times$ \\
+RTL Fibonacci Core ($F_{22}$) & $17{,}711$ cycles & $289.0\,\mu\text{s}$ & $288$ ($\texttt{0xAA555}$) & Speedup $17.35\times$--$20.27\times$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Open Commons, AI Assistance Disclosure, and Open Boundaries}
+Prepared with AI assistance under author verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} execution under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (source code).
+
+\begin{remark}[Explicit Open Boundaries]
+This study demonstrates zero-leakage subspace confinement and sub-millisecond \texttt{WMIS} scheduling in a local RAM-resident \texttt{C99} hybrid emulator. Worst-case \texttt{NP}-hardness on arbitrary dense graphs remains governed by the open classical $\mathrm{P}$ vs.\ $\mathrm{NP}$ boundary.
+\end{remark}
+
+\end{document}

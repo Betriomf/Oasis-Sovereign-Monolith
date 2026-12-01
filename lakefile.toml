@@ -20,5 +20,6 @@ roots = [
   "Paper57_3SATPhaseTransitionPhi_Spec",
   "Paper58_PhysicalComplexityCompendium_Spec",
   "Paper59_FPGAQuantumHardware_Spec",
+  "Paper60_HybridRTLRydberg_Spec",
   "OasisSpectralSeries"
 ]
