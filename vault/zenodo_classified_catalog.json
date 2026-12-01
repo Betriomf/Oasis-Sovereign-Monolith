@@ -1,6 +1,6 @@
 {
-  "total_records": 119,
-  "published_count": 118,
+  "total_records": 120,
+  "published_count": 119,
   "draft_count": 1,
   "counts_by_category": {
     "Exploratorios y Temas Diversos": 33,
@@ -9,7 +9,8 @@
     "Q-OS, Sistemas Cuánticos y Ruido/Entropía": 6,
     "OVRP, Verificación Formal y Auditoría": 24,
     "Teoría de Números, Primos y Hipótesis de Riemann": 8,
-    "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2
+    "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2,
+    "Arquitectura Soberana, OVRP y Verificación Formal": 1
   },
   "records": [
     {
@@ -1082,6 +1083,15 @@
       "license": "CC-BY-SA-4.0",
       "category": "Teoría de Números, Primos y Hipótesis de Riemann",
       "title": "Master OVRP Compendium on Quantum Spectral Rigidity, Riemann Zeta Zeros, and Proteostatic Stability: Unifying Papers 42, 43, and 47–53"
+    },
+    {
+      "id": "24715540",
+      "doi": "10.5281/zenodo.24715540",
+      "date": "2026-12-01",
+      "state": "published",
+      "license": "CC-BY-SA-4.0",
+      "category": "Arquitectura Soberana, OVRP y Verificación Formal",
+      "title": "Topological Fibonacci State-Space Compression (phi^N), Incommensurable pi/phi Path-Integral Scheduling, and Formal Complexity Boundaries Under OVRP"
     }
   ]
 }

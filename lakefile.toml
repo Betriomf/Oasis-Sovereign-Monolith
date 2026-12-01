@@ -15,5 +15,6 @@ roots = [
   "Paper52_P53ClinicalTriage_Spec",
   "Paper53_GUEProteostaticStability_Spec",
   "Paper54_MasterCompendium_Spec",
+  "Paper55_PhiIrrationalComplexity_Spec",
   "OasisSpectralSeries"
 ]

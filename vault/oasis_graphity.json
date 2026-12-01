@@ -1020,6 +1020,14 @@
       "doi": "10.5281/zenodo.24664544",
       "summary": "Compendio Maestro OVRP cerrando el ciclo espectral-biofísico (Papers 42, 43, 47, 48, 49, 50, 51, 52 y 53).",
       "ref": "papers/paper54_spectral_biophysical_master_compendium/oasis_paper54_master_compendium.tex"
+    },
+    "paper55_phi_irrational_complexity": {
+      "id": "paper55_phi_irrational_complexity",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0",
+      "doi": "10.5281/zenodo.24715540",
+      "summary": "Compresión topológica de Fibonacci (phi^N) y planificación por interferencia en tiempo irracional pi/phi con fronteras formales P vs. NP.",
+      "ref": "papers/paper55_phi_irrational_computational_complexity/oasis_paper55_phi_complexity.tex"
     }
   },
   "edges": [
@@ -1602,6 +1610,16 @@
       "from": "paper54_master_compendium",
       "rel": "verified_by",
       "to": "Paper54_MasterCompendium_Spec"
+    },
+    {
+      "from": "paper55_phi_irrational_complexity",
+      "rel": "verified_by",
+      "to": "Paper55_PhiIrrationalComplexity_Spec"
+    },
+    {
+      "from": "paper55_phi_irrational_complexity",
+      "rel": "extends",
+      "to": "paper54_master_compendium"
     }
   ]
 }

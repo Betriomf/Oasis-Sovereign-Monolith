@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://betriomf.github.io/Oasis-Sovereign-Monolith/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://betriomf.github.io/Oasis-Sovereign-Monolith/outreach/index.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://betriomf.github.io/Oasis-Sovereign-Monolith/outreach/feed.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://betriomf.github.io/Oasis-Sovereign-Monolith/outreach/sitemap.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -613,6 +613,11 @@
   <url>
     <loc>https://doi.org/10.5281/zenodo.24664544</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doi.org/10.5281/zenodo.24715540</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

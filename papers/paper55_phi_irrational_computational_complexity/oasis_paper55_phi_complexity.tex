@@ -1,0 +1,49 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Topological Fibonacci State-Space Compression ($\phi^N$), Incommensurable $\pi/\phi$ Path-Integral Scheduling, and Formal Complexity Boundaries Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Initiating the computational complexity and physical-scheduling series of the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}) following the spectral--biophysical master synthesis (\texttt{Paper~54}; \texttt{DOI: 10.5281/zenodo.24664544}), we analyze three physical mechanisms proposed for analog and wave-interference solvers: (i) hard-core Fibonacci mesh state compression ($\Omega_N = F_{N+2} \sim \phi^N$), which forbids adjacent \texttt{"11"} excitations and contracts the accessible state space relative to the unconstrained $2^N$ binary hypercube ($F_{34}/2^{32} = 0.002148$, yielding a $27.70\%$ Landauer erasure entropy reduction at $N=32$ and asymptotic per-bit reduction $1 - \log_2 \phi \approx 30.58\%$); (ii) path-integral phase sampling under an incommensurable golden-ratio clock step $\Delta t = \pi/\phi$, which eliminates spurious periodic phase-locking (\emph{aliasing}) on degenerate suboptimal branches present under integer rational clocks ($\Delta t = 1$); and (iii) laminar informational damping above the decadic threshold $F > \ln(10)\, k_B T H$. Machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) and verified in deterministic \texttt{C99} under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+\end{abstract}
+
+\section{Fibonacci Mesh Compression and Landauer Entropy Savings}
+For a register of $N$ coupled degrees of freedom subject to nearest-neighbor exclusion (\texttt{"11"} veto), the number of valid microstates satisfies $\Omega_N = F_{N+2}$, with asymptotic branching factor $\lim_{N\to\infty} F_{N+2}/F_{N+1} = \phi = \frac{1+\sqrt{5}}{2} \approx 1.618034$:
+
+\begin{center}
+\small
+\begin{tabular}{cccccc}
+\toprule
+Variables $N$ & Unconstrained $2^N$ & Fibonacci Mesh $F_{N+2}$ & Ratio $F_{N+2}/2^N$ & Growth $F_{N+2}/F_{N+1}$ & Landauer Saving \\
+\midrule
+$4$ & $16$ & $13$ & $0.812500$ & $1.625000$ & $7.49\%$ \\
+$8$ & $256$ & $89$ & $0.347656$ & $1.618182$ & $19.05\%$ \\
+$16$ & $65{,}536$ & $4{,}181$ & $0.063797$ & $1.618034$ & $24.81\%$ \\
+$32$ & $4{,}294{,}967{,}296$ & $9{,}227{,}465$ & $0.002148$ & $1.618034$ & $27.70\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Incommensurable $\pi/\phi$ Clock vs.\ Spurious Rational Aliasing}
+When evaluating $B=64$ competing paths over $K=200$ steps with integer action separations $\Delta S_b = 2k$, a synchronous integer clock ($\Delta t = 1$) induces constructive resonance on suboptimal branches ($\mathrm{SNR}_{\mathrm{rat}} = 2764.20$ due to spurious phase-locking of false positives), whereas an incommensurable step $\Delta t = \pi/\phi$ prevents periodic phase alignment across non-minimal trajectories ($\mathrm{SNR}_{\mathrm{irr}} = 504.36$) while preserving coherent accumulation along the minimal-action geodesic ($\Delta S = 0$).
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} and \texttt{AGPL-3.0-or-later}.
+
+\begin{remark}[Explicit Open Boundaries on $\mathrm{P}$ vs.\ $\mathrm{NP}$]
+This work characterizes state-space pruning and phase-aliasing suppression in physical wave/thermodynamic models. It does \textbf{not} claim or constitute a mathematical proof of $\mathrm{P} = \mathrm{NP}$ or $\mathrm{P} \neq \mathrm{NP}$ on standard deterministic Turing machines, which remains an open problem of the Clay Mathematics Institute.
+\end{remark}
+
+\end{document}
