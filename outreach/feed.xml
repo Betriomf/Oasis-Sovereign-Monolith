@@ -5,7 +5,21 @@
     <link>https://github.com/Betriomf/Oasis-Sovereign-Monolith</link>
     <description>Open-access, formally verified computational biophysics and informational thermodynamics working papers (CC-BY-SA-4.0 / AGPL-3.0).</description>
     <lastBuildDate>Tue, 01 Dec 2026 20:15:46 +0000</lastBuildDate>
+        <item>
+      <title>Paper 64: Formal Verification of Zero-Knowledge Ephemeral Memory Lifecycles and Post-Quantum Vaults (OVRP)</title>
+      <link>https://doi.org/10.5281/zenodo.24729903</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24729903</guid>
+      <pubDate>Tue, 01 Dec 2026 21:30:00 +0000</pubDate>
+      <description>Bóveda zero-knowledge local-first (AES-256-GCM, OPFS), ciclo de vida efímero de claves y zeroización verificada en RAM (Lean 4.36.0 0 sorry + C99 + Bitcoin OTS, CC-BY-SA-4.0 / AGPL-3.0).</description>
+    </item>
     <item>
+      <title>Paper 63: Formal Audit of RSA Primitives, AES-256-GCM, and Post-Quantum Lattice Cryptography (ML-KEM / ML-DSA)</title>
+      <link>https://doi.org/10.5281/zenodo.24729288</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24729288</guid>
+      <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+      <description>Auditoría formal y numérica de factorización RSA frente a escalas reales, cota de profundidad Grover para AES-256 (~2^128) y transición a retículos post-cuánticos ML-KEM / ML-DSA (CC-BY-SA-4.0 / AGPL-3.0).</description>
+    </item>
+  <item>
       <title>Discrete Chaperone Energetic Triage of Clinical TP53 Hotspot Variants (R175H, R248Q, R273H, R249S, G245S, R282W) Under OVRP</title>
       <link>https://doi.org/10.5281/zenodo.24663900</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.24663900</guid>
