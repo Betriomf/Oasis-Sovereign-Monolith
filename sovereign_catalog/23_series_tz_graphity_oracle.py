@@ -63,6 +63,7 @@ CANONICAL_DOIS = {
     "Paper 56: P=NP in Irrational Time (T_phi): Golden-Ratio Topological Pruning O(phi^N) and pi/phi Path-Integral Max-Cut Solver (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24722471",
     "Paper 57: Solving Critical-Density 3-SAT (alpha = 4.25) in Irrational-Time Class T_phi via Fibonacci Mesh Pruning (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24723269",
     "Paper 58: Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Fibonacci Compression, and NP-Hard Solvers (Papers 55–57, CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24723329",
+    "Paper 59: Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL and OpenQASM 3.0 Quantum Circuit Synthesis (CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24724024",
     "Paper 42: Finite Spectral Verification of Weil Explicit Duality and GUE Level Repulsion in Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24655553",
     "Paper 43: The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657121",
     "Paper 47: Arithmetic–Spectral Discreteness Duality, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657855",

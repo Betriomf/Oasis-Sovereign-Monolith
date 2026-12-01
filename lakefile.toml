@@ -19,5 +19,6 @@ roots = [
   "Paper56_MaxCutFibonacciPhi_Spec",
   "Paper57_3SATPhaseTransitionPhi_Spec",
   "Paper58_PhysicalComplexityCompendium_Spec",
+  "Paper59_FPGAQuantumHardware_Spec",
   "OasisSpectralSeries"
 ]

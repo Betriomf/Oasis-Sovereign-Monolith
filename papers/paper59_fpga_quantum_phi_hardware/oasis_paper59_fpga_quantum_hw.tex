@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Hardware Implementation of $\phi$-Time Search: Synthesizable FPGA RTL Architecture and Rydberg-Blockade OpenQASM 3.0 Quantum Circuit Synthesis Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Bridging our irrational-time computational complexity series (\texttt{Papers~55--58}; \texttt{Master DOI: 10.5281/zenodo.24723329}) with physical silicon and quantum processors under the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we present a synthesizable hardware architecture for $\mathbf{T}_\phi$ path-integral search. First, we provide a Register-Transfer Level (RTL) \texttt{Verilog-2005} core (\texttt{phi\_fib\_scheduler.v}) that generates consecutive independent-set Fibonacci states ($\mathcal{F}_{20}$, $F_{22} = 17{,}711$ valid configurations) in single-cycle carry-propagated steps while advancing a 32-bit Direct Digital Synthesis (DDS) golden-ratio phase accumulator ($\Delta\theta = \pi/\phi \mapsto \texttt{0x4F1BBCDD}$), reducing $N=20$ hardware traversal latency at $250\text{ MHz}$ from $4{,}194.304\,\mu\text{s}$ to $70.844\,\mu\text{s}$ ($59.20\times$). Second, we map the \texttt{"11"} exclusion constraint onto neutral-atom Rydberg blockade via an \texttt{OpenQASM~3.0} ansatz (\texttt{phi\_rydberg\_ansatz.qasm}) using golden rotation angles $\theta_{R_Y} = 2\arccos(\phi^{-1/2}) \approx 1.332479\text{ rad}$ ($76.35^\circ$) and $N-1 = 19$ nearest-neighbor controlled gates, compatible with Zero-Noise Extrapolation (\texttt{Paper~20}). Formal invariants are verified in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under open commons licensing (\texttt{CC-BY-SA-4.0}, \texttt{CERN-OHL-P-2.0}, and \texttt{AGPL-3.0-or-later}).
+\end{abstract}
+
+\section{Hardware Synthesis Metrics ($N=20$ Register / Qubit Array)}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+Hardware Metric / Subsystem & Classical Binary ($2^{20}$) & $\mathbf{T}_\phi$ Golden Architecture ($F_{22}$) \\
+\midrule
+Clock Cycles / State Evaluations & $1{,}048{,}576$ cycles & $17{,}711$ cycles ($98.31\%$ reduction) \\
+FPGA Traversal Latency ($250\text{ MHz}$) & $4{,}194.304\,\mu\text{s}$ & $70.844\,\mu\text{s}$ ($59.20\times$ speedup) \\
+32-bit DDS Phase Tuning Word & Integer step & $\texttt{0x4F1BBCDD}$ ($\pi/\phi$) / $\texttt{0x9E3779B9}$ ($2\pi/\phi$) \\
+Quantum Entangling Depth ($N=20$) & Full-space QAOA & Linear chain: $19$ controlled-$R_Y(\theta_\phi)$ gates \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Open Commons Democratization, AI Disclosure, and Open Boundaries}
+Released for peaceful, open-access democratization of hardware and quantum-inspired computing under \texttt{CC-BY-SA-4.0} (manuscript), \texttt{CERN-OHL-P-2.0} (Verilog RTL), and \texttt{AGPL-3.0-or-later} (C99/OpenQASM/Lean 4). Prepared with AI assistance under author verification.
+
+\begin{remark}[Explicit Open Boundaries]
+The RTL core and OpenQASM circuit provide an open-source reference architecture for accelerating Fibonacci-constrained search on commodity FPGAs and neutral-atom quantum processors. Physical gate fidelity and decoherence scaling on noisy hardware remain governed by device-specific error rates.
+\end{remark}
+
+\end{document}

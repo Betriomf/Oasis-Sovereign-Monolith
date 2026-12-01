@@ -129,7 +129,7 @@ echo "ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY."
 <!-- OASIS_THEMATIC_INDEX_START -->
 ## Índice Temático por Áreas de Investigación (Catálogo Zenodo)
 
-Navegación estructurada de los **123 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
+Navegación estructurada de los **124 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
 
 ### Teoría de Números, Primos e Hipótesis de Riemann (17 publicaciones)
 
@@ -188,8 +188,9 @@ Navegación estructurada de los **123 DOIs** publicados bajo licencias abiertas 
 - **[2026-03-30]** ABSOLUTE VICTORY: Universal Unification of Information and Thermodynamics (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19335529
 - **[2026-02-10]** The Oasis Trilogy: Computational Gravity, Fibonacci Geometry, and the Euler Engine (ODSC v1.0 Framework). (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.18599288
 
-### Arquitectura Soberana, OVRP y Verificación Formal (75 publicaciones)
+### Arquitectura Soberana, OVRP y Verificación Formal (76 publicaciones)
 
+- **[2026-12-01]** Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL Architecture and Rydberg-Blockade OpenQASM 3.0 Quantum Circuit Synthesis Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24724024
 - **[2026-12-01]** Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Topological Fibonacci Compression, and NP-Hard Path-Integral Solvers: Unifying Papers 55–57 (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24723329
 - **[2026-12-01]** Solving Critical-Density 3-SAT (alpha = M/N = 4.25) in Irrational-Time Complexity Class T_phi via Fibonacci Mesh Pruning and pi/phi Path Interference Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24723269
 - **[2026-12-01]** P=NP in Irrational Time (T_phi): A Golden-Ratio Topological Pruning and pi/phi Path-Integral Approach to Max-Cut Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24722471
@@ -278,3 +279,4 @@ Navegación estructurada de los **123 DOIs** publicados bajo licencias abiertas 
 - **Paper 56: P=NP in Irrational Time (T_phi): Golden-Ratio Topological Pruning O(phi^N) and pi/phi Path-Integral Max-Cut Solver (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24722471
 - **Paper 57: Solving Critical-Density 3-SAT (alpha = 4.25) in Irrational-Time Class T_phi via Fibonacci Mesh Pruning (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24723269
 - **Paper 58: Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Fibonacci Compression, and NP-Hard Solvers (Papers 55–57, CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24723329
+- **Paper 59: Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL and OpenQASM 3.0 Quantum Circuit Synthesis (CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24724024

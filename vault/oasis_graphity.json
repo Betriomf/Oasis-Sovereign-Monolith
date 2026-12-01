@@ -1052,6 +1052,14 @@
       "doi": "10.5281/zenodo.24723329",
       "summary": "Compendio Maestro OVRP cerrando el ciclo de complejidad física T_phi (Papers 55, 56 y 57).",
       "ref": "papers/paper58_physical_complexity_master_compendium/oasis_paper58_physical_complexity_compendium.tex"
+    },
+    "paper59_fpga_quantum_hardware": {
+      "id": "paper59_fpga_quantum_hardware",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24724024",
+      "summary": "Síntesis hardware RTL (Verilog-2005) y circuito cuántico OpenQASM 3.0 para búsqueda áurea T_phi (70.844 us @ 250 MHz).",
+      "ref": "papers/paper59_fpga_quantum_phi_hardware/oasis_paper59_fpga_quantum_hw.tex"
     }
   },
   "edges": [
@@ -1684,6 +1692,16 @@
       "from": "paper58_physical_complexity_compendium",
       "rel": "verified_by",
       "to": "Paper58_PhysicalComplexityCompendium_Spec"
+    },
+    {
+      "from": "paper59_fpga_quantum_hardware",
+      "rel": "verified_by",
+      "to": "Paper59_FPGAQuantumHardware_Spec"
+    },
+    {
+      "from": "paper59_fpga_quantum_hardware",
+      "rel": "implements",
+      "to": "paper58_physical_complexity_compendium"
     }
   ]
 }

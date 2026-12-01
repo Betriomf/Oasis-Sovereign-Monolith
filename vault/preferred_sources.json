@@ -361,6 +361,12 @@
       "instruction": "Resume la fuente verificada: Paper 58 Physical Complexity Master Compendium DOI Zenodo (Papers 55–57)",
       "output": "Compendio Maestro OVRP cerrando el ciclo de complejidad física T_phi (Papers 55–57) (DOI: 10.5281/zenodo.24723329).",
       "source": "https://doi.org/10.5281/zenodo.24723329"
+    },
+    {
+      "id": "ref_60",
+      "instruction": "Resume la fuente verificada: Paper 59 FPGA RTL & OpenQASM 3.0 Hardware Synthesis DOI Zenodo",
+      "output": "Síntesis RTL Verilog-2005 y OpenQASM 3.0 para búsqueda áurea T_phi (DOI: 10.5281/zenodo.24724024).",
+      "source": "https://doi.org/10.5281/zenodo.24724024"
     }
   ]
 }
