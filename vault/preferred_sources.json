@@ -355,6 +355,12 @@
       "instruction": "Resume la fuente verificada: Paper 57 Critical-Density 3-SAT (alpha=4.25) on T_phi DOI Zenodo",
       "output": "Resolución exacta de 3-SAT en transición de fase alpha=4.25 (N=20, M=85) en clase T_phi (DOI: 10.5281/zenodo.24723269).",
       "source": "https://doi.org/10.5281/zenodo.24723269"
+    },
+    {
+      "id": "ref_59",
+      "instruction": "Resume la fuente verificada: Paper 58 Physical Complexity Master Compendium DOI Zenodo (Papers 55–57)",
+      "output": "Compendio Maestro OVRP cerrando el ciclo de complejidad física T_phi (Papers 55–57) (DOI: 10.5281/zenodo.24723329).",
+      "source": "https://doi.org/10.5281/zenodo.24723329"
     }
   ]
 }

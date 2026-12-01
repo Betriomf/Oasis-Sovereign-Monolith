@@ -1,6 +1,6 @@
 {
-  "total_records": 122,
-  "published_count": 121,
+  "total_records": 123,
+  "published_count": 122,
   "draft_count": 1,
   "counts_by_category": {
     "Exploratorios y Temas Diversos": 33,
@@ -10,7 +10,7 @@
     "OVRP, Verificación Formal y Auditoría": 24,
     "Teoría de Números, Primos y Hipótesis de Riemann": 8,
     "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2,
-    "Arquitectura Soberana, OVRP y Verificación Formal": 3
+    "Arquitectura Soberana, OVRP y Verificación Formal": 4
   },
   "records": [
     {
@@ -1110,6 +1110,15 @@
       "license": "CC-BY-SA-4.0",
       "category": "Arquitectura Soberana, OVRP y Verificación Formal",
       "title": "Solving Critical-Density 3-SAT (alpha = M/N = 4.25) in Irrational-Time Complexity Class T_phi via Fibonacci Mesh Pruning and pi/phi Path Interference Under OVRP"
+    },
+    {
+      "id": "24723329",
+      "doi": "10.5281/zenodo.24723329",
+      "date": "2026-12-01",
+      "state": "published",
+      "license": "CC-BY-SA-4.0",
+      "category": "Arquitectura Soberana, OVRP y Verificación Formal",
+      "title": "Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Topological Fibonacci Compression, and NP-Hard Path-Integral Solvers: Unifying Papers 55–57"
     }
   ]
 }

@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.3cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Master OVRP Compendium on Irrational-Time Complexity Class $\mathbf{T}_\phi$, Topological Fibonacci Compression, and \texttt{NP}-Hard Path-Integral Solvers: Unifying Papers 55--57}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present the Master Compendium closing the physical-computational complexity cycle of the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), integrating \texttt{Papers~55, 56,} and \texttt{57}. Together, these studies formalize complexity class $\mathbf{T}_\phi$---defined by hard-core Fibonacci state-space pruning ($\Omega_N = F_{N+2} \sim \phi^N$) and incommensurable golden-ratio phase scheduling ($\Delta t = \pi/\phi$) under decadic thermodynamic damping $\beta = \ln(10)/M$---and validate deterministic \texttt{C99} solvers across frustrated \texttt{Max-Cut} ($N=8\dots 28$, up to $99.69\%$ pruning and $277.12\times$ speedup) and critical-density \texttt{3-SAT} ($N=20, M=85, \alpha=4.25$, $85/85$ clauses satisfied with $11.58\times$ speedup). All algebraic invariants are machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (source code).
+\end{abstract}
+
+\section{Unified Genealogy and Sealed Benchmarks (Papers 55--57)}
+\begin{center}
+\scriptsize
+\begin{tabular}{llll}
+\toprule
+Paper & Zenodo DOI & Problem / Scope & Verified Benchmark Result \\
+\midrule
+\texttt{Paper 55} & \texttt{10.5281/zenodo.24715540} & Fibonacci Mesh \& $\pi/\phi$ Clock & $27.70\%$ Landauer saving ($N=32$); spurious aliasing suppression \\
+\texttt{Paper 56} & \texttt{10.5281/zenodo.24722471} & Class $\mathbf{T}_\phi$ \& \texttt{Max-Cut} $O(E\phi^N)$ & $99.69\%$ pruning ($N=28$, $277.12\times$); $40/50$ exact optimum ($N=20$) \\
+\texttt{Paper 57} & \emph{Linked in Zenodo metadata} & Critical \texttt{3-SAT} ($\alpha=4.25$) & $98.31\%$ pruning ($N=20, M=85$); $85/85$ satisfied ($11.58\times$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (source code).
+
+\begin{remark}[Explicit Open Boundaries]
+The complexity class $\mathbf{T}_\phi$ establishes an exponential relative speedup $(2/\phi)^N \approx 1.2361^N$ over unconstrained binary enumeration for problems whose optimal witnesses satisfy independent-set adjacency constraints. Asymptotic scaling remains $O(\phi^N)$ rather than polynomial $O(N^k)$, and the classical Clay Mathematics Institute $\mathrm{P}$ vs.\ $\mathrm{NP}$ problem on deterministic Turing machines remains open.
+\end{remark}
+
+\end{document}

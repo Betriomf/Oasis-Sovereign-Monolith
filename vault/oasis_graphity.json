@@ -1044,6 +1044,14 @@
       "doi": "10.5281/zenodo.24723269",
       "summary": "Resolución exacta de 3-SAT en densidad crítica alpha=4.25 (N=20, M=85 -> 85/85) en clase T_phi con poda 98.31% y speedup 11.58x.",
       "ref": "papers/paper57_3sat_phase_transition_phi_solver/oasis_paper57_3sat_phi.tex"
+    },
+    "paper58_physical_complexity_compendium": {
+      "id": "paper58_physical_complexity_compendium",
+      "type": "compendium",
+      "license": "CC-BY-SA-4.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24723329",
+      "summary": "Compendio Maestro OVRP cerrando el ciclo de complejidad física T_phi (Papers 55, 56 y 57).",
+      "ref": "papers/paper58_physical_complexity_master_compendium/oasis_paper58_physical_complexity_compendium.tex"
     }
   },
   "edges": [
@@ -1656,6 +1664,26 @@
       "from": "paper57_3sat_phase_transition_phi",
       "rel": "extends",
       "to": "paper56_maxcut_fibonacci_phi"
+    },
+    {
+      "from": "paper58_physical_complexity_compendium",
+      "rel": "compiles",
+      "to": "paper55_phi_irrational_complexity"
+    },
+    {
+      "from": "paper58_physical_complexity_compendium",
+      "rel": "compiles",
+      "to": "paper56_maxcut_fibonacci_phi"
+    },
+    {
+      "from": "paper58_physical_complexity_compendium",
+      "rel": "compiles",
+      "to": "paper57_3sat_phase_transition_phi"
+    },
+    {
+      "from": "paper58_physical_complexity_compendium",
+      "rel": "verified_by",
+      "to": "Paper58_PhysicalComplexityCompendium_Spec"
     }
   ]
 }

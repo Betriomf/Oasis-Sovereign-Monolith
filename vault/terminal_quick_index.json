@@ -1,6 +1,6 @@
 {
-  "graphity_nodes": 160,
-  "graphity_edges": 122,
+  "graphity_nodes": 161,
+  "graphity_edges": 126,
   "papers_count": 50,
   "papers": [
     {
@@ -609,9 +609,9 @@
     "OVRP, Verificación Formal y Auditoría": 24,
     "Teoría de Números, Primos y Hipótesis de Riemann": 8,
     "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2,
-    "Arquitectura Soberana, OVRP y Verificación Formal": 3
+    "Arquitectura Soberana, OVRP y Verificación Formal": 4
   },
-  "zenodo_total_records": 122,
-  "zenodo_published": 121,
+  "zenodo_total_records": 123,
+  "zenodo_published": 122,
   "zenodo_drafts": 1
 }
