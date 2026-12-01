@@ -1028,6 +1028,14 @@
       "doi": "10.5281/zenodo.24715540",
       "summary": "Compresión topológica de Fibonacci (phi^N) y planificación por interferencia en tiempo irracional pi/phi con fronteras formales P vs. NP.",
       "ref": "papers/paper55_phi_irrational_computational_complexity/oasis_paper55_phi_complexity.tex"
+    },
+    "paper56_maxcut_fibonacci_phi": {
+      "id": "paper56_maxcut_fibonacci_phi",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24722471",
+      "summary": "Definición de clase T_phi, cota O(E * phi^N) y escalado empírico Max-Cut (N=8..28, poda 99.69%) frente a O(2^N) y O(N^3).",
+      "ref": "papers/paper56_maxcut_fibonacci_phi_solver/oasis_paper56_maxcut_phi.tex"
     }
   },
   "edges": [
@@ -1620,6 +1628,16 @@
       "from": "paper55_phi_irrational_complexity",
       "rel": "extends",
       "to": "paper54_master_compendium"
+    },
+    {
+      "from": "paper56_maxcut_fibonacci_phi",
+      "rel": "verified_by",
+      "to": "Paper56_MaxCutFibonacciPhi_Spec"
+    },
+    {
+      "from": "paper56_maxcut_fibonacci_phi",
+      "rel": "extends",
+      "to": "paper55_phi_irrational_complexity"
     }
   ]
 }

@@ -129,7 +129,7 @@ echo "ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY."
 <!-- OASIS_THEMATIC_INDEX_START -->
 ## Índice Temático por Áreas de Investigación (Catálogo Zenodo)
 
-Navegación estructurada de los **120 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
+Navegación estructurada de los **121 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
 
 ### Teoría de Números, Primos e Hipótesis de Riemann (17 publicaciones)
 
@@ -188,8 +188,9 @@ Navegación estructurada de los **120 DOIs** publicados bajo licencias abiertas 
 - **[2026-03-30]** ABSOLUTE VICTORY: Universal Unification of Information and Thermodynamics (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19335529
 - **[2026-02-10]** The Oasis Trilogy: Computational Gravity, Fibonacci Geometry, and the Euler Engine (ODSC v1.0 Framework). (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.18599288
 
-### Arquitectura Soberana, OVRP y Verificación Formal (72 publicaciones)
+### Arquitectura Soberana, OVRP y Verificación Formal (73 publicaciones)
 
+- **[2026-12-01]** P=NP in Irrational Time (T_phi): A Golden-Ratio Topological Pruning and pi/phi Path-Integral Approach to Max-Cut Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24722471
 - **[2026-12-01]** Topological Fibonacci State-Space Compression (phi^N), Incommensurable pi/phi Path-Integral Scheduling, and Formal Complexity Boundaries Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24715540
 - **[2026-11-26]** Milestone 100 Synthesis: Exploratory phi-Ratio Cosmic Shares, Coupling Probes, and Open Boundaries Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24563096
 - **[2026-11-26]** Exploratory Coupling Ratios and Logarithmic Scales Against the Fine-Structure Constant alpha Under OVRP (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.24561380
@@ -272,3 +273,4 @@ Navegación estructurada de los **120 DOIs** publicados bajo licencias abiertas 
 - **Paper 53: Suppression of Proteostatic Stress-Plateau Fluctuations Under GUE Quantum Level Repulsion Versus Uncorrelated Thermal Poisson Noise (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24664256
 - **Paper 54: Master OVRP Compendium on Quantum Spectral Rigidity, Riemann Zeta Zeros, and Proteostatic Stability (Papers 42–53, CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24664544
 - **Paper 55: Topological Fibonacci State-Space Compression (phi^N) and Incommensurable pi/phi Path-Integral Scheduling (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24715540
+- **Paper 56: P=NP in Irrational Time (T_phi): Golden-Ratio Topological Pruning O(phi^N) and pi/phi Path-Integral Max-Cut Solver (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24722471

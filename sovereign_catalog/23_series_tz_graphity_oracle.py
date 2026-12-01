@@ -60,6 +60,7 @@ CANONICAL_DOIS = {
     "Paper 53: Suppression of Proteostatic Stress-Plateau Fluctuations Under GUE Quantum Level Repulsion Versus Uncorrelated Thermal Poisson Noise (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24664256",
     "Paper 54: Master OVRP Compendium on Quantum Spectral Rigidity, Riemann Zeta Zeros, and Proteostatic Stability (Papers 42–53, CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24664544",
     "Paper 55: Topological Fibonacci State-Space Compression (phi^N) and Incommensurable pi/phi Path-Integral Scheduling (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24715540",
+    "Paper 56: P=NP in Irrational Time (T_phi): Golden-Ratio Topological Pruning O(phi^N) and pi/phi Path-Integral Max-Cut Solver (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24722471",
     "Paper 42: Finite Spectral Verification of Weil Explicit Duality and GUE Level Repulsion in Riemann Zeta Zeros (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24655553",
     "Paper 43: The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657121",
     "Paper 47: Arithmetic–Spectral Discreteness Duality, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context (CC-BY-SA-4.0, Lean 4 & C99)": "https://doi.org/10.5281/zenodo.24657855",

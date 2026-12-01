@@ -343,6 +343,12 @@
       "instruction": "Resume la fuente verificada: Paper 55 Fibonacci Compression & pi/phi Scheduling DOI Zenodo (CC-BY-SA-4.0)",
       "output": "Compresión topológica de Fibonacci (phi^N) y planificación por interferencia en tiempo irracional pi/phi (DOI: 10.5281/zenodo.24715540).",
       "source": "https://doi.org/10.5281/zenodo.24715540"
+    },
+    {
+      "id": "ref_57",
+      "instruction": "Resume la fuente verificada: Paper 56 P=NP in Irrational Time (T_phi) & Max-Cut O(phi^N) DOI Zenodo",
+      "output": "Formalización de clase T_phi, cota O(E * phi^N) y escalado Max-Cut N=8..28 (DOI: 10.5281/zenodo.24722471).",
+      "source": "https://doi.org/10.5281/zenodo.24722471"
     }
   ]
 }
