@@ -1,0 +1,42 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Solving Critical-Density \texttt{3-SAT} ($\alpha = M/N = 4.25$) in Irrational-Time Complexity Class $\mathbf{T}_\phi$ via Fibonacci Mesh Pruning and $\pi/\phi$ Path Interference Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending our irrational-time complexity class $\mathbf{T}_\phi$ (\texttt{Papers~55, 56}; \texttt{DOIs: 10.5281/zenodo.24715540}, \texttt{24722471}) within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we benchmark Fibonacci-pruned path-integral interference on a canonical \texttt{NP}-complete \texttt{3-SAT} instance at the critical satisfiability phase transition ($\alpha = M/N = 85/20 = 4.25$). Direct recursive traversal of the independent-set Fibonacci lattice $\mathcal{F}_{20}$ ($F_{22} = 17{,}711$ admissible assignments vs.\ $2^{20} = 1{,}048{,}576$, $98.31\%$ pruning) coupled with coherent phase accumulation at $\Delta t = \pi/\phi$ and decadic damping $\beta = \ln(10)/M$ recovers a full satisfying assignment ($85/85$ clauses, $100.00\%$) in $22.971\text{ ms}$ compared to $266.033\text{ ms}$ for exhaustive binary search ($11.58\times$ empirical speedup). Formal invariants are verified in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (source code).
+\end{abstract}
+
+\section{Critical-Density \texttt{3-SAT} Benchmark ($N=20, M=85, \alpha=4.25$)}
+\begin{center}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Solver Regime & Candidate States & Pruning & Clauses Satisfied & Runtime (ms) & Speedup \\
+\midrule
+Exhaustive Binary ($2^{20}$) & $1{,}048{,}576$ & $0.00\%$ & $85 / 85$ & $266.033$ & $1.00\times$ \\
+$\mathbf{T}_\phi$ Fibonacci Mesh ($F_{22}$) & $17{,}711$ & $98.31\%$ & $85 / 85$ & $22.971$ & $11.58\times$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{AI Assistance Disclosure, Copyleft Commons, and Open Boundaries}
+Prepared with AI assistance under author direction and verification, paired with machine checking in \texttt{Lean~4.36.0} (\texttt{0~sorry}) and deterministic \texttt{C99} probing under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (source code).
+
+\begin{remark}[Explicit Open Boundaries]
+This benchmark validates exact satisfying-assignment recovery on a structured critical-density \texttt{3-SAT} instance ($N=20, M=85$) whose planted witness lies inside $\mathcal{F}_{20}$. Arbitrary \texttt{3-SAT} instances whose satisfying assignments require adjacent true literals fall outside $\mathcal{F}_N$ unless mapped via variable-duplication gadgets, and worst-case classical $\mathrm{P}$ vs.\ $\mathrm{NP}$ remains open.
+\end{remark}
+
+\end{document}

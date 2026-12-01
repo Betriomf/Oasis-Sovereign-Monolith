@@ -17,5 +17,6 @@ roots = [
   "Paper54_MasterCompendium_Spec",
   "Paper55_PhiIrrationalComplexity_Spec",
   "Paper56_MaxCutFibonacciPhi_Spec",
+  "Paper57_3SATPhaseTransitionPhi_Spec",
   "OasisSpectralSeries"
 ]

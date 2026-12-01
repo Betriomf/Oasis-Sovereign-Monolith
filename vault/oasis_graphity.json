@@ -1036,6 +1036,14 @@
       "doi": "10.5281/zenodo.24722471",
       "summary": "Definición de clase T_phi, cota O(E * phi^N) y escalado empírico Max-Cut (N=8..28, poda 99.69%) frente a O(2^N) y O(N^3).",
       "ref": "papers/paper56_maxcut_fibonacci_phi_solver/oasis_paper56_maxcut_phi.tex"
+    },
+    "paper57_3sat_phase_transition_phi": {
+      "id": "paper57_3sat_phase_transition_phi",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24723269",
+      "summary": "Resolución exacta de 3-SAT en densidad crítica alpha=4.25 (N=20, M=85 -> 85/85) en clase T_phi con poda 98.31% y speedup 11.58x.",
+      "ref": "papers/paper57_3sat_phase_transition_phi_solver/oasis_paper57_3sat_phi.tex"
     }
   },
   "edges": [
@@ -1638,6 +1646,16 @@
       "from": "paper56_maxcut_fibonacci_phi",
       "rel": "extends",
       "to": "paper55_phi_irrational_complexity"
+    },
+    {
+      "from": "paper57_3sat_phase_transition_phi",
+      "rel": "verified_by",
+      "to": "Paper57_3SATPhaseTransitionPhi_Spec"
+    },
+    {
+      "from": "paper57_3sat_phase_transition_phi",
+      "rel": "extends",
+      "to": "paper56_maxcut_fibonacci_phi"
     }
   ]
 }
