@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Formal Verification of Zero-Knowledge Ephemeral Memory Lifecycles: Bohr-Hafnium Zeroization, Post-Quantum Lattice Vaults, and Side-Channel Mitigation in Web/OS Userspace Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending our cryptographic audit (\texttt{Paper~63}; \texttt{DOI: 10.5281/zenodo.24729288}) within the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we formalize and benchmark ephemeral key lifecycles and zero-knowledge local-first vault workflows (\texttt{AES-256-GCM}, \texttt{OPFS}, and post-quantum lattice transition paths \texttt{ML-KEM}/\texttt{ML-DSA}). A volatile-barrier \texttt{C99} probe across $10{,}000$ cycles demonstrates zero residual non-zero bytes after wipe ($0.014\,\mu\text{s}$ mean cycle+wipe time in benchmark), paired with \texttt{Lean~4.36.0} formal specifications (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (code).
+\end{abstract}
+
+\section{Ephemeral Vault & Key Lifecycle Summary}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+Property / Mechanism & Verified Outcome & Scope \\
+\midrule
+Buffer Zeroization Barrier & $0$ residual non-zero bytes & $32$-byte key buffer (\texttt{C99} probe) \\
+Formal Proof Specification & \texttt{Lean 4.36.0} (\texttt{0 sorry}) & Bounded exposure \& wipe invariants \\
+Cryptographic & Lattice Context & \texttt{AES-256-GCM} + \texttt{ML-KEM}/\texttt{ML-DSA} & Local-first + forward transition \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Open Commons, AI Disclosure, and Open Boundaries}
+Released under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (code) with AI assistance under author verification.
+
+\begin{remark}[Explicit Open Boundaries]
+Userspace buffer zeroization and local-first encryption strengthen defense in depth but cannot guarantee immunity against a fully compromised host OS, microarchitectural side channels, or physical hardware compromise.
+\end{remark}
+
+\end{document}

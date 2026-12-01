@@ -391,6 +391,12 @@
       "instruction": "Resume la fuente verificada: Paper 63 Cryptographic Audit (RSA, AES-256-GCM & ML-KEM/ML-DSA) DOI Zenodo",
       "output": "Auditoría formal y numérica de RSA, AES-256-GCM y PQC (DOI: 10.5281/zenodo.24729288).",
       "source": "https://doi.org/10.5281/zenodo.24729288"
+    },
+    {
+      "id": "ref_65",
+      "instruction": "Resume la fuente verificada: Paper 64 Zero-Knowledge Ephemeral Memory & Vault DOI Zenodo",
+      "output": "Ciclo de vida efímero de claves, zeroización y bóveda zero-knowledge (DOI: 10.5281/zenodo.24729903).",
+      "source": "https://doi.org/10.5281/zenodo.24729903"
     }
   ]
 }

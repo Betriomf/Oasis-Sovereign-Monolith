@@ -24,5 +24,6 @@ roots = [
   "Paper61_HardwareCompendium_Spec",
   "Paper62_QOSNavierStokes_Spec",
   "Paper63_CryptographicAuditing_Spec",
+  "Paper64_ZeroKnowledgeVault_Spec",
   "OasisSpectralSeries"
 ]

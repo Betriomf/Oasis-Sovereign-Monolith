@@ -1092,6 +1092,14 @@
       "doi": "10.5281/zenodo.24729288",
       "summary": "Auditoría formal y numérica de RSA, AES-256-GCM y PQC (ML-KEM / ML-DSA) con radar arXiv nov 2026.",
       "ref": "papers/paper63_crypto_audit_rsa_pqc/oasis_paper63_crypto_audit.tex"
+    },
+    "paper64_zk_vault_zeroization": {
+      "id": "paper64_zk_vault_zeroization",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24729903",
+      "summary": "Ciclo de vida efímero de claves, zeroización en RAM y bóveda zero-knowledge local-first.",
+      "ref": "papers/paper64_zk_vault_zeroization/oasis_paper64_zk_vault.tex"
     }
   },
   "edges": [
@@ -1779,6 +1787,16 @@
       "from": "paper63_crypto_audit_rsa_pqc",
       "rel": "extends",
       "to": "paper62_qos_navier_stokes"
+    },
+    {
+      "from": "paper64_zk_vault_zeroization",
+      "rel": "verified_by",
+      "to": "Paper64_ZeroKnowledgeVault_Spec"
+    },
+    {
+      "from": "paper64_zk_vault_zeroization",
+      "rel": "extends",
+      "to": "paper63_crypto_audit_rsa_pqc"
     }
   ]
 }

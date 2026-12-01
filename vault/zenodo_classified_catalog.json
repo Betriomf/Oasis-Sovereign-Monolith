@@ -1,6 +1,6 @@
 {
-  "total_records": 128,
-  "published_count": 127,
+  "total_records": 129,
+  "published_count": 128,
   "draft_count": 1,
   "counts_by_category": {
     "Exploratorios y Temas Diversos": 33,
@@ -10,7 +10,7 @@
     "OVRP, Verificación Formal y Auditoría": 24,
     "Teoría de Números, Primos y Hipótesis de Riemann": 8,
     "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2,
-    "Arquitectura Soberana, OVRP y Verificación Formal": 9
+    "Arquitectura Soberana, OVRP y Verificación Formal": 10
   },
   "records": [
     {
@@ -1164,6 +1164,15 @@
       "license": "CC-BY-SA-4.0",
       "category": "Arquitectura Soberana, OVRP y Verificación Formal",
       "title": "Formal Audit of RSA Primitives Against Classical and Quantum Attacks: Analytical Boundaries of Lattice-Based PQC (ML-KEM / ML-DSA), AES-256-GCM, and the Realities of Factorization Under OVRP"
+    },
+    {
+      "id": "24729903",
+      "doi": "10.5281/zenodo.24729903",
+      "date": "2026-12-01",
+      "state": "published",
+      "license": "CC-BY-SA-4.0",
+      "category": "Arquitectura Soberana, OVRP y Verificación Formal",
+      "title": "Formal Verification of Zero-Knowledge Ephemeral Memory Lifecycles: Bohr-Hafnium Zeroization, Post-Quantum Lattice Vaults, and Side-Channel Mitigation in Web/OS Userspace Under OVRP"
     }
   ]
 }
