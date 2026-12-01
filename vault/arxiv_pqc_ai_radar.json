@@ -1,0 +1,83 @@
+{
+  "ml_kem_pqc": [
+    {
+      "arxiv_id": "2611.41427v1",
+      "date": "2026-11-30",
+      "title": "Lisbon university deployed fiber Quantum Key Distribution with Post-Quantum bootstrapping"
+    },
+    {
+      "arxiv_id": "2611.41023v1",
+      "date": "2026-11-30",
+      "title": "Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies"
+    },
+    {
+      "arxiv_id": "2611.39984v1",
+      "date": "2026-11-29",
+      "title": "Correlated Failures in Hybrid Post-Quantum and Quantum Key Distribution: A Formal Security Model"
+    },
+    {
+      "arxiv_id": "2611.38056v1",
+      "date": "2026-11-26",
+      "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications"
+    },
+    {
+      "arxiv_id": "2611.34229v1",
+      "date": "2026-11-25",
+      "title": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth"
+    }
+  ],
+  "quantum_cryptanalysis": [
+    {
+      "arxiv_id": "2611.41529v1",
+      "date": "2026-11-30",
+      "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2"
+    },
+    {
+      "arxiv_id": "2611.39132v1",
+      "date": "2026-11-28",
+      "title": "Regime-Delineated Benchmarking of Hybrid Grover-Assisted Sparse Signal Recovery Against Classical l1-Minimization"
+    },
+    {
+      "arxiv_id": "2611.34433v1",
+      "date": "2026-11-25",
+      "title": "Experimental characterisation of compilation-dependent Grover--Rudolph probability distribution loading on a three-qubit NMR processor"
+    },
+    {
+      "arxiv_id": "2611.32923v1",
+      "date": "2026-11-24",
+      "title": "Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators"
+    },
+    {
+      "arxiv_id": "2611.32469v1",
+      "date": "2026-11-24",
+      "title": "Perfect state transfer in Grover walks on generalized Bethe trees"
+    }
+  ],
+  "ai_flaws_verification": [
+    {
+      "arxiv_id": "2611.38656v1",
+      "date": "2026-11-28",
+      "title": "Can AI Agents Find Flaws in Cryptographic Proofs?"
+    },
+    {
+      "arxiv_id": "2611.37035v1",
+      "date": "2026-11-27",
+      "title": "ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment"
+    },
+    {
+      "arxiv_id": "2611.38092v1",
+      "date": "2026-11-26",
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks"
+    },
+    {
+      "arxiv_id": "2611.35437v1",
+      "date": "2026-11-26",
+      "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair"
+    },
+    {
+      "arxiv_id": "2611.35250v1",
+      "date": "2026-11-25",
+      "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?"
+    }
+  ]
+}

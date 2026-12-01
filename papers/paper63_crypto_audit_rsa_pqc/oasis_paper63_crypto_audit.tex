@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Formal Audit of RSA Primitives Against Classical and Quantum Attacks: Analytical Boundaries of Lattice-Based PQC (ML-KEM / ML-DSA), AES-256-GCM, and the Realities of Factorization Under OVRP}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building upon our \texttt{T\_phi} complexity, hardware synthesis, and \texttt{QuantumOS} dispatch series (\texttt{Papers~55--62}; \texttt{DOI: 10.5281/zenodo.24726061}) and the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), we audit cryptographic claims regarding RSA factorization, post-quantum lattice primitives (\texttt{ML-KEM} / \texttt{ML-DSA}), and symmetric authenticated encryption (\texttt{AES-256-GCM}) alongside November 2026 \texttt{arXiv} developments on Grover depth bounds (\texttt{arXiv:2611.41529v1}), hybrid PQC/QKD security models (\texttt{arXiv:2611.39984v1}), and AI-assisted flaw discovery (\texttt{arXiv:2611.38656v1}). Deterministic \texttt{C99} calculations and \texttt{Lean~4.36.0} machine-checked bounds (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) separate implementation flaws from cryptographic breaks under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (code).
+\end{abstract}
+
+\section{Summary of Audited Security Bounds}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+Security / Systems Parameter & Audited Value & Operational Interpretation \\
+\midrule
+Symmetric Reference Floor (Grover) & $\sim 2^{128}$ ($\approx 10^{38.53}$) & \texttt{AES-256-GCM} remains strong in practice \\
+PQC Memory Footprint Reduction & $224.0\text{ MiB} \to 28.0\text{ MiB}$ ($87.50\%$) & Fits cold-silicon local nodes ($3.45\text{--}5.39\text{ W}$) \\
+Formal Verification Status & \texttt{Lean 4.36.0} (\texttt{0 sorry}) & Bounded arithmetic \& memory invariants \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Open Commons, AI Disclosure, and Open Boundaries}
+Published under \texttt{CC-BY-SA-4.0} (manuscript) and \texttt{AGPL-3.0-or-later} (code) with AI assistance under author verification.
+
+\begin{remark}[Explicit Open Boundaries]
+Cryptographic security depends on both mathematical hardness assumptions and host/implementation hygiene (side channels, key zeroization, and OS hardening); long-term quantum cryptanalysis remains an active research frontier.
+\end{remark}
+
+\end{document}

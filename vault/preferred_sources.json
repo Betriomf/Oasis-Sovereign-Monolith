@@ -385,6 +385,12 @@
       "instruction": "Resume la fuente verificada: Paper 62 QuantumOS Kernel & Calmed Navier-Stokes T_phi DOI Zenodo",
       "output": "Despacho QuantumOS en T_phi y amortiguamiento espectral de vorticidad (DOI: 10.5281/zenodo.24726061).",
       "source": "https://doi.org/10.5281/zenodo.24726061"
+    },
+    {
+      "id": "ref_64",
+      "instruction": "Resume la fuente verificada: Paper 63 Cryptographic Audit (RSA, AES-256-GCM & ML-KEM/ML-DSA) DOI Zenodo",
+      "output": "Auditoría formal y numérica de RSA, AES-256-GCM y PQC (DOI: 10.5281/zenodo.24729288).",
+      "source": "https://doi.org/10.5281/zenodo.24729288"
     }
   ]
 }

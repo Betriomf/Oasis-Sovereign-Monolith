@@ -1084,6 +1084,14 @@
       "doi": "10.5281/zenodo.24726061",
       "summary": "Despacho del kernel QuantumOS en T_phi y amortiguamiento espectral de vorticidad (con frontera abierta Navier-Stokes).",
       "ref": "papers/paper62_qos_navier_stokes_t_phi/oasis_paper62_qos_navier_stokes.tex"
+    },
+    "paper63_crypto_audit_rsa_pqc": {
+      "id": "paper63_crypto_audit_rsa_pqc",
+      "type": "paper",
+      "license": "CC-BY-SA-4.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24729288",
+      "summary": "Auditoría formal y numérica de RSA, AES-256-GCM y PQC (ML-KEM / ML-DSA) con radar arXiv nov 2026.",
+      "ref": "papers/paper63_crypto_audit_rsa_pqc/oasis_paper63_crypto_audit.tex"
     }
   },
   "edges": [
@@ -1761,6 +1769,16 @@
       "from": "paper62_qos_navier_stokes",
       "rel": "extends",
       "to": "paper61_hardware_compendium"
+    },
+    {
+      "from": "paper63_crypto_audit_rsa_pqc",
+      "rel": "verified_by",
+      "to": "Paper63_CryptographicAuditing_Spec"
+    },
+    {
+      "from": "paper63_crypto_audit_rsa_pqc",
+      "rel": "extends",
+      "to": "paper62_qos_navier_stokes"
     }
   ]
 }

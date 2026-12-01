@@ -1,0 +1,100 @@
+{
+  "local_navier_stokes": [
+    {
+      "doi": "10.5281/zenodo.18599288",
+      "title": "The Oasis Trilogy: Computational Gravity, Fibonacci Geometry, and the Euler Engine (ODSC v1.0 Framework)."
+    },
+    {
+      "doi": "10.5281/zenodo.19374362",
+      "title": "Navier-Stokes Sovereign Proof - Oasis Isomorphism"
+    }
+  ],
+  "local_quantum_os": [
+    {
+      "doi": "10.5281/zenodo.24530918",
+      "title": "Oasis Proof Quantum-Classical Runtime Auditor: Lean 4 ZNE Verification, Zero-LLM Graph Triage, and Cryptographic Provenance"
+    },
+    {
+      "doi": "10.5281/zenodo.24560686",
+      "title": "From Ternary Scale ln 3 to Quantum-Classical OS Resource Governance: Bounded Entropy Probes, Noise-Mitigation Interfaces, and Open Boundaries Under OVRP"
+    },
+    {
+      "doi": "10.5281/zenodo.24722471",
+      "title": "P=NP in Irrational Time (T_phi): A Golden-Ratio Topological Pruning and pi/phi Path-Integral Approach to Max-Cut Under OVRP"
+    },
+    {
+      "doi": "10.5281/zenodo.24723269",
+      "title": "Solving Critical-Density 3-SAT (alpha = M/N = 4.25) in Irrational-Time Complexity Class T_phi via Fibonacci Mesh Pruning and pi/phi Path Interference Under OVRP"
+    },
+    {
+      "doi": "10.5281/zenodo.24723329",
+      "title": "Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Topological Fibonacci Compression, and NP-Hard Path-Integral Solvers: Unifying Papers 55–57"
+    },
+    {
+      "doi": "10.5281/zenodo.24724024",
+      "title": "Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL Architecture and Rydberg-Blockade OpenQASM 3.0 Quantum Circuit Synthesis Under OVRP"
+    },
+    {
+      "doi": "10.5281/zenodo.24724612",
+      "title": "Hybrid Quantum-Classical T_phi Task Scheduling: Zero-Leakage Rydberg State-Vector Confinement and Single-Cycle RTL Fibonacci Execution on Apple Silicon Under OVRP"
+    },
+    {
+      "doi": "10.5281/zenodo.24725233",
+      "title": "Master OVRP Compendium on Hardware Synthesis and Physical Implementation of T_phi Computing: Unifying FPGA RTL, OpenQASM 3.0 Rydberg Circuits, and Apple Silicon Emulation (Papers 59–60)"
+    }
+  ],
+  "arxiv_navier_stokes": [
+    {
+      "arxiv_id": "2611.41379v1",
+      "date": "2026-11-30",
+      "title": "A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing"
+    },
+    {
+      "arxiv_id": "2611.41359v1",
+      "date": "2026-11-30",
+      "title": "A Liouville theorem for steady Navier-Stokes flows in the upper half-plane"
+    },
+    {
+      "arxiv_id": "2611.39435v1",
+      "date": "2026-11-29",
+      "title": "$(H^2,H^3)$-global attractors and finite-dimensionality for the calmed 3D Navier-Stokes equations"
+    },
+    {
+      "arxiv_id": "2611.38728v1",
+      "date": "2026-11-28",
+      "title": "Leray-Hopf Nonuniqueness for Forced 3D Navier-Stokes with Logarithmically Supercritical Diffusion at the Lions Exponent"
+    },
+    {
+      "arxiv_id": "2611.38483v1",
+      "date": "2026-11-28",
+      "title": "Global Dynamics of Finite-Energy Weak Solutions to a Poisson-Nernst-Planck-Navier-Stokes System with Interspecies Drag and Steric Effects"
+    }
+  ],
+  "arxiv_quantum_os": [
+    {
+      "arxiv_id": "2611.41889v1",
+      "date": "2026-11-30",
+      "title": "Communication Bandwidth Limits of Rydberg-Atom Receivers"
+    },
+    {
+      "arxiv_id": "2611.41230v1",
+      "date": "2026-11-30",
+      "title": "Strong quantum Mpemba effect in the preparation of a Rydberg many-body steady state"
+    },
+    {
+      "arxiv_id": "2611.39881v1",
+      "date": "2026-11-29",
+      "title": "Encoding Maximum Independent Set on Triangular Rydberg Atom Arrays with Uniform Detuning"
+    },
+    {
+      "arxiv_id": "2611.38881v1",
+      "date": "2026-11-28",
+      "title": "Characterizing the coherence of three-atom entangled Rydberg states near Förster resonance"
+    },
+    {
+      "arxiv_id": "2611.37006v1",
+      "date": "2026-11-27",
+      "title": "Simultaneous Multi-Anomaly Detection Using Quantum Kernel-Based Machine Learning"
+    }
+  ]
+}

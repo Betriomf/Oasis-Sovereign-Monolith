@@ -23,5 +23,6 @@ roots = [
   "Paper60_HybridRTLRydberg_Spec",
   "Paper61_HardwareCompendium_Spec",
   "Paper62_QOSNavierStokes_Spec",
+  "Paper63_CryptographicAuditing_Spec",
   "OasisSpectralSeries"
 ]
