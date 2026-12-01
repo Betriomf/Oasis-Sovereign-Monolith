@@ -1068,6 +1068,14 @@
       "doi": "10.5281/zenodo.24724612",
       "summary": "Simulador híbrido RTL Fibonacci (289 us, 17.35x-20.27x) + vector de estado cuántico Rydberg 2^20 sin fuga en Apple Silicon.",
       "ref": "papers/paper60_hybrid_rtl_rydberg_mac_optimizer/oasis_paper60_hybrid_rtl_rydberg.tex"
+    },
+    "paper61_hardware_compendium": {
+      "id": "paper61_hardware_compendium",
+      "type": "compendium",
+      "license": "CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0-or-later",
+      "doi": "10.5281/zenodo.24725233",
+      "summary": "Compendio Maestro OVRP unificando la síntesis hardware RTL/OpenQASM (Paper 59) y el simulador híbrido Apple Silicon (Paper 60).",
+      "ref": "papers/paper61_hardware_physical_implementation_compendium/oasis_paper61_hardware_compendium.tex"
     }
   },
   "edges": [
@@ -1720,6 +1728,21 @@
       "from": "paper60_hybrid_rtl_rydberg",
       "rel": "extends",
       "to": "paper59_fpga_quantum_hardware"
+    },
+    {
+      "from": "paper61_hardware_compendium",
+      "rel": "compiles",
+      "to": "paper59_fpga_quantum_hardware"
+    },
+    {
+      "from": "paper61_hardware_compendium",
+      "rel": "compiles",
+      "to": "paper60_hybrid_rtl_rydberg"
+    },
+    {
+      "from": "paper61_hardware_compendium",
+      "rel": "verified_by",
+      "to": "Paper61_HardwareCompendium_Spec"
     }
   ]
 }

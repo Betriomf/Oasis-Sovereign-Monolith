@@ -129,7 +129,7 @@ echo "ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY."
 <!-- OASIS_THEMATIC_INDEX_START -->
 ## Índice Temático por Áreas de Investigación (Catálogo Zenodo)
 
-Navegación estructurada de los **125 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
+Navegación estructurada de los **126 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.
 
 ### Teoría de Números, Primos e Hipótesis de Riemann (17 publicaciones)
 
@@ -188,8 +188,9 @@ Navegación estructurada de los **125 DOIs** publicados bajo licencias abiertas 
 - **[2026-03-30]** ABSOLUTE VICTORY: Universal Unification of Information and Thermodynamics (`CC-BY-ND-4.0`) — https://doi.org/10.5281/zenodo.19335529
 - **[2026-02-10]** The Oasis Trilogy: Computational Gravity, Fibonacci Geometry, and the Euler Engine (ODSC v1.0 Framework). (`CC-BY-4.0`) — https://doi.org/10.5281/zenodo.18599288
 
-### Arquitectura Soberana, OVRP y Verificación Formal (77 publicaciones)
+### Arquitectura Soberana, OVRP y Verificación Formal (78 publicaciones)
 
+- **[2026-12-01]** Master OVRP Compendium on Hardware Synthesis and Physical Implementation of T_phi Computing: Unifying FPGA RTL, OpenQASM 3.0 Rydberg Circuits, and Apple Silicon Emulation (Papers 59–60) (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24725233
 - **[2026-12-01]** Hybrid Quantum-Classical T_phi Task Scheduling: Zero-Leakage Rydberg State-Vector Confinement and Single-Cycle RTL Fibonacci Execution on Apple Silicon Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24724612
 - **[2026-12-01]** Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL Architecture and Rydberg-Blockade OpenQASM 3.0 Quantum Circuit Synthesis Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24724024
 - **[2026-12-01]** Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Topological Fibonacci Compression, and NP-Hard Path-Integral Solvers: Unifying Papers 55–57 (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24723329
@@ -282,3 +283,4 @@ Navegación estructurada de los **125 DOIs** publicados bajo licencias abiertas 
 - **Paper 58: Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Fibonacci Compression, and NP-Hard Solvers (Papers 55–57, CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24723329
 - **Paper 59: Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL and OpenQASM 3.0 Quantum Circuit Synthesis (CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24724024
 - **Paper 60: Hybrid Quantum-Classical T_phi Task Scheduling: Zero-Leakage Rydberg State-Vector and RTL Fibonacci Execution (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24724612
+- **Paper 61: Master OVRP Compendium on Hardware Synthesis and Physical Implementation of T_phi Computing (Papers 59–60, CC-BY-SA-4.0 / CERN-OHL-P-2.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24725233

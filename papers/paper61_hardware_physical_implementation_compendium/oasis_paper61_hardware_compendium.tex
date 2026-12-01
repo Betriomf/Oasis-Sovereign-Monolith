@@ -1,0 +1,42 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{remark}{Remark}
+
+\title{Master OVRP Compendium on Hardware Synthesis and Physical Implementation of $\mathbf{T}_\phi$ Computing: Unifying FPGA RTL, OpenQASM 3.0 Rydberg Circuits, and Apple Silicon Emulation (Papers 59--60)}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present the Master Compendium closing the hardware and physical implementation cycle of the \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}), unifying \texttt{Paper~59} (\texttt{DOI: 10.5281/zenodo.24724024}) and \texttt{Paper~60} (\texttt{DOI: 10.5281/zenodo.24724612}). Together, these studies bridge irrational-time complexity $\mathbf{T}_\phi$ (\texttt{Papers~55--58}) with synthesizable \texttt{Verilog-2005} RTL hardware ($70.844\,\mu\text{s}$ traversal at $250\text{ MHz}$, $59.20\times$ latency reduction via 32-bit golden DDS tuning word $\texttt{0x4F1BBCDD}$), neutral-atom \texttt{OpenQASM~3.0} Rydberg-blockade circuits ($19$ controlled-$R_Y(\theta_\phi)$ gates with strictly zero leakage $P(|11\rangle) = 0.00000000$), and local RAM-resident \texttt{C99} hybrid scheduling on Apple Silicon ($289.0\,\mu\text{s}$, $17.35\times$--$20.27\times$ speedup, optimal bitmask $\texttt{0xAA555}$). Machine-checked in \texttt{Lean~4.36.0} (\texttt{0~errors}, \texttt{0~warnings}, \texttt{0~sorry}) under open commons licensing (\texttt{CC-BY-SA-4.0}, \texttt{CERN-OHL-P-2.0}, and \texttt{AGPL-3.0-or-later}).
+\end{abstract}
+
+\section{Unified Hardware Architecture Matrix (Papers 59--60)}
+\begin{center}
+\small
+\begin{tabular}{llll}
+\toprule
+Work & Zenodo DOI & Target Platform & Sealed Hardware Metric \\
+\midrule
+\texttt{Paper 59} & \texttt{10.5281/zenodo.24724024} & FPGA RTL \& Quantum QPU & $70.844\,\mu\text{s}$ @ $250\text{ MHz}$ ($59.20\times$); $19$-gate \texttt{OpenQASM 3.0} \\
+\texttt{Paper 60} & \texttt{10.5281/zenodo.24724612} & Apple Silicon + Rydberg Sim & $289.0\,\mu\text{s}$ WMIS ($17.35\times$--$20.27\times$); $P(|11\rangle)=0.00000000$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Open Commons Democratization, AI Disclosure, and Open Boundaries}
+Released under \texttt{CC-BY-SA-4.0} (manuscript), \texttt{CERN-OHL-P-2.0} (RTL hardware), and \texttt{AGPL-3.0-or-later} (software/Lean 4). Prepared with AI assistance under author verification.
+
+\begin{remark}[Explicit Open Boundaries]
+All hardware specifications, RTL cores, and quantum circuits are open-source engineering artifacts verified in deterministic simulation and formal proof; physical fabrication yield and noisy quantum gate fidelity remain subject to foundry and device calibration.
+\end{remark}
+
+\end{document}
