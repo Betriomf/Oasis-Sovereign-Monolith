@@ -1484,6 +1484,95 @@
 })();
 </script>
 
+
+<script id="oasis-vault-hermes-and-scroll">
+(function() {
+  function scrollToBottomAll() {
+    window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" });
+    document.querySelectorAll("pre, .xterm-viewport, #viewer-text, #vault-files").forEach(function(el) {
+      el.scrollTop = el.scrollHeight;
+    });
+  }
+  window.oasisScrollToBottom = scrollToBottomAll;
+
+  function ensureScrollButton() {
+    if (document.getElementById("btn-oasis-scroll-end")) return;
+    const btn = document.createElement("button");
+    btn.id = "btn-oasis-scroll-end";
+    btn.type = "button";
+    btn.textContent = "⬇ FINAL";
+    btn.style.cssText =
+      "position:fixed;right:14px;bottom:14px;z-index:9998;background:#07130d;color:#00ff9d;" +
+      "border:1px solid #00ff9d;border-radius:6px;padding:7px 12px;font-family:monospace;" +
+      "font-size:12px;font-weight:bold;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,0.5);";
+    btn.onclick = scrollToBottomAll;
+    document.body.appendChild(btn);
+  }
+
+  window.askHermesVaultPrivate = async function(question) {
+    const q = String(question || "").trim();
+    if (!q) return "Escribe una pregunta sobre el documento cargado en tu bóveda local.";
+    const docSnippet = (typeof window.activeDocContent === "string" && window.activeDocContent)
+      ? window.activeDocContent.slice(0, 2200)
+      : ((document.getElementById("viewer-text") || {}).textContent || "").slice(0, 2200);
+
+    const localUrl = localStorage.getItem("hermes_local_url") || "http://127.0.0.1:11434";
+    const model = localStorage.getItem("hermes_local_model") || "oasis-sovereign:1.5b";
+    const ctxPrompt =
+      "Responde en español de forma breve y clara basándote solo en el documento privado del usuario si aplica.\n" +
+      (docSnippet ? ("Documento activo:\n" + docSnippet + "\n\n") : "") +
+      "Pregunta: " + q;
+
+    try {
+      const r = await fetch(localUrl.replace(/\/$/, "") + "/api/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          model: model,
+          prompt: ctxPrompt,
+          stream: false,
+          options: { temperature: 0.2, num_predict: 140 }
+        })
+      });
+      if (r.ok) {
+        const d = await r.json();
+        if (d && d.response) return "[Hermes local · " + model + "]: " + String(d.response).trim();
+      }
+    } catch (_) {}
+
+    if (typeof window.oasisAutonomousAsk === "function") {
+      const fb = await window.oasisAutonomousAsk(q);
+      if (fb && fb.text) return "[Hermes respaldo]: " + fb.text;
+    }
+    return "Hermes no pudo conectar con tu IA local (" + localUrl + "). Comprueba Ollama con OLLAMA_ORIGINS='*'.";
+  };
+
+  const origAskVelazquezDoc = window.askVelazquezDoc;
+  window.askVelazquezDoc = async function() {
+    const inp = document.querySelector("#vault-modal input[type='text'], #vault-modal textarea");
+    const q = (inp && inp.value && inp.value.trim()) || "Resume los puntos clave del documento activo";
+    const outBox = document.getElementById("viewer-text");
+    if (outBox) {
+      outBox.textContent = "🪽 Hermes analizando en privado tu documento activo...";
+      const ans = await window.askHermesVaultPrivate(q);
+      outBox.textContent = (typeof window.activeDocContent === "string" ? window.activeDocContent + "
+
+---
+" : "") + ans;
+      scrollToBottomAll();
+    } else if (typeof origAskVelazquezDoc === "function") {
+      return origAskVelazquezDoc();
+    }
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", ensureScrollButton);
+  } else {
+    ensureScrollButton();
+  }
+})();
+</script>
+
 </body>
 </html>
 
