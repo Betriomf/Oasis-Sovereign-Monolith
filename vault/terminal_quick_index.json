@@ -1,617 +1,2369 @@
 {
-  "graphity_nodes": 167,
-  "graphity_edges": 139,
-  "papers_count": 50,
+  "source": "vault/zenodo_published_summary.md",
+  "total_published_papers": 130,
+  "latest_paper_65_doi": "10.5281/zenodo.24755834",
   "papers": [
     {
-      "id": "paper_a_pilar378_lincos_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Decadic Enstrophy Attractor ($\\kappa = \\ln 10$), LINCOS Symbolic Compression, and Lean 4 Formal Certification for Sub-Landauer Hydrodynamic Computing",
-      "ref": "papers/paper_a_pilar378_lincos_lean4.tex"
+      "title": "Optimización Termodinámica del Consenso Distribuido: Superando el Límite de Landauer mediante Geometría de Fibonacci.",
+      "date": "2026-01-06",
+      "doi": "https://doi.org/10.5281/zenodo.18157841",
+      "zenodo_id": "18157841"
     },
     {
-      "id": "paper_a_pilar378_lincos_lean4_zenodo_clean",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Decadic Enstrophy Attractor ($\\kappa = \\ln 10$), LINCOS Symbolic Compression, and Lean 4 Formal Certification for Sub-Landauer Hydrodynamic Computing",
-      "ref": "papers/paper_a_pilar378_lincos_lean4_zenodo_clean.tex"
+      "title": "Information Geometry and Topological Unification: A Common Framework for Quantum Mechanics and Relativity.",
+      "date": "2026-01-14",
+      "doi": "https://doi.org/10.5281/zenodo.18248353",
+      "zenodo_id": "18248353"
     },
     {
-      "id": "paper_b_millennium_regularity",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{A Fisher--Rao Regularity Criterion for the 3D Incompressible Navier--Stokes Equations on the Dyadic Energy Simplex",
-      "ref": "papers/paper_b_millennium_regularity.tex"
+      "title": "The Universe as a Non-Equilibrium Information Processing System.",
+      "date": "2026-01-16",
+      "doi": "https://doi.org/10.5281/zenodo.18271610",
+      "zenodo_id": "18271610"
     },
     {
-      "id": "paper_b_yang_mills_spectral_bounds",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Machine-Checked Effective Spectral Gap Bounds in Discretized $SU(N)$ Yang--Mills Theory via Crouzeix Operator Inequalities and Lean 4",
-      "ref": "papers/paper_b_yang_mills_spectral_bounds.tex"
+      "title": "The Oasis Trilogy: Computational Gravity, Fibonacci Geometry, and the Euler Engine (ODSC v1.0 Framework).",
+      "date": "2026-02-10",
+      "doi": "https://doi.org/10.5281/zenodo.18599288",
+      "zenodo_id": "18599288"
     },
     {
-      "id": "paper_b_yang_mills_spectral_bounds_zenodo_clean",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Machine-Checked Effective Spectral Gap Bounds in Discretized $SU(N)$ Yang--Mills Theory via Crouzeix Operator Inequalities and Lean 4",
-      "ref": "papers/paper_b_yang_mills_spectral_bounds_zenodo_clean.tex"
+      "title": "Universal Information Consensus v3.0: 3-Body Problem & Falsifiability Test",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19334661",
+      "zenodo_id": "19334661"
     },
     {
-      "id": "paper_c_araki_entropy_mqm_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Araki Relative Entropy Monotonicity and Variational Matrix Compression in Machine-Checked Cold-Silicon Gauge Verification",
-      "ref": "papers/paper_c_araki_entropy_mqm_lean4.tex"
+      "title": "MASTER PAPER: Information Orthogonality and the Riemann Hypothesis",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19335032",
+      "zenodo_id": "19335032"
     },
     {
-      "id": "paper_d_quantum_os_ring3_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Oasis Sovereign Q-OS: A Formally Verified Ring-3 Adiabatic Microkernel, Irrational $\\pi/\\phi$ Pulse Scheduler, and 21-Byte LINCOS Control Plane for Hybrid Quantum-Classical Computing",
-      "ref": "papers/paper_d_quantum_os_ring3_lean4.tex"
+      "title": "MASTER PAPER: Information Orthogonality and Fibonacci Swarms in Riemann Hypothesis",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19335057",
+      "zenodo_id": "19335057"
     },
     {
-      "id": "paper_e_pilar86_leech_qpu_os_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Pilar 86 Quantum Kernel Architecture and $\\phi$-Aware Distributed Operating System: Leech Lattice ($\\Lambda_{24",
-      "ref": "papers/paper_e_pilar86_leech_qpu_os_lean4.tex"
+      "title": "ABSOLUTE VICTORY: Universal Unification of Information and Thermodynamics",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19335529",
+      "zenodo_id": "19335529"
     },
     {
-      "id": "paper_f_personal_desktop_cold_silicon_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Cold-Silicon Personal Desktop Architecture: Zero-Swap Local AI Pooling, Bounded Context Pruning, and Ring-3 Isolation on Memory-Constrained Consumer Laptops",
-      "ref": "papers/paper_f_personal_desktop_cold_silicon_lean4.tex"
+      "title": "Universal Coupling: Analytical Derivation of the Fine Structure Constant alpha",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19339922",
+      "zenodo_id": "19339922"
     },
     {
-      "id": "paper_g_araki_spectral_gap_bridge_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{From Araki Relative Entropy Contraction to Vacuum Spectral Gap Isolation: A Machine-Checked Lean 4 Proof Pipeline and C99 Lattice Verification",
-      "ref": "papers/paper_g_araki_spectral_gap_bridge_lean4.tex"
+      "title": "THEORY OF EVERYTHING: Oasis Unified Information Protocol",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19340008",
+      "zenodo_id": "19340008"
     },
     {
-      "id": "paper_h_continuum_limit_osterwalder_schrader_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Continuum Limit Stability and Osterwalder-Schrader Spectral Gap Preservation under Uniform Araki-Renormalization Scaling: A Machine-Checked Lean 4 Framework",
-      "ref": "papers/paper_h_continuum_limit_osterwalder_schrader_lean4.tex"
+      "title": "FALSIFIABLE PREDICTIONS: The Predictive Power of the Oasis Protocol",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19340129",
+      "zenodo_id": "19340129"
     },
     {
-      "id": "paper_i_araki_log_sobolev_rg_unification_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Log-Sobolev Dissipation Dominance and Ultraviolet Large-Field Suppression in Machine-Checked Lattice Renormalization: Unifying the Araki-Spectral Gap Architecture",
-      "ref": "papers/paper_i_araki_log_sobolev_rg_unification_lean4.tex"
+      "title": "BLACK HOLE POLARIZATION: Predictive Fibonacci Phase Knots (Final)",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19340403",
+      "zenodo_id": "19340403"
     },
     {
-      "id": "paper_j_su3_yang_mills_mass_gap_master_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{SU(3) Yang-Mills Spectral Gap Isolation, Balaban Block-Spin Stability, and Continuum Limit Preservation: Complete Machine-Checked Lean 4 Proof Architecture",
-      "ref": "papers/paper_j_su3_yang_mills_mass_gap_master_lean4.tex"
+      "title": "Biological Sovereignty: The Origin of Life and Consciousness via Phase Consensus",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19340513",
+      "zenodo_id": "19340513"
     },
     {
-      "id": "paper_k_balaban_unconditional_wightman_su3_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Building on Tadeusz Balaban's Renormalization Group Program: Machine-Checked Ultraviolet Polymer Error Suppression, Araki Continuum Cauchy Convergence, and Wightman Spectral Gap Verification for 4D SU(3) Yang-Mills",
-      "ref": "papers/paper_k_balaban_unconditional_wightman_su3_lean4.tex"
+      "title": "NEURAL SINC: The Information-Theoretic Origin of Consciousness",
+      "date": "2026-03-30",
+      "doi": "https://doi.org/10.5281/zenodo.19340588",
+      "zenodo_id": "19340588"
     },
     {
-      "id": "paper_l_infrared_strong_coupling_wilson_area_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Infrared Strong-Coupling Cluster Convergence, Wilson Area Law Glueball Mass Bounds, and Dual-Regime Synthesis for 4D SU(3) Yang-Mills in Lean 4",
-      "ref": "papers/paper_l_infrared_strong_coupling_wilson_area_lean4.tex"
+      "title": "DARK MATTER AS NETWORK LATENCY: Solving Galactic Rotation with Mariano Viscosity",
+      "date": "2026-03-31",
+      "doi": "https://doi.org/10.5281/zenodo.19359262",
+      "zenodo_id": "19359262"
     },
     {
-      "id": "paper_m_su3_unconditional_bridge_crossover_os_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Constructive Ricci--Bakry--\\'Emery Log-Sobolev Bounds, Dobrushin--Shlosman $\\mathbb{Z",
-      "ref": "papers/paper_m_su3_unconditional_bridge_crossover_os_lean4.tex"
+      "title": "COSMOLOGICAL CONSTANT: Solution to the Vacuum Catastrophe via Information Theory",
+      "date": "2026-03-31",
+      "doi": "https://doi.org/10.5281/zenodo.19359432",
+      "zenodo_id": "19359432"
     },
     {
-      "id": "paper_n_su3_constructive_cylinder_mass_gap_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Constructive Dyadic Cylinder Architecture, Derived Log-Sobolev Dissipation, and Osterwalder--Schrader Mass Gap for 4D $SU(3)$ Yang--Mills Theory Verified in Lean 4",
-      "ref": "papers/paper_n_su3_constructive_cylinder_mass_gap_lean4.tex"
+      "title": "UNIVERSAL COHERENCE: The Interdependence of Dark Matter and Consciousness",
+      "date": "2026-03-31",
+      "doi": "https://doi.org/10.5281/zenodo.19359593",
+      "zenodo_id": "19359593"
     },
     {
-      "id": "paper_o_information_thermodynamics_ricci_landauer_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Information Thermodynamics on Curved Gauge Manifolds: Deriving the Four Laws, Golden-Ratio Sub-Landauer Bounds ($k_B T \\ln \\phi$), and Spectral Mass-Gap Freezing in Lean 4",
-      "ref": "papers/paper_o_information_thermodynamics_ricci_landauer_lean4.tex"
+      "title": "THE OASIS MONOLITH: Final Synthesis of Information-Theoretic Physics",
+      "date": "2026-03-31",
+      "doi": "https://doi.org/10.5281/zenodo.19359956",
+      "zenodo_id": "19359956"
     },
     {
-      "id": "paper_p_bochner_minlos_sobolev_continuum_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Bochner--Minlos Nuclear Extension, Negative-Sobolev Prokhorov Tightness, $SO(4)$ Restoration, Vacuum Non-Triviality, and Uniqueness for 4D $SU(3)$ Yang--Mills on $\\mathcal{S",
-      "ref": "papers/paper_p_bochner_minlos_sobolev_continuum_lean4.tex"
+      "title": "PERSISTENCIA DE LA INFORMACIÓN: Un enfoque científico al estado post-biológico",
+      "date": "2026-03-31",
+      "doi": "https://doi.org/10.5281/zenodo.19360378",
+      "zenodo_id": "19360378"
     },
     {
-      "id": "paper_q_mathlib4_constructive_su3_wilson_measure",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{First-Principles Construction of 4D $SU(3)$ Lattice Wilson Measures, Exact Gauge Invariance, Osterwalder--Schrader Positivity, and Bochner--Minlos Continuum Bridge in Lean 4 / Mathlib4",
-      "ref": "papers/paper_q_mathlib4_constructive_su3_wilson_measure.tex"
+      "title": "PROTOCOLOS DE RE-SINTONÍA: Extendido técnico sobre la re-ejecución de conciencia",
+      "date": "2026-03-31",
+      "doi": "https://doi.org/10.5281/zenodo.19360451",
+      "zenodo_id": "19360451"
     },
     {
-      "id": "paper_r_entropic_quantum_os_golden_thermostat_lean4",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Entropic Quantum Operating Systems: Golden-Ratio Thermostat Governance, Zero-Noise Extrapolation at $\\pi/\\phi$ Cadence, and Sub-Landauer Bell-State Stabilization Verified in Lean 4",
-      "ref": "papers/paper_r_entropic_quantum_os_golden_thermostat_lean4.tex"
+      "title": "ALINEAMIENTO AGI: Solución geométrica al problema de control de la Inteligencia Artificial",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19367348",
+      "zenodo_id": "19367348"
     },
     {
-      "id": "paper_s_mathlib4_continuum_limit_pinsker_kl",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Dyadic Renormalization Contraction, Kullback--Leibler / Pinsker Bounds, and Continuum Characteristic Limits in Lean 4 / Mathlib4",
-      "ref": "papers/paper_s_mathlib4_continuum_limit_pinsker_kl.tex"
+      "title": "AGI SAFETY INERTIA: Bilingual Extended Framework on AI Alignment",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19367423",
+      "zenodo_id": "19367423"
     },
     {
-      "id": "paper_t_global_scheme_closure",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Global Scheme Closure for Calibrated Lattice Bounds, Telescopic Step Control, and Non-Gaussian Separation in Lean 4",
-      "ref": "papers/paper_t_global_scheme_closure.tex"
+      "title": "UNIVERSAL GENETIC CODE: DNA Topology as Fibonacci Information Storage",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19367553",
+      "zenodo_id": "19367553"
     },
     {
-      "id": "paper_u_blocks_abcd_formal_architecture",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Formal Specification Architecture Across Blocks A--D for Yang--Mills Bound Consistency in Lean 4",
-      "ref": "papers/paper_u_blocks_abcd_formal_architecture.tex"
+      "title": "ADN CHECKSUM: Mecanismos geométricos de auto-reparación genómica",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19367617",
+      "zenodo_id": "19367617"
     },
     {
-      "id": "paper_v_poincare_massgap_bridge",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Conditional Spectral-Gap Reduction and Subphase Synthesis Bridge for Yang--Mills Bound Consistency in Lean 4",
-      "ref": "papers/paper_v_poincare_massgap_bridge.tex"
+      "title": "GUÍA DE SALUD SOBERANA: Protocolos de auto-reparación de ADN",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19367675",
+      "zenodo_id": "19367675"
     },
     {
-      "id": "paper_w_bakry_emery_poincare_bridge",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Conditional Bakry--\\'Emery Curvature Propagation to Poincar\\'e and Spectral-Gap Bounds in Lean 4",
-      "ref": "papers/paper_w_bakry_emery_poincare_bridge.tex"
+      "title": "PHASE ONCOLOGY: Resolving Cancer through Phi-Harmonic Resynchronization",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19368793",
+      "zenodo_id": "19368793"
     },
     {
-      "id": "paper_x_uniform_curvature_continuum_reduction",
-      "doi": "",
-      "license": "",
-      "summary": "\\textbf{Conditional Reduction of Four-Dimensional Yang--Mills Mass-Gap Bounds to Uniform Information-Curvature Persistence",
-      "ref": "papers/paper_x_uniform_curvature_continuum_reduction.tex"
+      "title": "ZERO-POINT ENERGY: Extracting Work from the Vacuum via Phi-Phase Resonance",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19368881",
+      "zenodo_id": "19368881"
     },
     {
-      "id": "paper_y_orbit_curvature_entropy_bound",
-      "doi": "",
-      "license": "",
-      "summary": "Negative Sectional Projections in $\\mathfrak{su",
-      "ref": "papers/paper_y_orbit_curvature_entropy_bound.tex"
+      "title": "STARSHIP PHASE DRIVE: Overcoming Inertia via π/Φ Resonant Decoupling",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19368919",
+      "zenodo_id": "19368919"
     },
     {
-      "id": "paper_z_sovereign_synthesis",
-      "doi": "",
-      "license": "",
-      "summary": "Paper Z: Discrete Ricci--Entropic Evolution Operator, Multi-Scale Stabilization in $\\mathrm{SU",
-      "ref": "papers/paper_z_sovereign_synthesis.tex"
+      "title": "FIBONACCI WARP DRIVE: Extended Bilingual Framework for Space Compression",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19369012",
+      "zenodo_id": "19369012"
     },
     {
-      "id": "paper_informational_thermodynamics",
-      "doi": "10.5281/zenodo.24443786",
-      "license": "",
-      "summary": "Leyes 0-3 de Termodinámica Informacional Acotada en Lean 4.36.0 (0 sorry), techo decádico kappa^2=5.3019, suelo sub-Landauer 0.481212 k_BT y silicio frío <= 2.58 W.",
-      "ref": "papers/paper_thermodynamics/oasis_informational_thermodynamics.tex"
+      "title": "Navier-Stokes Sovereign Proof - Oasis Isomorphism",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19374362",
+      "zenodo_id": "19374362"
     },
     {
-      "id": "paper_string_regge_bounds",
-      "doi": "10.5281/zenodo.24448235",
-      "license": "",
-      "summary": "Dimensiones críticas (D_bos=26, D_super=10) y monotonía espectral de Regge en StringTheory_Regge_Spec.lean (0 sorry) + simulador C99 en RAM.",
-      "ref": "papers/paper_string_theory/oasis_string_regge_bounds.tex"
+      "title": "Unified Theory of Informational Stability - Anthropic Oasis",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19375953",
+      "zenodo_id": "19375953"
     },
     {
-      "id": "paper_riemann_ovrp_audit",
-      "doi": "10.5281/zenodo.24463308",
-      "license": "",
-      "summary": "Auditoría estructural OVRP de la formalización en Lean 4 de RH + invariantes de simetría crítica en Lean 4 (0 sorry) + escaneo espectral.",
-      "ref": "papers/paper_riemann_audit/oasis_riemann_ovrp_audit.tex"
+      "title": "DISSIPATIVE INTELLIGENCE: Thermal Self-Regulation in Sovereign AI",
+      "date": "2026-04-01",
+      "doi": "https://doi.org/10.5281/zenodo.19423667",
+      "zenodo_id": "19423667"
     },
     {
-      "id": "paper_entropic_gravity_discrete",
-      "doi": "10.5281/zenodo.24464014",
-      "license": "",
-      "summary": "Modelo discreto de gravedad entrópica en red + cotas de gradiente en EntropicGravity_Spec.lean (0 sorry) + sonda C99 en RAM.",
-      "ref": "papers/paper_entropic_gravity/oasis_entropic_gravity_discrete.tex"
+      "title": "The Holographic Time Machine: Resolving Thermodynamic Paradoxes via Oasis Branching",
+      "date": "2026-04-02",
+      "doi": "https://doi.org/10.5281/zenodo.19391689",
+      "zenodo_id": "19391689"
     },
     {
-      "id": "paper_entropic_antigravity_discrete",
-      "doi": "10.5281/zenodo.24464245",
-      "license": "",
-      "summary": "Inversión local de gradiente entrópico en red discreta + teoremas de cambio de signo en AntiGravity_Spec.lean (0 sorry) + sonda C99 en RAM.",
-      "ref": "papers/paper_entropic_antigravity/oasis_entropic_antigravity_discrete.tex"
+      "title": "Universal Branching: Resolving the Newton Trap via Landauer Truncation",
+      "date": "2026-04-02",
+      "doi": "https://doi.org/10.5281/zenodo.19392167",
+      "zenodo_id": "19392167"
     },
     {
-      "id": "paper_bounded_projections_synthesis",
-      "doi": "10.5281/zenodo.24468098",
-      "license": "",
-      "summary": "Síntesis formal en UnifiedTheory_Spec.lean (0 sorry) + sonda C99 multi-escala (< ln(10)) bajo OVRP.",
-      "ref": "papers/paper_informational_unification/oasis_informational_unification.tex"
+      "title": "A Thermodynamic Proof of the Riemann Hypothesis via Distributed Information Geometry",
+      "date": "2026-04-07",
+      "doi": "https://doi.org/10.5281/zenodo.19458138",
+      "zenodo_id": "19458138"
     },
     {
-      "id": "paper_ai_formal_audit_boundaries",
-      "doi": "10.5281/zenodo.24469140",
-      "license": "",
-      "summary": "Auditoría formal de código generado por IA y certificación explícita de fronteras en AI_Audit_Boundary_Spec.lean (0 sorry) bajo OVRP.",
-      "ref": "papers/paper_ai_formal_audit_boundaries/oasis_ai_formal_audit_boundaries.tex"
+      "title": "ADS/CFT UNIFIED: Complete Physical Realization in Silicon Swarms",
+      "date": "2026-04-10",
+      "doi": "https://doi.org/10.5281/zenodo.19501666",
+      "zenodo_id": "19501666"
     },
     {
-      "id": "paper_five_phase_projections",
-      "doi": "10.5281/zenodo.24477406",
-      "license": "",
-      "summary": "Arquitectura escalonada en cinco fases en Lean 4.36.0 (0 sorry) con sello SHA-256/OTS bajo OVRP.",
-      "ref": "papers/paper_five_phase_projections/oasis_five_phase_projections.tex"
+      "title": "BIOLOGICAL SOVEREIGNTY: DNA Topology and the 2.3 Informational Attractor",
+      "date": "2026-04-10",
+      "doi": "https://doi.org/10.5281/zenodo.19501780",
+      "zenodo_id": "19501780"
     },
     {
-      "id": "paper_zero_llm_provenance",
-      "doi": "10.5281/zenodo.24482608",
-      "license": "",
-      "summary": "Triaje determinista sin LLM (<3ms), ZeroLLMProvenance_Spec.lean (0 sorry), benchmark C99 y licenciamiento dual B2B bajo OVRP.",
-      "ref": "papers/paper_zero_llm_provenance/oasis_zero_llm_provenance.tex"
+      "title": "SOCIAL CONSENSUS PROTOCOL: Thermodynamic Governance",
+      "date": "2026-04-10",
+      "doi": "https://doi.org/10.5281/zenodo.19501969",
+      "zenodo_id": "19501969"
     },
     {
-      "id": "paper_protein_folding_attractor",
-      "doi": "10.5281/zenodo.24483484",
-      "license": "",
-      "summary": "Ratio informacional adimensional |ΔG|/(c_scale·H) ≈ ln(10) en plegamiento proteico con ProteinFoldingAttractor_Spec.lean (0 sorry) y sonda C99.",
-      "ref": "papers/paper_protein_folding_attractor/oasis_protein_folding_attractor.tex"
+      "title": "Empirical Realization of Dissipative Quantum Thermalization via Fibonacci-Constrained Geometries: A Solution to the Riemann Distributed Consensus.",
+      "date": "2026-04-15",
+      "doi": "https://doi.org/10.5281/zenodo.19599103",
+      "zenodo_id": "19599103"
     },
     {
-      "id": "paper_prime_simplicity_ovrp",
-      "doi": "10.5281/zenodo.24528811",
-      "license": "",
-      "summary": "Indivisibilidad de primos, simetría discreta en punto medio (PrimeSimplicity_Spec.lean 0 sorry) y compresión OVRP frente a pruebas masivas.",
-      "ref": "papers/paper_prime_simplicity_ovrp/oasis_prime_simplicity_ovrp.tex"
+      "title": "Computational Gravity and the Coupling Constant: Emergence of the Informational Attractor κ ≈ 2.3",
+      "date": "2026-04-23",
+      "doi": "https://doi.org/10.5281/zenodo.19707164",
+      "zenodo_id": "19707164"
     },
     {
-      "id": "paper_qos_stability_prime_com",
-      "doi": "10.5281/zenodo.24530182",
-      "license": "",
-      "summary": "Estabilidad entrópica QOS (Pilar 370 / ZNE en Lean 4 0 sorry) + sonda C99 D(p_n) (arXiv:2611.32537 & 2611.31469).",
-      "ref": "papers/paper_qos_stability_prime_com/oasis_qos_stability_prime_com.tex"
+      "title": "The Panzano Attractor: Critical Damping and Minimum Informational Dissipation in Distributed Systems",
+      "date": "2026-05-02",
+      "doi": "https://doi.org/10.5281/zenodo.19976494",
+      "zenodo_id": "19976494"
     },
     {
-      "id": "paper22_entanglement_symmetry_audit",
-      "doi": "10.5281/zenodo.24533461",
-      "license": "CC-BY-4.0",
-      "summary": "Auditoría comparativa de entropía reducida de dos qubits, simetrías discretas en Lean 4 (0 sorry) y fronteras abiertas.",
-      "ref": "papers/paper22_entanglement_symmetry_audit/oasis_entanglement_symmetry_audit.tex"
+      "title": "The Panzano Attractor: Critical Damping, Informational Dissipation, and Nonequilibrium Coordination in Distributed Systems",
+      "date": "2026-05-18",
+      "doi": "https://doi.org/10.5281/zenodo.20276453",
+      "zenodo_id": "20276453"
     },
     {
-      "id": "paper23_ln10_ln2_tgi_audit",
-      "doi": "10.5281/zenodo.24538777",
-      "license": "CC-BY-4.0",
-      "summary": "Auditoría comparativa de escalas logarítmicas ln(2), ln(phi) y ln(10) en termodinámica, información y geometría.",
-      "ref": "papers/paper23_ln10_ln2_tgi_audit/oasis_ln10_ln2_tgi_audit.tex"
+      "title": "Una Cota Logarítmica Disipativa para el Tiempo de Parada de la Conjetura de Collatz mediante un Amortiguador Terminal.",
+      "date": "2026-06-26",
+      "doi": "https://doi.org/10.5281/zenodo.20921910",
+      "zenodo_id": "20921910"
     },
     {
-      "id": "paper25_critical_line_stability",
-      "doi": "10.5281/zenodo.24539709",
-      "license": "CC-BY-4.0",
-      "summary": "Lectura interpretativa de la línea crítica como frontera de estabilidad con especificación Lean 4 (0 sorry, 0 warnings) y sonda C99.",
-      "ref": "papers/paper25_critical_line_stability/oasis_paper25_critical_line.tex"
+      "title": "Oasis Sovereign Monolith: Resolution of Riemann Hypothesis and Cosmological Constant",
+      "date": "2026-10-06",
+      "doi": "https://doi.org/10.5281/zenodo.23187571",
+      "zenodo_id": "23187571"
     },
     {
-      "id": "paper26_ln3_ternary_scales",
-      "doi": "10.5281/zenodo.24559695",
-      "license": "CC-BY-4.0",
-      "summary": "Escala ternaria ln(3) en sondas de mezcla y cruce con ln(2) y ln(10) verificada en Lean 4 (0 sorry, 0 warnings) y C99.",
-      "ref": "papers/paper26_ln3_ternary_scales/oasis_paper26_ln3_scales.tex"
+      "title": "Oasis Sovereign OS: Architecture CRM, Cold Silicon Invariants (<= 2.58 W), and Formal Lean 4 Verification",
+      "date": "2026-11-11",
+      "doi": "https://doi.org/10.5281/zenodo.24137568",
+      "zenodo_id": "24137568"
     },
     {
-      "id": "paper27_ln3_qos_governance",
-      "doi": "10.5281/zenodo.24560686",
-      "license": "CC-BY-4.0",
-      "summary": "Escala ternaria ln(3) y gobernanza de recursos/mitigación de ruido en Q-OS con especificación Lean 4 (0 sorry, 0 warnings) y sonda C99.",
-      "ref": "papers/paper27_ln3_qos_governance/oasis_paper27_ln3_qos.tex"
+      "title": "Oasis Sovereign Monolith: Machine-Checked Lean 4 Spectral Gap Bounds in Discretized Yang-Mills Theory and Decadic Enstrophy Confinement",
+      "date": "2026-11-17",
+      "doi": "https://doi.org/10.5281/zenodo.24311233",
+      "zenodo_id": "24311233"
     },
     {
-      "id": "paper28_alpha_coupling_audit",
-      "doi": "10.5281/zenodo.24561380",
-      "license": "CC-BY-4.0",
-      "summary": "Auditoría exploratoria de razones frente a 1/alpha (CODATA) conectada con OVRP, escalas logarítmicas y Q-OS con Lean 4 (0 sorry, 0 warnings) y C99.",
-      "ref": "papers/paper28_alpha_coupling_audit/oasis_paper28_alpha_coupling.tex"
+      "title": "Oasis Sovereign Monolith: Machine-Checked Lean 4 Spectral Bounds in Discretized SU(2) Gauge Models and Decadic Entropy Confinement",
+      "date": "2026-11-17",
+      "doi": "https://doi.org/10.5281/zenodo.24311596",
+      "zenodo_id": "24311596"
     },
     {
-      "id": "paper29_noise_entropy_contrast",
-      "doi": "10.5281/zenodo.24528606",
-      "license": "CC-BY-4.0",
-      "summary": "Contraste comparativo de modelos de ruido y entropía en sistemas cuánticos finitos con Lean 4 (0 sorry, 0 warnings) y sonda C99.",
-      "ref": "papers/paper29_quantum_noise_entropy_contrast/oasis_paper29_noise_entropy.tex"
+      "title": "Araki Relative Entropy Monotonicity and Variational Matrix Compression in Machine-Checked Cold-Silicon Gauge Verification",
+      "date": "2026-11-17",
+      "doi": "https://doi.org/10.5281/zenodo.24323807",
+      "zenodo_id": "24323807"
     },
     {
-      "id": "paper30_ig_hybrids",
-      "doi": "10.5281/zenodo.24529309",
-      "license": "CC-BY-4.0",
-      "summary": "Geometría de la información aplicada a redes y sistemas híbridos con Lean 4 (0 sorry, 0 warnings) y sonda C99.",
-      "ref": "papers/paper30_info_geometry_hybrid_networks/oasis_paper30_ig_hybrids.tex"
+      "title": "Oasis Sovereign Q-OS: A Formally Verified Ring-3 Adiabatic Microkernel, Irrational pi/phi Pulse Scheduler, and 21-Byte LINCOS Control Plane for Hybrid Quantum-Classical Computing",
+      "date": "2026-11-17",
+      "doi": "https://doi.org/10.5281/zenodo.24324622",
+      "zenodo_id": "24324622"
     },
     {
-      "id": "paper31_constants_critique",
-      "doi": "10.5281/zenodo.19098625",
-      "license": "CC-BY-4.0",
-      "summary": "Auditoría crítica de constantes y razones de acoplamiento con fronteras abiertas explícitas, Lean 4 (0 sorry, 0 warnings) y sonda C99.",
-      "ref": "papers/paper31_constants_couplings_critique/oasis_paper31_constants_critique.tex"
+      "title": "Pilar 86 Quantum Kernel Architecture and phi-Aware Distributed Operating System: Leech Lattice (Lambda_24) Compilation, Non-Commutative Logic Gates, and Reversible Transition",
+      "date": "2026-11-17",
+      "doi": "https://doi.org/10.5281/zenodo.24324683",
+      "zenodo_id": "24324683"
+    },
+    {
+      "title": "Cold-Silicon Personal Desktop Architecture: Zero-Swap Local AI Pooling, Bounded Context Pruning, and Ring-3 Isolation on Memory-Constrained Consumer Laptops",
+      "date": "2026-11-17",
+      "doi": "https://doi.org/10.5281/zenodo.24325171",
+      "zenodo_id": "24325171"
+    },
+    {
+      "title": "From Araki Relative Entropy Contraction to Vacuum Spectral Gap Isolation: A Machine-Checked Lean 4 Proof Pipeline and C99 Lattice Verification",
+      "date": "2026-11-17",
+      "doi": "https://doi.org/10.5281/zenodo.24326329",
+      "zenodo_id": "24326329"
+    },
+    {
+      "title": "Continuum Limit Stability and Osterwalder-Schrader Spectral Gap Preservation under Uniform Araki-Renormalization Scaling: A Machine-Checked Lean 4 Framework",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24326462",
+      "zenodo_id": "24326462"
+    },
+    {
+      "title": "Log-Sobolev Dissipation Dominance and Ultraviolet Large-Field Suppression in Machine-Checked Lattice Renormalization: Unifying the Araki-Spectral Gap Architecture",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24327167",
+      "zenodo_id": "24327167"
+    },
+    {
+      "title": "SU(3) Yang-Mills Spectral Gap Isolation, Balaban Block-Spin Stability, and Continuum Limit Preservation: Complete Machine-Checked Lean 4 Proof Architecture",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24341969",
+      "zenodo_id": "24341969"
+    },
+    {
+      "title": "Building on Tadeusz Balaban's Renormalization Group Program: Machine-Checked Ultraviolet Polymer Error Suppression, Araki Continuum Cauchy Convergence, and Wightman Spectral Gap Verification for 4D SU(3) Yang-Mills",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24342481",
+      "zenodo_id": "24342481"
+    },
+    {
+      "title": "Infrared Strong-Coupling Cluster Convergence, Wilson Area Law Glueball Mass Bounds, and Dual-Regime Synthesis for 4D SU(3) Yang-Mills in Lean 4",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24343027",
+      "zenodo_id": "24343027"
+    },
+    {
+      "title": "Constructive Ricci-Bakry-Emery Log-Sobolev Bounds, Dobrushin-Shlosman Z_3 Crossover Uniqueness, and Osterwalder-Schrader Continuum Reconstruction for 4D SU(3) Yang-Mills in Lean 4",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24347447",
+      "zenodo_id": "24347447"
+    },
+    {
+      "title": "Constructive Dyadic Cylinder Architecture, Derived Log-Sobolev Dissipation, and Osterwalder-Schrader Mass Gap for 4D SU(3) Yang-Mills Theory Verified in Lean 4",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24354708",
+      "zenodo_id": "24354708"
+    },
+    {
+      "title": "Information Thermodynamics on Curved Gauge Manifolds: Deriving the Four Laws, Golden-Ratio Sub-Landauer Bounds (k_B T ln phi), and Spectral Mass-Gap Freezing in Lean 4",
+      "date": "2026-11-18",
+      "doi": "https://doi.org/10.5281/zenodo.24355282",
+      "zenodo_id": "24355282"
+    },
+    {
+      "title": "Bochner-Minlos Nuclear Extension, Negative-Sobolev Prokhorov Tightness, SO(4) Restoration, Vacuum Non-Triviality, and Uniqueness for 4D SU(3) Yang-Mills on S'(R^4) in Lean 4",
+      "date": "2026-11-19",
+      "doi": "https://doi.org/10.5281/zenodo.24368271",
+      "zenodo_id": "24368271"
+    },
+    {
+      "title": "First-Principles Construction of 4D SU(3) Lattice Wilson Measures, Exact Gauge Invariance, Osterwalder-Schrader Positivity, and Bochner-Minlos Continuum Bridge in Lean 4 / Mathlib4",
+      "date": "2026-11-19",
+      "doi": "https://doi.org/10.5281/zenodo.24370265",
+      "zenodo_id": "24370265"
+    },
+    {
+      "title": "Entropic Quantum Operating Systems: Golden-Ratio Thermostat Governance, Zero-Noise Extrapolation at pi/phi Cadence, and Sub-Landauer Bell-State Stabilization Verified in Lean 4",
+      "date": "2026-11-19",
+      "doi": "https://doi.org/10.5281/zenodo.24371010",
+      "zenodo_id": "24371010"
+    },
+    {
+      "title": "Entropic Quantum Operating Systems (Extended Bridge — Phase 14): Golden-Ratio Thermostat, ZNE Cadence, and Enstrophy Bounds in Lean 4",
+      "date": "2026-11-19",
+      "doi": "https://doi.org/10.5281/zenodo.24376078",
+      "zenodo_id": "24376078"
+    },
+    {
+      "title": "Dyadic Renormalization Contraction, Kullback-Leibler / Pinsker Bounds, and Continuum Characteristic Limits in Lean 4 / Mathlib4",
+      "date": "2026-11-19",
+      "doi": "https://doi.org/10.5281/zenodo.24379088",
+      "zenodo_id": "24379088"
+    },
+    {
+      "title": "Global Scheme Closure for Calibrated Lattice Bounds, Telescopic Step Control, and Non-Gaussian Separation in Lean 4",
+      "date": "2026-11-19",
+      "doi": "https://doi.org/10.5281/zenodo.24380544",
+      "zenodo_id": "24380544"
+    },
+    {
+      "title": "Formal Specification Architecture Across Blocks A--D for Yang--Mills Bound Consistency in Lean 4",
+      "date": "2026-11-19",
+      "doi": "https://doi.org/10.5281/zenodo.24381240",
+      "zenodo_id": "24381240"
+    },
+    {
+      "title": "Conditional Spectral-Gap Reduction and Subphase Synthesis Bridge for Yang--Mills Bound Consistency in Lean 4",
+      "date": "2026-11-20",
+      "doi": "https://doi.org/10.5281/zenodo.24383187",
+      "zenodo_id": "24383187"
+    },
+    {
+      "title": "Conditional Bakry--Emery Curvature Propagation to Poincare and Spectral-Gap Bounds in Lean 4",
+      "date": "2026-11-20",
+      "doi": "https://doi.org/10.5281/zenodo.24383399",
+      "zenodo_id": "24383399"
+    },
+    {
+      "title": "Conditional Reduction of Four-Dimensional Yang--Mills Mass-Gap Bounds to Uniform Information-Curvature Persistence",
+      "date": "2026-11-20",
+      "doi": "https://doi.org/10.5281/zenodo.24383530",
+      "zenodo_id": "24383530"
+    },
+    {
+      "title": "Negative Sectional Projections in su(3) and L=2^4, L=3^4 Lattice Probes with Golden-Partitioned Conditional Stabilization and C99 Wilson Cross-Benchmarks (Paper Y)",
+      "date": "2026-11-22",
+      "doi": "https://doi.org/10.5281/zenodo.24442236",
+      "zenodo_id": "24442236"
+    },
+    {
+      "title": "Paper Z: Discrete Ricci-Entropic Evolution Operator, Multi-Scale Stabilization in SU(3) Lattices, and Formal Synthesis of the Oasis Program",
+      "date": "2026-11-22",
+      "doi": "https://doi.org/10.5281/zenodo.24442403",
+      "zenodo_id": "24442403"
+    },
+    {
+      "title": "Oasis Verifiable Research Pipeline (OVRP): An AI-Assisted, Machine-Checked, and Cryptographically Sealed Architecture for Reproducible Mathematical Physics",
+      "date": "2026-11-22",
+      "doi": "https://doi.org/10.5281/zenodo.24443531",
+      "zenodo_id": "24443531"
+    },
+    {
+      "title": "Bounded Informational Thermodynamics and Golden-Ratio Thermostat Governance: Machine-Checked Axioms in Lean 4 and C99 Attractor Verification",
+      "date": "2026-11-22",
+      "doi": "https://doi.org/10.5281/zenodo.24443786",
+      "zenodo_id": "24443786"
+    },
+    {
+      "title": "Discrete String Spectrum, Regge Bounds, and Machine-Checked Verification in Lean 4 under the OVRP Pipeline",
+      "date": "2026-11-22",
+      "doi": "https://doi.org/10.5281/zenodo.24448235",
+      "zenodo_id": "24448235"
+    },
+    {
+      "title": "OVRP Structural Audit of the Lean 4 Riemann Hypothesis Formalization and Critical-Line Spectral Scan",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24463308",
+      "zenodo_id": "24463308"
+    },
+    {
+      "title": "Discrete Entropic Gravity Model and Gradient Bounds under the OVRP Pipeline",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24464014",
+      "zenodo_id": "24464014"
+    },
+    {
+      "title": "Local Entropy-Gradient Inversion and Effective Repulsive Dynamics in Discrete Lattices under OVRP",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24464245",
+      "zenodo_id": "24464245"
+    },
+    {
+      "title": "OVRP Master Compendium & Verifiable Genealogy (11 Zenodo Publications under Lean 4.36.0 and C99)",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24466455",
+      "zenodo_id": "24466455"
+    },
+    {
+      "title": "Structural Synthesis of Bounded Discrete Projections under OVRP",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24468098",
+      "zenodo_id": "24468098"
+    },
+    {
+      "title": "Formal Auditing of AI-Generated Code and Explicit Boundary Certification under OVRP",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24469140",
+      "zenodo_id": "24469140"
+    },
+    {
+      "title": "Five-Phase Bounded Discrete Projections under the OVRP Pipeline",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24477406",
+      "zenodo_id": "24477406"
+    },
+    {
+      "title": "Reproducible Zero-LLM Triage and Cryptographic Provenance for Formal and Numerical Artifacts on Commodity Hardware",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24482608",
+      "zenodo_id": "24482608"
+    },
+    {
+      "title": "The Dimensionless Informational Ratio as a Phenotypic Attractor in Protein Folding Dynamics under OVRP",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.5281/zenodo.24483484",
+      "zenodo_id": "24483484"
+    },
+    {
+      "title": "Prime Indivisibility, Discrete Midpoint Symmetry, and OVRP Compression vs. Brute-Force Formalization",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24528811",
+      "zenodo_id": "24528811"
+    },
+    {
+      "title": "OVRP Prime Symmetry & Formal Audit Compendium: Linking Critical-Line Scans and Discrete Midpoint Invariants",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24529374",
+      "zenodo_id": "24529374"
+    },
+    {
+      "title": "Bounded Proof Compression, Prime Logarithmic Center-of-Mass Audits, and Entropic Stability in Quantum-Classical Operating Systems",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24530182",
+      "zenodo_id": "24530182"
+    },
+    {
+      "title": "Oasis Proof Quantum-Classical Runtime Auditor: Lean 4 ZNE Verification, Zero-LLM Graph Triage, and Cryptographic Provenance",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24530918",
+      "zenodo_id": "24530918"
+    },
+    {
+      "title": "Symmetry, Entanglement Entropy, and Confinement Bounds: A Comparative Audit Across Quantum Information, Gauge Lattices, and Zeta Symmetry",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24533461",
+      "zenodo_id": "24533461"
+    },
+    {
+      "title": "Logarithmic Scales (ln 2, ln phi, and ln 10) Across Thermodynamics, Information, and Geometry: An OVRP Observational and Formal Audit",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24538777",
+      "zenodo_id": "24538777"
+    },
+    {
+      "title": "Integrated OVRP Compendium (Papers 22–24): Entanglement Entropy, Logarithmic Scales (ln 2, ln phi, ln 10), Cross-Domain Audit, and Open Commons",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24539182",
+      "zenodo_id": "24539182"
+    },
+    {
+      "title": "The Critical Line as a Stability Boundary Interpretation: An OVRP Audit Across Symmetry, Oscillation, and Open Foundations",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.5281/zenodo.24539709",
+      "zenodo_id": "24539709"
+    },
+    {
+      "title": "Critical Audit of Constants, Coupling Ratios, and Open Boundaries Under OVRP",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.5281/zenodo.19098625",
+      "zenodo_id": "19098625"
+    },
+    {
+      "title": "Comparative Contrast of Noise and Entropy Models in Finite Quantum Systems Under OVRP",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.5281/zenodo.24528606",
+      "zenodo_id": "24528606"
+    },
+    {
+      "title": "Information Geometry Applied to Networks and Hybrid Systems Under OVRP",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.5281/zenodo.24529309",
+      "zenodo_id": "24529309"
+    },
+    {
+      "title": "Ternary Scale ln 3 in Quantum Mixture Probes and Cross-Logarithmic Ratios with ln 2 and ln 10 Under OVRP",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.5281/zenodo.24559695",
+      "zenodo_id": "24559695"
+    },
+    {
+      "title": "From Ternary Scale ln 3 to Quantum-Classical OS Resource Governance: Bounded Entropy Probes, Noise-Mitigation Interfaces, and Open Boundaries Under OVRP",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.5281/zenodo.24560686",
+      "zenodo_id": "24560686"
+    },
+    {
+      "title": "Exploratory Coupling Ratios and Logarithmic Scales Against the Fine-Structure Constant alpha Under OVRP",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.5281/zenodo.24561380",
+      "zenodo_id": "24561380"
+    },
+    {
+      "title": "Milestone 100 Synthesis: Exploratory phi-Ratio Cosmic Shares, Coupling Probes, and Open Boundaries Under OVRP",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.5281/zenodo.24563096",
+      "zenodo_id": "24563096"
+    },
+    {
+      "title": "Monotonic Informational Folding Toward a ln(10) Ceiling: A Mpemba-Inspired Discrete Relaxation Model Under OVRP",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24590134",
+      "zenodo_id": "24590134"
+    },
+    {
+      "title": "Non-Markovian Informational Folding, Proteostatic Stress Plateaus, and Chaperone Damping Under OVRP",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24590834",
+      "zenodo_id": "24590834"
+    },
+    {
+      "title": "Empirical Calibration of Informational Folding Rates Against Two-State PDB Kinetics, Non-Markovian Friction, and Proteostatic Residual Margins Under OVRP",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24594697",
+      "zenodo_id": "24594697"
+    },
+    {
+      "title": "ATP-Driven Iterative Annealing and Kinetic Trap Rescue in High-Contact-Order Protein Folding Under OVRP",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24595638",
+      "zenodo_id": "24595638"
+    },
+    {
+      "title": "Integrated OVRP Compendium on Informational Folding, Two-State PDB Kinetics, and ATP-Driven Proteostasis (Papers 32–35)",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24595841",
+      "zenodo_id": "24595841"
+    },
+    {
+      "title": "Multi-State Molten-Globule Kinetics and Macromolecular Crowding Optima in Cellular Protein Folding Under OVRP",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24596750",
+      "zenodo_id": "24596750"
+    },
+    {
+      "title": "Autocatalytic Secondary Nucleation and Critical ATP-Clearance Thresholds in Amyloid Proteostasis Collapse Under OVRP",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24597024",
+      "zenodo_id": "24597024"
+    },
+    {
+      "title": "Master OVRP Compendium on Informational Protein Folding, Empirical PDB Kinetics, Cellular Crowding, and Amyloid Proteostasis Thresholds (Papers 32–38)",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24600415",
+      "zenodo_id": "24600415"
+    },
+    {
+      "title": "Thermodynamic Destabilization (ΔΔG) in p53 Core Variants and Discrete Chaperone Energetic Budgets Under OVRP",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24605051",
+      "zenodo_id": "24605051"
+    },
+    {
+      "title": "Closed-Form Energetic-Proteostatic Stability Thresholds in p53 Variants and Integrated Synthesis of Crowding and Amyloid Regimes (Papers 37–41)",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.5281/zenodo.24605536",
+      "zenodo_id": "24605536"
+    },
+    {
+      "title": "Finite Spectral Verification of Weil Explicit Duality, GUE Level Repulsion, and Scattering-Phase Analogies in Riemann Zeta Zeros Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24655553",
+      "zenodo_id": "24655553"
+    },
+    {
+      "title": "The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality and Quantum Potential Analogies Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24657121",
+      "zenodo_id": "24657121"
+    },
+    {
+      "title": "Arithmetic–Spectral Discreteness Duality: Prime Primitive Frequencies, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24657855",
+      "zenodo_id": "24657855"
+    },
+    {
+      "title": "Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros: Weil Explicit Duality, the ln(10) Informational Horizon, and Hilbert–Pólya Level Repulsion (Papers 42, 43, and 47)",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24657943",
+      "zenodo_id": "24657943"
+    },
+    {
+      "title": "Large-Scale Deterministic Verification of Monotonic GUE Spacing-Variance Convergence Across M=10,000 Riemann Zeta Zeros Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24663200",
+      "zenodo_id": "24663200"
+    },
+    {
+      "title": "Deterministic Verification of Montgomery Pair Correlation R2(x) Across M=10,000 Zeros and Finite Matrix Discretization of the Berry–Keating H = 1/2(xp + px) Operator Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24663538",
+      "zenodo_id": "24663538"
+    },
+    {
+      "title": "Multi-Decade Spectral Resolution of the Weil Explicit Formula Across ln(10), ln(100), and ln(1000): Bandwidth Scaling and Asymptotic Stabilization Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24663856",
+      "zenodo_id": "24663856"
+    },
+    {
+      "title": "Discrete Chaperone Energetic Triage of Clinical TP53 Hotspot Variants (R175H, R248Q, R273H, R249S, G245S, R282W) Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24663900",
+      "zenodo_id": "24663900"
+    },
+    {
+      "title": "Suppression of Proteostatic Stress-Plateau Fluctuations Under GUE Quantum Level Repulsion Versus Uncorrelated Thermal Poisson Noise Under OVRP",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24664256",
+      "zenodo_id": "24664256"
+    },
+    {
+      "title": "Master OVRP Compendium on Quantum Spectral Rigidity, Riemann Zeta Zeros, and Proteostatic Stability: Unifying Papers 42, 43, and 47–53",
+      "date": "2026-11-29",
+      "doi": "https://doi.org/10.5281/zenodo.24664544",
+      "zenodo_id": "24664544"
+    },
+    {
+      "title": "Topological Fibonacci State-Space Compression (phi^N), Incommensurable pi/phi Path-Integral Scheduling, and Formal Complexity Boundaries Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24715540",
+      "zenodo_id": "24715540"
+    },
+    {
+      "title": "P=NP in Irrational Time (T_phi): A Golden-Ratio Topological Pruning and pi/phi Path-Integral Approach to Max-Cut Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24722471",
+      "zenodo_id": "24722471"
+    },
+    {
+      "title": "Solving Critical-Density 3-SAT (alpha = M/N = 4.25) in Irrational-Time Complexity Class T_phi via Fibonacci Mesh Pruning and pi/phi Path Interference Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24723269",
+      "zenodo_id": "24723269"
+    },
+    {
+      "title": "Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Topological Fibonacci Compression, and NP-Hard Path-Integral Solvers: Unifying Papers 55–57",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24723329",
+      "zenodo_id": "24723329"
+    },
+    {
+      "title": "Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL Architecture and Rydberg-Blockade OpenQASM 3.0 Quantum Circuit Synthesis Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24724024",
+      "zenodo_id": "24724024"
+    },
+    {
+      "title": "Hybrid Quantum-Classical T_phi Task Scheduling: Zero-Leakage Rydberg State-Vector Confinement and Single-Cycle RTL Fibonacci Execution on Apple Silicon Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24724612",
+      "zenodo_id": "24724612"
+    },
+    {
+      "title": "Master OVRP Compendium on Hardware Synthesis and Physical Implementation of T_phi Computing: Unifying FPGA RTL, OpenQASM 3.0 Rydberg Circuits, and Apple Silicon Emulation (Papers 59–60)",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24725233",
+      "zenodo_id": "24725233"
+    },
+    {
+      "title": "QuantumOS Real-Time Kernel Dispatch and Calmed Spectral Vorticity Damping in Complexity Class T_phi: Connecting Navier-Stokes Attractor Bounds and Rydberg Subspace Scheduling Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24726061",
+      "zenodo_id": "24726061"
+    },
+    {
+      "title": "Formal Audit of RSA Primitives Against Classical and Quantum Attacks: Analytical Boundaries of Lattice-Based PQC (ML-KEM / ML-DSA), AES-256-GCM, and the Realities of Factorization Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24729288",
+      "zenodo_id": "24729288"
+    },
+    {
+      "title": "Formal Verification of Zero-Knowledge Ephemeral Memory Lifecycles: Bohr-Hafnium Zeroization, Post-Quantum Lattice Vaults, and Side-Channel Mitigation in Web/OS Userspace Under OVRP",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.5281/zenodo.24729903",
+      "zenodo_id": "24729903"
+    },
+    {
+      "title": "Paper 65: El primer choque con φ — Reparto áureo de nodos, distancias de Fibonacci y cotas de Lucas",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.5281/zenodo.24755834",
+      "zenodo_id": "24755834"
     }
   ],
-  "seals": [
+  "vault_files": [
     {
-      "manifest": "PAPER21_OASIS_PROOF_APACHE2_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "ACTA_CIERRE_V21_Y_POSTMORTEM.md",
+      "size_kb": 3.2,
+      "sha256_short": "016dbfd109ba"
     },
     {
-      "manifest": "PAPER22_ENTANGLEMENT_SYMMETRY_SHA256.txt",
-      "has_ots": true,
-      "entries": 2
+      "name": "BIENVENIDA_LEGAL_SOBERANA.md",
+      "size_kb": 1.5,
+      "sha256_short": "3c31c0e05b21"
     },
     {
-      "manifest": "PAPER23BIS_CROSS_DOMAIN_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "CLAY_INSTITUTE_SUBMISSION_RIEMANN.md",
+      "size_kb": 0.6,
+      "sha256_short": "6e5a964847d7"
     },
     {
-      "manifest": "PAPER23_LN10_LN2_TGI_SHA256.txt",
-      "has_ots": true,
-      "entries": 2
+      "name": "CLAY_INSTITUTE_SUBMISSION_RIEMANN.md 2",
+      "size_kb": 0.6,
+      "sha256_short": "6e5a964847d7"
     },
     {
-      "manifest": "PAPER24_COMMONS_AUDIT_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "FASE1_AUDITORIA_ABOGADO_DIABLO_YM.md",
+      "size_kb": 6.7,
+      "sha256_short": "bf72f9f196b9"
     },
     {
-      "manifest": "PAPER25_CRITICAL_LINE_SHA256.txt",
-      "has_ots": true,
-      "entries": 2
+      "name": "FASE1_MATRIZ_PUENTE_ARAKI_ESPECTRAL.md",
+      "size_kb": 7.5,
+      "sha256_short": "6cb29d8ee3fc"
     },
     {
-      "manifest": "PAPER26_LN3_SCALES_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "FASE1_RUTA_0001_AUDITORIA_INVERSA_RG.md",
+      "size_kb": 2.0,
+      "sha256_short": "aeddcaff9d04"
     },
     {
-      "manifest": "PAPER27_LN3_QOS_SHA256.txt",
-      "has_ots": true,
-      "entries": 2
+      "name": "FASE2_3_WILSON_FISHER_RAO_LEAN4.md",
+      "size_kb": 1.5,
+      "sha256_short": "e879419e9fcf"
     },
     {
-      "manifest": "PAPER28_ALPHA_COUPLING_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "FASE4_MONTE_CARLO_SU2_SILICIO_FRIO.md",
+      "size_kb": 1.7,
+      "sha256_short": "bb413697aed2"
     },
     {
-      "manifest": "PAPER29_NOISE_ENTROPY_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "FASE5_OSTERWALDER_SCHRADER_LEAN4.md",
+      "size_kb": 1.7,
+      "sha256_short": "7186c603e09b"
     },
     {
-      "manifest": "PAPER30_IG_HYBRIDS_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "Gemini_Generated_Image_rqp5ybrqp5ybrqp5.png",
+      "size_kb": 15118.7,
+      "sha256_short": "db7296a42dd2"
     },
     {
-      "manifest": "PAPER31_CONSTANTS_CRITIQUE_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "INFORME_ARQUITECTURA_V19.md",
+      "size_kb": 0.9,
+      "sha256_short": "91440d4e93bc"
     },
     {
-      "manifest": "PAPER_AI_AUDIT_BOUNDARIES_SHA256.txt",
-      "has_ots": true,
-      "entries": 2
+      "name": "OASIS_AGENT_CONTEXT.md",
+      "size_kb": 1.5,
+      "sha256_short": "4dca357c373d"
     },
     {
-      "manifest": "PAPER_ANTIGRAVITY_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "OASIS_AI_CONTEXT_SNAPSHOT.md",
+      "size_kb": 16.0,
+      "sha256_short": "9c9101e88336"
     },
     {
-      "manifest": "PAPER_ENTROPIC_GRAVITY_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "OASIS_FULL_CODE.md",
+      "size_kb": 33820.7,
+      "sha256_short": "7064fc14525c"
     },
     {
-      "manifest": "PAPER_FIVE_PHASE_PROJECTIONS_SHA256.txt",
-      "has_ots": true,
-      "entries": 6
+      "name": "OASIS_SERIES_TZ_MASTER_HASH.txt",
+      "size_kb": 0.1,
+      "sha256_short": "08b4417c2430"
     },
     {
-      "manifest": "PAPER_I_UNIFIED_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER100_COSMIC_COUPLING_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "4e16771a6ecb"
     },
     {
-      "manifest": "PAPER_J_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER100_COSMIC_COUPLING_SHA256.txt.ots",
+      "size_kb": 4.0,
+      "sha256_short": "9e74c8223dae"
     },
     {
-      "manifest": "PAPER_K_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER100_COSMIC_COUPLING_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "70f93fb12947"
     },
     {
-      "manifest": "PAPER_L_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER21_OASIS_PROOF_APACHE2_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "4af03db14690"
     },
     {
-      "manifest": "PAPER_MASTER_COMPENDIUM_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER21_OASIS_PROOF_APACHE2_SHA256.txt.ots",
+      "size_kb": 4.8,
+      "sha256_short": "43be22b042c3"
     },
     {
-      "manifest": "PAPER_M_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER21_OASIS_PROOF_APACHE2_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "efe0520b6b84"
     },
     {
-      "manifest": "PAPER_N_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER22_ENTANGLEMENT_SYMMETRY_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "963f5778dea4"
     },
     {
-      "manifest": "PAPER_OVRP_INFRASTRUCTURE_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER22_ENTANGLEMENT_SYMMETRY_SHA256.txt.ots",
+      "size_kb": 4.0,
+      "sha256_short": "c962009bde30"
     },
     {
-      "manifest": "PAPER_O_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER22_ENTANGLEMENT_SYMMETRY_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "2d569cb353d1"
     },
     {
-      "manifest": "PAPER_PRIME_COMPENDIUM_SHA256.txt",
-      "has_ots": true,
-      "entries": 2
+      "name": "PAPER23BIS_CROSS_DOMAIN_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "cb4137fd1160"
     },
     {
-      "manifest": "PAPER_PRIME_SIMPLICITY_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER23BIS_CROSS_DOMAIN_SHA256.txt.ots",
+      "size_kb": 3.9,
+      "sha256_short": "482800e03285"
     },
     {
-      "manifest": "PAPER_PROTEIN_FOLDING_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER23BIS_CROSS_DOMAIN_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "ec0299978e4d"
     },
     {
-      "manifest": "PAPER_P_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER23_LN10_LN2_TGI_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "b431d8d2354a"
     },
     {
-      "manifest": "PAPER_QOS_STABILITY_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER23_LN10_LN2_TGI_SHA256.txt.ots",
+      "size_kb": 4.0,
+      "sha256_short": "29bc44216463"
     },
     {
-      "manifest": "PAPER_Q_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER23_LN10_LN2_TGI_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "f8874715d2a9"
     },
     {
-      "manifest": "PAPER_RIEMANN_AUDIT_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER24_COMMONS_AUDIT_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "3c9c021aec82"
     },
     {
-      "manifest": "PAPER_R_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER24_COMMONS_AUDIT_SHA256.txt.ots",
+      "size_kb": 3.9,
+      "sha256_short": "19cfce1c7195"
     },
     {
-      "manifest": "PAPER_STRING_THEORY_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER24_COMMONS_AUDIT_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "df3019af5727"
     },
     {
-      "manifest": "PAPER_S_MATHLIB4_CONTINUUM_SHA256.txt",
-      "has_ots": false,
-      "entries": 6
+      "name": "PAPER25_CRITICAL_LINE_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "d34d5a32a4a3"
     },
     {
-      "manifest": "PAPER_THERMODYNAMICS_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER25_CRITICAL_LINE_SHA256.txt.ots",
+      "size_kb": 3.0,
+      "sha256_short": "22bcad44d2c1"
     },
     {
-      "manifest": "PAPER_T_GLOBAL_SCHEME_SHA256.txt",
-      "has_ots": false,
-      "entries": 6
+      "name": "PAPER25_CRITICAL_LINE_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "67375efc8366"
     },
     {
-      "manifest": "PAPER_UNIFIED_SYNTHESIS_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER26_LN3_SCALES_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "3e9944ccbd06"
     },
     {
-      "manifest": "PAPER_U_BLOCKS_ABCD_SHA256.txt",
-      "has_ots": false,
-      "entries": 5
+      "name": "PAPER26_LN3_SCALES_SHA256.txt.ots",
+      "size_kb": 5.0,
+      "sha256_short": "b12b74ee2c3a"
     },
     {
-      "manifest": "PAPER_W_BAKRY_EMERY_SHA256.txt",
-      "has_ots": false,
-      "entries": 3
+      "name": "PAPER26_LN3_SCALES_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "9e3572f67309"
     },
     {
-      "manifest": "PAPER_X_UNIFORM_CURVATURE_SHA256.txt",
-      "has_ots": false,
-      "entries": 2
+      "name": "PAPER27_LN3_QOS_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "9f01e37024ca"
     },
     {
-      "manifest": "PAPER_Y_MARGIN_SHA256.txt",
-      "has_ots": true,
-      "entries": 2
+      "name": "PAPER27_LN3_QOS_SHA256.txt.ots",
+      "size_kb": 4.1,
+      "sha256_short": "bb791bae48d4"
     },
     {
-      "manifest": "PAPER_ZERO_LLM_PROVENANCE_SHA256.txt",
-      "has_ots": true,
-      "entries": 3
+      "name": "PAPER27_LN3_QOS_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "60a890d2cf26"
     },
     {
-      "manifest": "PAPER_Z_SYNTHESIS_SHA256.txt",
-      "has_ots": true,
-      "entries": 4
+      "name": "PAPER28_ALPHA_COUPLING_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "d1fec40d8013"
     },
     {
-      "manifest": "SELLO_MAESTRO_FASE8_SHA256.txt",
-      "has_ots": true,
-      "entries": 6
+      "name": "PAPER28_ALPHA_COUPLING_SHA256.txt.ots",
+      "size_kb": 4.2,
+      "sha256_short": "3de22881f637"
     },
     {
-      "manifest": "SERIES_A_TO_M_MASTER_SHA256.txt",
-      "has_ots": false,
-      "entries": 1
+      "name": "PAPER28_ALPHA_COUPLING_SHA256.txt.ots.bak",
+      "size_kb": 1.1,
+      "sha256_short": "7921115b171d"
     },
     {
-      "manifest": "SU3_MC_APE_RUN2_SHA256.txt",
-      "has_ots": false,
-      "entries": 2
+      "name": "PAPER29_NOISE_ENTROPY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "770dc4288476"
     },
     {
-      "manifest": "SU3_MC_APE_RUN3_SHA256.txt",
-      "has_ots": false,
-      "entries": 2
+      "name": "PAPER29_NOISE_ENTROPY_SHA256.txt.ots",
+      "size_kb": 3.8,
+      "sha256_short": "1ec3275e57cf"
     },
     {
-      "manifest": "SU3_MC_RUN1_SHA256.txt",
-      "has_ots": false,
-      "entries": 3
+      "name": "PAPER29_NOISE_ENTROPY_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "cb372854d780"
+    },
+    {
+      "name": "PAPER30_IG_HYBRIDS_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "11ff01a8af07"
+    },
+    {
+      "name": "PAPER30_IG_HYBRIDS_SHA256.txt.ots",
+      "size_kb": 5.0,
+      "sha256_short": "b400eb528f19"
+    },
+    {
+      "name": "PAPER30_IG_HYBRIDS_SHA256.txt.ots.bak",
+      "size_kb": 1.1,
+      "sha256_short": "965841919af2"
+    },
+    {
+      "name": "PAPER31_CONSTANTS_CRITIQUE_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "3d30e1dece7f"
+    },
+    {
+      "name": "PAPER31_CONSTANTS_CRITIQUE_SHA256.txt.ots",
+      "size_kb": 4.9,
+      "sha256_short": "a29146db4eb3"
+    },
+    {
+      "name": "PAPER31_CONSTANTS_CRITIQUE_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "29d06a87f597"
+    },
+    {
+      "name": "PAPER32_MPEMBA_FOLDING_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "87181bc0492d"
+    },
+    {
+      "name": "PAPER32_MPEMBA_FOLDING_SHA256.txt.ots",
+      "size_kb": 4.1,
+      "sha256_short": "1d53b0079eb7"
+    },
+    {
+      "name": "PAPER32_MPEMBA_FOLDING_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "39a3c7be2a1f"
+    },
+    {
+      "name": "PAPER33_FOLDING_STRESS_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "51a348b9bfa9"
+    },
+    {
+      "name": "PAPER33_FOLDING_STRESS_SHA256.txt.ots",
+      "size_kb": 3.0,
+      "sha256_short": "3a9423a13331"
+    },
+    {
+      "name": "PAPER33_FOLDING_STRESS_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "d10d36d8a00a"
+    },
+    {
+      "name": "PAPER34_PDB_KINETICS_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "543a8f5df5b3"
+    },
+    {
+      "name": "PAPER34_PDB_KINETICS_SHA256.txt.ots",
+      "size_kb": 4.2,
+      "sha256_short": "af6eccc0b8e5"
+    },
+    {
+      "name": "PAPER34_PDB_KINETICS_SHA256.txt.ots.bak",
+      "size_kb": 1.1,
+      "sha256_short": "746157b5a448"
+    },
+    {
+      "name": "PAPER35_ATP_CHAPERONE_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "a713cfa19183"
+    },
+    {
+      "name": "PAPER35_ATP_CHAPERONE_SHA256.txt.ots",
+      "size_kb": 4.3,
+      "sha256_short": "298c88bb7402"
+    },
+    {
+      "name": "PAPER35_ATP_CHAPERONE_SHA256.txt.ots.bak",
+      "size_kb": 1.2,
+      "sha256_short": "2eef1348b02e"
+    },
+    {
+      "name": "PAPER36_PROTEOSTASIS_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "80edb98e1317"
+    },
+    {
+      "name": "PAPER36_PROTEOSTASIS_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 4.1,
+      "sha256_short": "bdabb09b4aae"
+    },
+    {
+      "name": "PAPER36_PROTEOSTASIS_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "0c2f8b2240c8"
+    },
+    {
+      "name": "PAPER37_MULTISTATE_CROWDING_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "de79850a52fa"
+    },
+    {
+      "name": "PAPER37_MULTISTATE_CROWDING_SHA256.txt.ots",
+      "size_kb": 4.1,
+      "sha256_short": "c7ba028812ca"
+    },
+    {
+      "name": "PAPER37_MULTISTATE_CROWDING_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "6d6f2e165255"
+    },
+    {
+      "name": "PAPER38_AMYLOID_THRESHOLD_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "97db1c361f0c"
+    },
+    {
+      "name": "PAPER38_AMYLOID_THRESHOLD_SHA256.txt.ots",
+      "size_kb": 4.1,
+      "sha256_short": "9a66be604ef0"
+    },
+    {
+      "name": "PAPER38_AMYLOID_THRESHOLD_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "da6acee1aeef"
+    },
+    {
+      "name": "PAPER39_MASTER_BIOPHYSICAL_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "fafd39d4243b"
+    },
+    {
+      "name": "PAPER39_MASTER_BIOPHYSICAL_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 4.1,
+      "sha256_short": "b76c700bce3f"
+    },
+    {
+      "name": "PAPER39_MASTER_BIOPHYSICAL_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 1.2,
+      "sha256_short": "a4071ba69a5c"
+    },
+    {
+      "name": "PAPER40_P53_ENERGETIC_STABILITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "182a5647bc5c"
+    },
+    {
+      "name": "PAPER40_P53_ENERGETIC_STABILITY_SHA256.txt.ots",
+      "size_kb": 1.9,
+      "sha256_short": "58bd0672de55"
+    },
+    {
+      "name": "PAPER40_P53_ENERGETIC_STABILITY_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "655fdefbf02f"
+    },
+    {
+      "name": "PAPER41_P53_ANALYTIC_THRESHOLD_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "cb8abea73fd8"
+    },
+    {
+      "name": "PAPER41_P53_ANALYTIC_THRESHOLD_SHA256.txt.ots",
+      "size_kb": 5.1,
+      "sha256_short": "eee2d807d3f3"
+    },
+    {
+      "name": "PAPER41_P53_ANALYTIC_THRESHOLD_SHA256.txt.ots.bak",
+      "size_kb": 1.1,
+      "sha256_short": "17608ed531c9"
+    },
+    {
+      "name": "PAPER42_WEIL_GUE_DUALITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "7f7ff15fcb6a"
+    },
+    {
+      "name": "PAPER42_WEIL_GUE_DUALITY_SHA256.txt.ots",
+      "size_kb": 1.8,
+      "sha256_short": "c94ce40f98e2"
+    },
+    {
+      "name": "PAPER42_WEIL_GUE_DUALITY_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "47300db111e9"
+    },
+    {
+      "name": "PAPER43_LN10_ZETA_POTENTIAL_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "612143fd7618"
+    },
+    {
+      "name": "PAPER43_LN10_ZETA_POTENTIAL_SHA256.txt.ots",
+      "size_kb": 1.9,
+      "sha256_short": "661f00a6bf52"
+    },
+    {
+      "name": "PAPER43_LN10_ZETA_POTENTIAL_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "0927e2396052"
+    },
+    {
+      "name": "PAPER47_HILBERT_POLYA_DUALITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "2357e10f99ff"
+    },
+    {
+      "name": "PAPER47_HILBERT_POLYA_DUALITY_SHA256.txt.ots",
+      "size_kb": 3.9,
+      "sha256_short": "042bdc057e09"
+    },
+    {
+      "name": "PAPER47_HILBERT_POLYA_DUALITY_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "69a96e48ce81"
+    },
+    {
+      "name": "PAPER48_SPECTRAL_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "45535c3f796c"
+    },
+    {
+      "name": "PAPER48_SPECTRAL_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 3.8,
+      "sha256_short": "17186258d9a9"
+    },
+    {
+      "name": "PAPER48_SPECTRAL_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "82e2fad27cc2"
+    },
+    {
+      "name": "PAPER49_ASYMPTOTIC_GUE_10K_SHA256.txt",
+      "size_kb": 0.7,
+      "sha256_short": "b392f6b0d7d6"
+    },
+    {
+      "name": "PAPER49_ASYMPTOTIC_GUE_10K_SHA256.txt.ots",
+      "size_kb": 1.8,
+      "sha256_short": "81d3acb590a1"
+    },
+    {
+      "name": "PAPER49_ASYMPTOTIC_GUE_10K_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "a97785779b8b"
+    },
+    {
+      "name": "PAPER50_MONTGOMERY_BERRY_KEATING_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "968e44d77dee"
+    },
+    {
+      "name": "PAPER50_MONTGOMERY_BERRY_KEATING_SHA256.txt.ots",
+      "size_kb": 4.7,
+      "sha256_short": "6a2da2bb409b"
+    },
+    {
+      "name": "PAPER50_MONTGOMERY_BERRY_KEATING_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "3e8b7e4d98f8"
+    },
+    {
+      "name": "PAPER51_MULTI_DECADE_WEIL_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "09e1377e018b"
+    },
+    {
+      "name": "PAPER51_MULTI_DECADE_WEIL_SHA256.txt.ots",
+      "size_kb": 4.8,
+      "sha256_short": "159376492051"
+    },
+    {
+      "name": "PAPER51_MULTI_DECADE_WEIL_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "2acdd6c6a77e"
+    },
+    {
+      "name": "PAPER52_P53_CLINICAL_TRIAGE_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "8707f5a35cd3"
+    },
+    {
+      "name": "PAPER52_P53_CLINICAL_TRIAGE_SHA256.txt.ots",
+      "size_kb": 4.7,
+      "sha256_short": "ec1c4a0c7efc"
+    },
+    {
+      "name": "PAPER52_P53_CLINICAL_TRIAGE_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "1605d74bad68"
+    },
+    {
+      "name": "PAPER53_GUE_PROTEOSTATIC_STABILITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "35f6893e3e48"
+    },
+    {
+      "name": "PAPER53_GUE_PROTEOSTATIC_STABILITY_SHA256.txt.ots",
+      "size_kb": 5.0,
+      "sha256_short": "06e55ea129a2"
+    },
+    {
+      "name": "PAPER53_GUE_PROTEOSTATIC_STABILITY_SHA256.txt.ots.bak",
+      "size_kb": 1.1,
+      "sha256_short": "f208a84c56b1"
+    },
+    {
+      "name": "PAPER54_MASTER_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "3f8bea5e71be"
+    },
+    {
+      "name": "PAPER54_MASTER_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 3.9,
+      "sha256_short": "e9c11ca08aba"
+    },
+    {
+      "name": "PAPER54_MASTER_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "89b2adc08c5f"
+    },
+    {
+      "name": "PAPER55_PHI_IRRATIONAL_COMPLEXITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "b2ad8fbfe000"
+    },
+    {
+      "name": "PAPER55_PHI_IRRATIONAL_COMPLEXITY_SHA256.txt.ots",
+      "size_kb": 3.7,
+      "sha256_short": "8892a48effb7"
+    },
+    {
+      "name": "PAPER55_PHI_IRRATIONAL_COMPLEXITY_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "730182a4fce3"
+    },
+    {
+      "name": "PAPER56_MAXCUT_FIBONACCI_PHI_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "e3ace8b68861"
+    },
+    {
+      "name": "PAPER56_MAXCUT_FIBONACCI_PHI_SHA256.txt.ots",
+      "size_kb": 2.7,
+      "sha256_short": "fd8e22b5a021"
+    },
+    {
+      "name": "PAPER56_MAXCUT_FIBONACCI_PHI_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "352015638b9a"
+    },
+    {
+      "name": "PAPER57_3SAT_PHASE_TRANSITION_PHI_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "cabf4cd69b1e"
+    },
+    {
+      "name": "PAPER57_3SAT_PHASE_TRANSITION_PHI_SHA256.txt.ots",
+      "size_kb": 2.9,
+      "sha256_short": "11ac5bcf27e5"
+    },
+    {
+      "name": "PAPER57_3SAT_PHASE_TRANSITION_PHI_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "ed996ae968d4"
+    },
+    {
+      "name": "PAPER58_PHYSICAL_COMPLEXITY_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "f2e729422851"
+    },
+    {
+      "name": "PAPER58_PHYSICAL_COMPLEXITY_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 2.8,
+      "sha256_short": "b35ce43f8d75"
+    },
+    {
+      "name": "PAPER58_PHYSICAL_COMPLEXITY_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "3804ad9362da"
+    },
+    {
+      "name": "PAPER59_FPGA_QUANTUM_HARDWARE_SHA256.txt",
+      "size_kb": 0.6,
+      "sha256_short": "e75ce9047395"
+    },
+    {
+      "name": "PAPER59_FPGA_QUANTUM_HARDWARE_SHA256.txt.ots",
+      "size_kb": 2.9,
+      "sha256_short": "1a1cda778c95"
+    },
+    {
+      "name": "PAPER59_FPGA_QUANTUM_HARDWARE_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "783cd2f4b8e3"
+    },
+    {
+      "name": "PAPER60_HYBRID_RTL_RYDBERG_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "6e645932b235"
+    },
+    {
+      "name": "PAPER60_HYBRID_RTL_RYDBERG_SHA256.txt.ots",
+      "size_kb": 3.8,
+      "sha256_short": "0cd9eb9e4b6d"
+    },
+    {
+      "name": "PAPER60_HYBRID_RTL_RYDBERG_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "381471bac5e8"
+    },
+    {
+      "name": "PAPER61_HARDWARE_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "3a84cb1d05d4"
+    },
+    {
+      "name": "PAPER61_HARDWARE_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 3.7,
+      "sha256_short": "44c2192fb556"
+    },
+    {
+      "name": "PAPER61_HARDWARE_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "34a359b981dc"
+    },
+    {
+      "name": "PAPER62_QOS_NAVIER_STOKES_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "c9f0d4648126"
+    },
+    {
+      "name": "PAPER62_QOS_NAVIER_STOKES_SHA256.txt.ots",
+      "size_kb": 2.4,
+      "sha256_short": "2af23eba70d2"
+    },
+    {
+      "name": "PAPER62_QOS_NAVIER_STOKES_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "bc5e28643f80"
+    },
+    {
+      "name": "PAPER63_CRYPTOGRAPHIC_AUDITING_SHA256.txt",
+      "size_kb": 0.5,
+      "sha256_short": "61835e21b675"
+    },
+    {
+      "name": "PAPER63_CRYPTOGRAPHIC_AUDITING_SHA256.txt.ots",
+      "size_kb": 1.9,
+      "sha256_short": "a7062a6e9a4e"
+    },
+    {
+      "name": "PAPER63_CRYPTOGRAPHIC_AUDITING_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "c539c816751a"
+    },
+    {
+      "name": "PAPER64_ZK_VAULT_ZEROIZATION_SHA256.txt",
+      "size_kb": 0.5,
+      "sha256_short": "c9ac39ab8b42"
+    },
+    {
+      "name": "PAPER64_ZK_VAULT_ZEROIZATION_SHA256.txt.ots",
+      "size_kb": 0.9,
+      "sha256_short": "1f4ea5286ea1"
+    },
+    {
+      "name": "PAPER_63_AUDITORIA_CRIPTO_RSA_PQC.md",
+      "size_kb": 5.1,
+      "sha256_short": "49200e62988a"
+    },
+    {
+      "name": "PAPER_64_BOVEDA_ZK_ZEROIZACION_RAM.md",
+      "size_kb": 5.3,
+      "sha256_short": "57afa73b8119"
+    },
+    {
+      "name": "PAPER_AI_AUDIT_BOUNDARIES_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "72a85c2467a5"
+    },
+    {
+      "name": "PAPER_AI_AUDIT_BOUNDARIES_SHA256.txt.ots",
+      "size_kb": 2.5,
+      "sha256_short": "4393cd435c7c"
+    },
+    {
+      "name": "PAPER_AI_AUDIT_BOUNDARIES_SHA256.txt.ots.bak",
+      "size_kb": 0.4,
+      "sha256_short": "bac8bea0225c"
+    },
+    {
+      "name": "PAPER_ANTIGRAVITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "72574f5e5c65"
+    },
+    {
+      "name": "PAPER_ANTIGRAVITY_SHA256.txt.ots",
+      "size_kb": 2.6,
+      "sha256_short": "9d4e1510db02"
+    },
+    {
+      "name": "PAPER_ANTIGRAVITY_SHA256.txt.ots.bak",
+      "size_kb": 0.6,
+      "sha256_short": "18926f23b667"
+    },
+    {
+      "name": "PAPER_ENTROPIC_GRAVITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "5b9b040fea59"
+    },
+    {
+      "name": "PAPER_ENTROPIC_GRAVITY_SHA256.txt.ots",
+      "size_kb": 4.0,
+      "sha256_short": "f2f1983a2475"
+    },
+    {
+      "name": "PAPER_ENTROPIC_GRAVITY_SHA256.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "4099f9306cbf"
+    },
+    {
+      "name": "PAPER_FIVE_PHASE_PROJECTIONS_SHA256.txt",
+      "size_kb": 0.6,
+      "sha256_short": "95f24e43cda8"
+    },
+    {
+      "name": "PAPER_FIVE_PHASE_PROJECTIONS_SHA256.txt.ots",
+      "size_kb": 3.8,
+      "sha256_short": "f0c15920fe63"
+    },
+    {
+      "name": "PAPER_FIVE_PHASE_PROJECTIONS_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "8987b7508373"
+    },
+    {
+      "name": "PAPER_I_UNIFIED_BITCOIN.ots",
+      "size_kb": 4.0,
+      "sha256_short": "1454104d5183"
+    },
+    {
+      "name": "PAPER_I_UNIFIED_BITCOIN.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "2c0e34d90306"
+    },
+    {
+      "name": "PAPER_I_UNIFIED_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "1e9da9fd62ad"
+    },
+    {
+      "name": "PAPER_J_MASTER_BITCOIN.ots",
+      "size_kb": 2.7,
+      "sha256_short": "2d258052631c"
+    },
+    {
+      "name": "PAPER_J_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "0a36d1dd7626"
+    },
+    {
+      "name": "PAPER_J_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "38a4a085c4ca"
+    },
+    {
+      "name": "PAPER_K_MASTER_BITCOIN.ots",
+      "size_kb": 1.8,
+      "sha256_short": "c46caf4b5e36"
+    },
+    {
+      "name": "PAPER_K_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "fb1238076a25"
+    },
+    {
+      "name": "PAPER_K_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "a82cec6ba54c"
+    },
+    {
+      "name": "PAPER_K_SYSTEM_DIRECTIVE.md",
+      "size_kb": 1.0,
+      "sha256_short": "b96ff9dda9ed"
+    },
+    {
+      "name": "PAPER_L_MASTER_BITCOIN.ots",
+      "size_kb": 1.7,
+      "sha256_short": "e72e9640db1e"
+    },
+    {
+      "name": "PAPER_L_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "06685f7a66e6"
+    },
+    {
+      "name": "PAPER_L_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "e7cb4b69aa81"
+    },
+    {
+      "name": "PAPER_MASTER_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "9b5eeda2085a"
+    },
+    {
+      "name": "PAPER_MASTER_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 3.8,
+      "sha256_short": "85b0275be50b"
+    },
+    {
+      "name": "PAPER_MASTER_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "2913927cf3fb"
+    },
+    {
+      "name": "PAPER_M_MASTER_BITCOIN.ots",
+      "size_kb": 4.8,
+      "sha256_short": "3e2f74c748e5"
+    },
+    {
+      "name": "PAPER_M_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.7,
+      "sha256_short": "b7df875f4e38"
+    },
+    {
+      "name": "PAPER_M_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "c3b0a0b85615"
+    },
+    {
+      "name": "PAPER_N_MASTER_BITCOIN.ots",
+      "size_kb": 3.7,
+      "sha256_short": "4212b57cac91"
+    },
+    {
+      "name": "PAPER_N_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.6,
+      "sha256_short": "17b2b8ba463b"
+    },
+    {
+      "name": "PAPER_N_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "314c00bfc1f0"
+    },
+    {
+      "name": "PAPER_OVRP_INFRASTRUCTURE_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "c6f6faee06e8"
+    },
+    {
+      "name": "PAPER_OVRP_INFRASTRUCTURE_SHA256.txt.ots",
+      "size_kb": 3.7,
+      "sha256_short": "d19de47334f7"
+    },
+    {
+      "name": "PAPER_OVRP_INFRASTRUCTURE_SHA256.txt.ots.bak",
+      "size_kb": 0.6,
+      "sha256_short": "b4236cb52f04"
+    },
+    {
+      "name": "PAPER_O_MASTER_BITCOIN.ots",
+      "size_kb": 3.6,
+      "sha256_short": "2407ab79e678"
+    },
+    {
+      "name": "PAPER_O_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.6,
+      "sha256_short": "a72535f9f0ed"
+    },
+    {
+      "name": "PAPER_O_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "48f339a236e6"
+    },
+    {
+      "name": "PAPER_PRIME_COMPENDIUM_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "a6cca3b19d03"
+    },
+    {
+      "name": "PAPER_PRIME_COMPENDIUM_SHA256.txt.ots",
+      "size_kb": 4.0,
+      "sha256_short": "2b7cd559d0fa"
+    },
+    {
+      "name": "PAPER_PRIME_COMPENDIUM_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "f934f24a6551"
+    },
+    {
+      "name": "PAPER_PRIME_SIMPLICITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "5e365550b7d5"
+    },
+    {
+      "name": "PAPER_PRIME_SIMPLICITY_SHA256.txt.ots",
+      "size_kb": 4.0,
+      "sha256_short": "80cca89742e2"
+    },
+    {
+      "name": "PAPER_PRIME_SIMPLICITY_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "f98d049a022b"
+    },
+    {
+      "name": "PAPER_PROTEIN_FOLDING_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "a174fb96df73"
+    },
+    {
+      "name": "PAPER_PROTEIN_FOLDING_SHA256.txt.ots",
+      "size_kb": 2.6,
+      "sha256_short": "615b4a697751"
+    },
+    {
+      "name": "PAPER_PROTEIN_FOLDING_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "7f22b32cb9ea"
+    },
+    {
+      "name": "PAPER_P_MASTER_BITCOIN.ots",
+      "size_kb": 3.7,
+      "sha256_short": "6bec708e7e23"
+    },
+    {
+      "name": "PAPER_P_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.7,
+      "sha256_short": "6395f2b71907"
+    },
+    {
+      "name": "PAPER_P_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "b26d3f2d51fa"
+    },
+    {
+      "name": "PAPER_QOS_STABILITY_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "77c868da29ec"
+    },
+    {
+      "name": "PAPER_QOS_STABILITY_SHA256.txt.ots",
+      "size_kb": 3.9,
+      "sha256_short": "6d042b1dd6a4"
+    },
+    {
+      "name": "PAPER_QOS_STABILITY_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "600881ba4a76"
+    },
+    {
+      "name": "PAPER_Q_MASTER_BITCOIN.ots",
+      "size_kb": 4.8,
+      "sha256_short": "2ef7e70b4443"
+    },
+    {
+      "name": "PAPER_Q_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "fe8dab9752a2"
+    },
+    {
+      "name": "PAPER_Q_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "3dd45c0a6033"
+    },
+    {
+      "name": "PAPER_RIEMANN_AUDIT_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "17150c2532f1"
+    },
+    {
+      "name": "PAPER_RIEMANN_AUDIT_SHA256.txt.ots",
+      "size_kb": 3.8,
+      "sha256_short": "7c6a5c80957a"
+    },
+    {
+      "name": "PAPER_RIEMANN_AUDIT_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "b96b8e558a2f"
+    },
+    {
+      "name": "PAPER_R_MASTER_BITCOIN.ots",
+      "size_kb": 4.9,
+      "sha256_short": "116a8494e334"
+    },
+    {
+      "name": "PAPER_R_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "40f84fe9120d"
+    },
+    {
+      "name": "PAPER_R_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "15dfd59a5de5"
+    },
+    {
+      "name": "PAPER_STRING_THEORY_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "ededf0624eea"
+    },
+    {
+      "name": "PAPER_STRING_THEORY_SHA256.txt.ots",
+      "size_kb": 4.8,
+      "sha256_short": "0072c9d055c8"
+    },
+    {
+      "name": "PAPER_STRING_THEORY_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "31bcc17709a3"
+    },
+    {
+      "name": "PAPER_S_MATHLIB4_CONTINUUM_SHA256.txt",
+      "size_kb": 0.8,
+      "sha256_short": "3e35c7d5a04d"
+    },
+    {
+      "name": "PAPER_THERMODYNAMICS_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "868e2758d9c9"
+    },
+    {
+      "name": "PAPER_THERMODYNAMICS_SHA256.txt.ots",
+      "size_kb": 5.0,
+      "sha256_short": "70051368b838"
+    },
+    {
+      "name": "PAPER_THERMODYNAMICS_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "de9809646985"
+    },
+    {
+      "name": "PAPER_T_GLOBAL_SCHEME_SHA256.txt",
+      "size_kb": 0.6,
+      "sha256_short": "cf7d05ad5638"
+    },
+    {
+      "name": "PAPER_UNIFIED_SYNTHESIS_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "099eab4d3faa"
+    },
+    {
+      "name": "PAPER_UNIFIED_SYNTHESIS_SHA256.txt.ots",
+      "size_kb": 3.5,
+      "sha256_short": "51fa5636ac9e"
+    },
+    {
+      "name": "PAPER_UNIFIED_SYNTHESIS_SHA256.txt.ots.bak",
+      "size_kb": 0.6,
+      "sha256_short": "2964392daace"
+    },
+    {
+      "name": "PAPER_U_BLOCKS_ABCD_SHA256.txt",
+      "size_kb": 0.6,
+      "sha256_short": "90069401087d"
+    },
+    {
+      "name": "PAPER_W_BAKRY_EMERY_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "ce6b5b2e592f"
+    },
+    {
+      "name": "PAPER_X_UNIFORM_CURVATURE_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "b2e3048b9ac9"
+    },
+    {
+      "name": "PAPER_Y_GITHUB_QR.json",
+      "size_kb": 0.6,
+      "sha256_short": "baf04b669c75"
+    },
+    {
+      "name": "PAPER_Y_GITHUB_QR.png",
+      "size_kb": 4.4,
+      "sha256_short": "01ba2a5fdc8d"
+    },
+    {
+      "name": "PAPER_Y_MARGIN_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "6c33903adc0d"
+    },
+    {
+      "name": "PAPER_Y_MARGIN_SHA256.txt.ots",
+      "size_kb": 3.7,
+      "sha256_short": "2cde9af41f5b"
+    },
+    {
+      "name": "PAPER_Y_MARGIN_SHA256.txt.ots.bak",
+      "size_kb": 0.6,
+      "sha256_short": "6368977c5b25"
+    },
+    {
+      "name": "PAPER_ZERO_LLM_PROVENANCE_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "8e5328a15fab"
+    },
+    {
+      "name": "PAPER_ZERO_LLM_PROVENANCE_SHA256.txt.ots",
+      "size_kb": 3.9,
+      "sha256_short": "d6e9401ff274"
+    },
+    {
+      "name": "PAPER_ZERO_LLM_PROVENANCE_SHA256.txt.ots.bak",
+      "size_kb": 0.9,
+      "sha256_short": "ccf4a2909b8b"
+    },
+    {
+      "name": "PAPER_Z_EVOLUTION_LOG.txt",
+      "size_kb": 2.2,
+      "sha256_short": "2d4bee26a7c9"
+    },
+    {
+      "name": "PAPER_Z_SYNTHESIS_SHA256.txt",
+      "size_kb": 0.4,
+      "sha256_short": "d14d5ede0f40"
+    },
+    {
+      "name": "PAPER_Z_SYNTHESIS_SHA256.txt.ots",
+      "size_kb": 3.7,
+      "sha256_short": "3ff8c512ef84"
+    },
+    {
+      "name": "PAPER_Z_SYNTHESIS_SHA256.txt.ots.bak",
+      "size_kb": 0.6,
+      "sha256_short": "229fdd2209b9"
+    },
+    {
+      "name": "REPORTE_TECNICO_MINKOWSKI_BOHR_HAFNIUM.md",
+      "size_kb": 1.6,
+      "sha256_short": "c440773b05af"
+    },
+    {
+      "name": "REPORTE_TERMODINAMICA_LANDAUER_FIBONACCI.md",
+      "size_kb": 0.8,
+      "sha256_short": "ffa83af6901c"
+    },
+    {
+      "name": "SELLO_MAESTRO_FASE8_SHA256.txt",
+      "size_kb": 0.7,
+      "sha256_short": "928967b088ce"
+    },
+    {
+      "name": "SELLO_MAESTRO_FASE8_SHA256.txt.ots",
+      "size_kb": 1.8,
+      "sha256_short": "20c00ee277c4"
+    },
+    {
+      "name": "SELLO_MAESTRO_FASE8_SHA256.txt.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "ef047b502470"
+    },
+    {
+      "name": "SERIES_A_TO_M_MASTER_BITCOIN.ots",
+      "size_kb": 4.8,
+      "sha256_short": "daba9ac00f25"
+    },
+    {
+      "name": "SERIES_A_TO_M_MASTER_BITCOIN.ots.bak",
+      "size_kb": 0.7,
+      "sha256_short": "399211da8443"
+    },
+    {
+      "name": "SERIES_A_TO_M_MASTER_SHA256.txt",
+      "size_kb": 0.1,
+      "sha256_short": "10e13b7eb296"
+    },
+    {
+      "name": "SU3_MC_APE_RUN2_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "6b5d5b369361"
+    },
+    {
+      "name": "SU3_MC_APE_RUN3_SHA256.txt",
+      "size_kb": 0.2,
+      "sha256_short": "7db0a6f6a0ea"
+    },
+    {
+      "name": "SU3_MC_RUN1_SHA256.txt",
+      "size_kb": 0.3,
+      "sha256_short": "a77a5944fa88"
+    },
+    {
+      "name": "VERDAD_OASIS.md",
+      "size_kb": 161.1,
+      "sha256_short": "e39315fc2579"
+    },
+    {
+      "name": "active_ai_config.json",
+      "size_kb": 0.3,
+      "sha256_short": "b1e940af921e"
+    },
+    {
+      "name": "agente_aether_supervisor.md",
+      "size_kb": 0.8,
+      "sha256_short": "8ad08b704e54"
+    },
+    {
+      "name": "agente_velazquez.md",
+      "size_kb": 0.6,
+      "sha256_short": "dadac1583fb5"
+    },
+    {
+      "name": "analisis_yang_mills_mass_gap.md",
+      "size_kb": 1.3,
+      "sha256_short": "e2ec3d6c8374"
+    },
+    {
+      "name": "arXiv Mathematical Physics Manuscript.pdf",
+      "size_kb": 134.6,
+      "sha256_short": "4f0e079142fd"
+    },
+    {
+      "name": "arxiv_pqc_ai_radar.json",
+      "size_kb": 2.8,
+      "sha256_short": "95032ec7ef3f"
+    },
+    {
+      "name": "arxiv_qos_ns_radar.json",
+      "size_kb": 3.9,
+      "sha256_short": "d9ef58e2f906"
+    },
+    {
+      "name": "arxiv_yang_mills_ia_2026.md",
+      "size_kb": 11.0,
+      "sha256_short": "6fd3a2b1f46b"
+    },
+    {
+      "name": "bitacora_arquitectura_crm.md",
+      "size_kb": 12.5,
+      "sha256_short": "0ecb064dee75"
+    },
+    {
+      "name": "bitcoin_ots_manifest.json",
+      "size_kb": 2.1,
+      "sha256_short": "73443accf1e4"
+    },
+    {
+      "name": "commons_radio_lincos_emergencia.md",
+      "size_kb": 0.4,
+      "sha256_short": "ce06c919b929"
+    },
+    {
+      "name": "commons_salud_triage_soap.md",
+      "size_kb": 0.7,
+      "sha256_short": "e65006099579"
+    },
+    {
+      "name": "commons_soberania_legal_pension_irpf.md",
+      "size_kb": 0.2,
+      "sha256_short": "e8f155d68df3"
+    },
+    {
+      "name": "console_audit.log",
+      "size_kb": 0.2,
+      "sha256_short": "9c694ec8e002"
+    },
+    {
+      "name": "crm_arquitectura_soberana.json",
+      "size_kb": 15.8,
+      "sha256_short": "bf9e1972ed2a"
+    },
+    {
+      "name": "darwin_terminal_scrape.md",
+      "size_kb": 0.3,
+      "sha256_short": "c58d2b77e438"
+    },
+    {
+      "name": "e2ee_vault_mirror.json",
+      "size_kb": 2.9,
+      "sha256_short": "fd99bb2ee0d7"
+    },
+    {
+      "name": "glm_flash_hologram.holo",
+      "size_kb": 0.6,
+      "sha256_short": "d2bd7e5a4969"
+    },
+    {
+      "name": "hashes_for_bitcoin.txt",
+      "size_kb": 1.1,
+      "sha256_short": "1ba8ebe393bd"
+    },
+    {
+      "name": "hashes_for_bitcoin.txt.ots",
+      "size_kb": 2.9,
+      "sha256_short": "ddb84da8689a"
+    },
+    {
+      "name": "hashes_for_bitcoin.txt.ots.bak",
+      "size_kb": 1.0,
+      "sha256_short": "4a80948017c4"
+    },
+    {
+      "name": "hito_navier_stokes_lincos.md",
+      "size_kb": 1.4,
+      "sha256_short": "c8cba8fed601"
+    },
+    {
+      "name": "identity.json",
+      "size_kb": 0.4,
+      "sha256_short": "3a5e794cc33c"
+    },
+    {
+      "name": "malla_gossip_capa0.md",
+      "size_kb": 1.9,
+      "sha256_short": "cdba2d0a9f47"
+    },
+    {
+      "name": "oasis_agent_roles.json",
+      "size_kb": 0.7,
+      "sha256_short": "305392f58ee0"
+    },
+    {
+      "name": "oasis_graphity.json",
+      "size_kb": 70.2,
+      "sha256_short": "d45718432b6c"
+    },
+    {
+      "name": "oasis_sheets_export.csv",
+      "size_kb": 3.4,
+      "sha256_short": "8d70ab95612f"
+    },
+    {
+      "name": "oasis_tech_index.json",
+      "size_kb": 691.4,
+      "sha256_short": "59cbd0b35693"
+    },
+    {
+      "name": "osint_surface_audit.md",
+      "size_kb": 0.7,
+      "sha256_short": "38707082081d"
+    },
+    {
+      "name": "paper65_phi_collision_data.json",
+      "size_kb": 0.6,
+      "sha256_short": "937f7e828d0b"
+    },
+    {
+      "name": "paper65_phi_n_col_ratio.csv",
+      "size_kb": 152.3,
+      "sha256_short": "f0c0a0fef5fb"
+    },
+    {
+      "name": "paper65_phi_ratio_vs_fib.png",
+      "size_kb": 113.1,
+      "sha256_short": "c67f26fc2823"
+    },
+    {
+      "name": "paper_v_poincare_massgap_summary.md",
+      "size_kb": 1.3,
+      "sha256_short": "9b894c28b6aa"
+    },
+    {
+      "name": "pilar_376_kakeya_vorticity.md",
+      "size_kb": 0.7,
+      "sha256_short": "5b68cab2c1de"
+    },
+    {
+      "name": "pilar_376_navier_stokes_lincos.md",
+      "size_kb": 1.4,
+      "sha256_short": "f7eac429331d"
+    },
+    {
+      "name": "pilar_377_bony_fisher_rao.md",
+      "size_kb": 1.6,
+      "sha256_short": "5a5ef970d0b2"
+    },
+    {
+      "name": "pilar_377_bony_fisher_rao_bkm.md",
+      "size_kb": 0.7,
+      "sha256_short": "382cad58573c"
+    },
+    {
+      "name": "pilar_378_atractor_termodinamico_kappa.md",
+      "size_kb": 0.6,
+      "sha256_short": "44ba639dd8d1"
+    },
+    {
+      "name": "pilar_379_c99_pure_tensor_engine.md",
+      "size_kb": 0.5,
+      "sha256_short": "e74e9720aa5c"
+    },
+    {
+      "name": "pilar_380_verificacion_formal_binarios_lean4.md",
+      "size_kb": 1.1,
+      "sha256_short": "872423792f7f"
+    },
+    {
+      "name": "pilar_381_computo_tensorial_simd_c99.md",
+      "size_kb": 0.8,
+      "sha256_short": "b3a8c4fff1ee"
+    },
+    {
+      "name": "pilar_382_telemedicina_triaje_soap_determinista.md",
+      "size_kb": 0.9,
+      "sha256_short": "4312ec5be5ed"
+    },
+    {
+      "name": "pilar_383_filtrado_red_ring0_ebpf_golod.md",
+      "size_kb": 0.7,
+      "sha256_short": "ab6bffd08aeb"
+    },
+    {
+      "name": "pilar_384_telecomunicaciones_lincos_lora.md",
+      "size_kb": 1.1,
+      "sha256_short": "909701019b0b"
+    },
+    {
+      "name": "pilar_385_nuclei_laminar_pacing_aureo.md",
+      "size_kb": 0.7,
+      "sha256_short": "4796423a1382"
+    },
+    {
+      "name": "pilar_386_soberania_juridica_cientifica_didkey.md",
+      "size_kb": 0.7,
+      "sha256_short": "3f12d1e3bc62"
+    },
+    {
+      "name": "pilar_388_pool_dual_apache2_enrutador_identidades.md",
+      "size_kb": 1.1,
+      "sha256_short": "01a0d7e61952"
+    },
+    {
+      "name": "pilar_388_pool_dual_apache2_enrutador_identidades.md.ots",
+      "size_kb": 3.8,
+      "sha256_short": "36eba03ccff2"
+    },
+    {
+      "name": "pilar_388_pool_dual_apache2_enrutador_identidades.md.ots.bak",
+      "size_kb": 0.8,
+      "sha256_short": "422f8b0af5f1"
+    },
+    {
+      "name": "pilares_oasis_kb.json",
+      "size_kb": 6.3,
+      "sha256_short": "fcb1d30195fd"
+    },
+    {
+      "name": "plugins_ledger.json",
+      "size_kb": 0.8,
+      "sha256_short": "bc37673ed3e7"
+    },
+    {
+      "name": "preferred_sources.json",
+      "size_kb": 23.8,
+      "sha256_short": "9dbbac17549e"
+    },
+    {
+      "name": "protocolo_quirurgico_carotida.txt",
+      "size_kb": 0.1,
+      "sha256_short": "642fb4172b62"
+    },
+    {
+      "name": "quarantine_hashes.json",
+      "size_kb": 0.5,
+      "sha256_short": "f7bc74a94a55"
+    },
+    {
+      "name": "qwen25_agents_backup.md",
+      "size_kb": 171.7,
+      "sha256_short": "5378f53ca760"
+    },
+    {
+      "name": "qwen25_agents_summary.json",
+      "size_kb": 6.2,
+      "sha256_short": "bf923fd5382f"
+    },
+    {
+      "name": "sec_posture_audit.md",
+      "size_kb": 1.0,
+      "sha256_short": "11398bec17a2"
+    },
+    {
+      "name": "soap_fine_tuning_capa0.jsonl",
+      "size_kb": 3.2,
+      "sha256_short": "01fc2290fe36"
+    },
+    {
+      "name": "swarm_peers.json",
+      "size_kb": 0.2,
+      "sha256_short": "80bbe1f8ecbe"
+    },
+    {
+      "name": "swarm_worker.html",
+      "size_kb": 3.7,
+      "sha256_short": "00e1dba9d811"
+    },
+    {
+      "name": "tech_scout_candidates.json",
+      "size_kb": 6.9,
+      "sha256_short": "e6e57046e5d5"
+    },
+    {
+      "name": "tech_scout_candidates.md",
+      "size_kb": 4.3,
+      "sha256_short": "824880ec0599"
+    },
+    {
+      "name": "telemetria_minkowski.md",
+      "size_kb": 0.2,
+      "sha256_short": "5e3fbc96138b"
+    },
+    {
+      "name": "telemetria_termica.md",
+      "size_kb": 0.2,
+      "sha256_short": "72e386da8ea1"
+    },
+    {
+      "name": "terminal_quick_index.json",
+      "size_kb": 22.9,
+      "sha256_short": "c79dcaa510ee"
+    },
+    {
+      "name": "zenodo_classified_catalog.json",
+      "size_kb": 46.1,
+      "sha256_short": "5b9ee0580ce9"
+    },
+    {
+      "name": "zenodo_deposition_receipt.json",
+      "size_kb": 0.4,
+      "sha256_short": "ddff504dd1ab"
+    },
+    {
+      "name": "zenodo_published_summary.md",
+      "size_kb": 25.9,
+      "sha256_short": "46cff224a4d5"
     }
-  ],
-  "classified_counts": {
-    "Exploratorios y Temas Diversos": 33,
-    "Geometría de la Información, Redes y Atractores": 26,
-    "Campos, Celosías, Constantes y Fronteras Abiertas": 20,
-    "Q-OS, Sistemas Cuánticos y Ruido/Entropía": 6,
-    "OVRP, Verificación Formal y Auditoría": 24,
-    "Teoría de Números, Primos y Hipótesis de Riemann": 8,
-    "Biofísica, Plegamiento Proteico y Proteostasis (p53)": 2,
-    "Arquitectura Soberana, OVRP y Verificación Formal": 10
-  },
-  "zenodo_total_records": 129,
-  "zenodo_published": 128,
-  "zenodo_drafts": 1
+  ]
 }

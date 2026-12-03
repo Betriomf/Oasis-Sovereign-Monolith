@@ -114,6 +114,46 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             })
             return
 
+        elif self.path.startswith("/v1/vault/files"):
+            items = []
+            if os.path.exists(VAULT_DIR):
+                for fname in sorted(os.listdir(VAULT_DIR)):
+                    if fname.startswith("."):
+                        continue
+                    fpath = os.path.join(VAULT_DIR, fname)
+                    if os.path.isfile(fpath):
+                        try:
+                            st = os.stat(fpath)
+                            items.append({
+                                "name": fname,
+                                "size_kb": round(st.st_size / 1024, 1),
+                                "hash": f"mtime:{int(st.st_mtime)}"
+                            })
+                        except OSError:
+                            pass
+            self._send_json({"files": items, "total": len(items)})
+            return
+
+        elif self.path.startswith("/v1/vault/get"):
+            parsed = urllib.parse.urlparse(self.path)
+            qs = urllib.parse.parse_qs(parsed.query)
+            req_name = (qs.get("file") or [""])[0]
+            if not req_name or "/" in req_name or "\\" in req_name or ".." in req_name:
+                self._send_json({"error": "Nombre de archivo no válido"}, 400)
+                return
+            vault_root = os.path.realpath(VAULT_DIR)
+            full_path = os.path.realpath(os.path.join(vault_root, req_name))
+            if not full_path.startswith(vault_root + os.sep) or not os.path.isfile(full_path):
+                self._send_json({"error": "Archivo no encontrado en bóveda"}, 404)
+                return
+            try:
+                with open(full_path, "r", encoding="utf-8", errors="replace") as f:
+                    text = f.read()
+                self._send_json({"name": req_name, "content": text})
+            except OSError as exc:
+                self._send_json({"error": f"Error leyendo archivo: {exc}"}, 500)
+            return
+
         elif self.path == "/v1/vault/list":
             vault_files = sorted([f for f in os.listdir(VAULT_DIR) if not f.startswith(".")]) if os.path.exists(VAULT_DIR) else []
             self._send_json({"vault_files": vault_files, "total": len(vault_files)})
