@@ -1404,6 +1404,48 @@
 })();
 </script>
 
+
+<script id="oasis-hermes-nemotron-lincos">
+(function() {
+  const LINCOS_MAX_CHARS = 3141;
+
+  function packLincosFrame(text) {
+    const clean = String(text || "").replace(/\s+/g, " ").trim();
+    if (clean.length <= LINCOS_MAX_CHARS) return clean;
+    return clean.slice(0, LINCOS_MAX_CHARS) + " [LINCOS-TRIM]";
+  }
+
+  window.oasisLincosPack = packLincosFrame;
+
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const arg = (rawCmd || "").slice(6).trim();
+    const low = arg.toLowerCase();
+
+    if (low === "nemotron" || low === "use nemotron") {
+      const tag = "hf.co/nvidia/Nemotron-Mini-4B-Instruct-GGUF";
+      localStorage.setItem("hermes_local_model", tag);
+      localStorage.setItem("oasis_hf_active_agent", "Agente Nemotron (Local/HF)");
+      term.writeln("\x1b[32m✅ Agente Nemotron configurado en Hermes (" + tag + "). Usa 'hermes local http://127.0.0.1:11434 <tu_modelo_nemotron>' si usas otro tag.\x1b[0m");
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (low.startsWith("lincos ")) {
+      const rawTxt = arg.slice(7).trim();
+      const packed = packLincosFrame(rawTxt);
+      term.writeln("\x1b[36m📦 [TRAMA LINCOS ≤ 3141 CHARS]:\x1b[0m\r\n" + packed);
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
 </body>
 </html>
 
