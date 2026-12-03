@@ -1446,6 +1446,44 @@
 })();
 </script>
 
+
+<script id="oasis-devframe-hardened">
+(function() {
+  window.oasisSafeRpc = async function(cmdText) {
+    const endpoints = ["/v1/darwin/exec", "/v1/rpc", "/v1/exec"];
+    let lastErr = null;
+    for (const ep of endpoints) {
+      try {
+        const res = await fetch(ep, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ cmd: cmdText, command: cmdText })
+        });
+        if (!res.ok) {
+          lastErr = new Error("HTTP " + res.status + " en " + ep);
+          continue;
+        }
+        const data = await res.json();
+        return {
+          ok: true,
+          endpoint: ep,
+          output: data.output || data.stdout || data.response || JSON.stringify(data)
+        };
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    return {
+      ok: false,
+      endpoint: endpoints[0],
+      output: "[AVISO RPC]: No se pudo contactar con el gateway en este origen (" +
+              (lastErr ? lastErr.message : "red no disponible") +
+              "). Si estás en local, ejecuta ./oasis_os_init.sh y abre http://127.0.0.1:8080/terminal."
+    };
+  };
+})();
+</script>
+
 </body>
 </html>
 
