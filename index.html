@@ -1269,6 +1269,141 @@
 })();
 </script>
 
+
+<script id="oasis-hermes-any-provider">
+(function() {
+  const MAX_TOKENS = 110;
+
+  function getProviderCfg() {
+    return {
+      kind: localStorage.getItem("oasis_hermes_kind") || "ollama",
+      url: localStorage.getItem("hermes_local_url") || "http://127.0.0.1:11434",
+      model: localStorage.getItem("hermes_local_model") || "oasis-sovereign:1.5b",
+      apiKey: localStorage.getItem("oasis_hermes_apikey") || ""
+    };
+  }
+
+  async function askCustomProvider(prompt) {
+    const cfg = getProviderCfg();
+    const sysPrompt = "Responde en español de forma breve, directa y clara (máximo 4 frases), sin divagar ni inventar datos.";
+
+    if (cfg.kind === "claude" && cfg.apiKey) {
+      const res = await fetch("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "x-api-key": cfg.apiKey,
+          "anthropic-version": "2023-06-01",
+          "anthropic-dangerous-direct-browser-access": "true"
+        },
+        body: JSON.stringify({
+          model: cfg.model || "claude-sonnet-4-5",
+          max_tokens: MAX_TOKENS,
+          system: sysPrompt,
+          messages: [{ role: "user", content: prompt }]
+        })
+      });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      const txt = (data.content || []).map(b => b.text || "").join(" ").trim();
+      return txt ? { source: "claude (" + (cfg.model || "anthropic") + ")", text: txt } : null;
+    }
+
+    if (cfg.kind === "openai") {
+      const base = (cfg.url || "https://api.openai.com/v1").replace(/\/$/, "");
+      const headers = { "Content-Type": "application/json" };
+      if (cfg.apiKey) headers["Authorization"] = "Bearer " + cfg.apiKey;
+      const res = await fetch(base + "/chat/completions", {
+        method: "POST",
+        headers,
+        body: JSON.stringify({
+          model: cfg.model || "gpt-4o-mini",
+          max_tokens: MAX_TOKENS,
+          temperature: 0.2,
+          messages: [
+            { role: "system", content: sysPrompt },
+            { role: "user", content: prompt }
+          ]
+        })
+      });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      const txt = (((data.choices || [])[0] || {}).message || {}).content || "";
+      return txt.trim() ? { source: "openai-compat (" + (cfg.model || "custom") + ")", text: txt.trim() } : null;
+    }
+
+    // Por defecto: Ollama local con límite breve num_predict
+    const res = await fetch((cfg.url || "http://127.0.0.1:11434").replace(/\/$/, "") + "/api/generate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: cfg.model,
+        system: sysPrompt,
+        prompt: prompt,
+        stream: false,
+        options: { temperature: 0.2, num_predict: MAX_TOKENS }
+      })
+    });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    return (data && data.response) ? { source: "ollama-local (" + cfg.model + ")", text: String(data.response).trim() } : null;
+  }
+
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const arg = (rawCmd || "").slice(6).trim();
+    const low = arg.toLowerCase();
+
+    if (low.startsWith("provider ")) {
+      const parts = arg.slice(9).trim().split(/\s+/);
+      const kind = (parts[0] || "ollama").toLowerCase();
+      if (kind === "claude") {
+        if (parts[1]) localStorage.setItem("hermes_local_model", parts[1]);
+        if (parts[2]) localStorage.setItem("oasis_hermes_apikey", parts[2]);
+        localStorage.setItem("oasis_hermes_kind", "claude");
+        term.writeln("\x1b[32m✅ Proveedor Hermes: Claude (" + (parts[1] || getProviderCfg().model) + ") guardado en este navegador.\x1b[0m");
+      } else if (kind === "openai") {
+        if (parts[1]) localStorage.setItem("hermes_local_url", parts[1]);
+        if (parts[2]) localStorage.setItem("hermes_local_model", parts[2]);
+        if (parts[3]) localStorage.setItem("oasis_hermes_apikey", parts[3]);
+        localStorage.setItem("oasis_hermes_kind", "openai");
+        term.writeln("\x1b[32m✅ Proveedor Hermes: OpenAI-compatible (" + (parts[1] || "") + ") guardado en este navegador.\x1b[0m");
+      } else {
+        localStorage.setItem("oasis_hermes_kind", "ollama");
+        term.writeln("\x1b[32m✅ Proveedor Hermes: Ollama local (límite breve num_predict=" + MAX_TOKENS + ").\x1b[0m");
+      }
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (low === "clear-auth") {
+      localStorage.removeItem("oasis_hermes_apikey");
+      localStorage.setItem("oasis_hermes_kind", "ollama");
+      term.writeln("\x1b[33m🔒 Clave API borrada del navegador y proveedor devuelto a Ollama local.\x1b[0m");
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (arg && !["help", "status", "presets", "agents-hf", "peers", "share on", "share off"].includes(low) && !low.startsWith("local ") && !low.startsWith("use ")) {
+      const cfg = getProviderCfg();
+      term.writeln("\x1b[36m🪽 [HERMES (" + cfg.kind + ")]: Consultando...\x1b[0m");
+      try {
+        const ans = await askCustomProvider(arg);
+        if (ans && ans.text) {
+          term.writeln("\x1b[32m[" + ans.source + "]:\x1b[0m\r\n" + ans.text.replace(/\n/g, "\r\n"));
+          if (typeof term.write === "function" && promptStr) term.write(promptStr);
+          return;
+        }
+      } catch (_) {}
+    }
+
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
 </body>
 </html>
 
