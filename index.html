@@ -215,6 +215,101 @@
 
 </head>
 <body>
+
+<div id="oasis-clean-hud" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;background:#07120e;border-bottom:1px solid #19382c;font-family:monospace;z-index:900;">
+  <button type="button" class="hud-btn" onclick="typeof openVault==='function' && openVault()">📂 BÓVEDA</button>
+  <button type="button" class="hud-btn" style="border-color:#ffd700;color:#ffd700;" onclick="window.showOasisQRPublic && window.showOasisQRPublic()">📲 QR</button>
+  <button type="button" class="hud-btn" style="border-color:#00f0ff;color:#00f0ff;" onclick="window.runHermesCommand && window.runHermesCommand('hermes help', window.termSov || {writeln:console.log}, '')">🪽 HERMES</button>
+  <button type="button" class="hud-btn" id="btn-hud-peers" onclick="window.oasisHudAction && window.oasisHudAction('peers')">🌐 NODOS CONECTADOS</button>
+  <button type="button" class="hud-btn" id="btn-hud-connect" style="border-color:#00ff9d;color:#00ff9d;" onclick="window.oasisHudAction && window.oasisHudAction('connect')">🔌 CONECTARSE</button>
+  <button type="button" class="hud-btn" id="btn-hud-share" style="border-color:#ffb703;color:#ffb703;" onclick="window.oasisHudAction && window.oasisHudAction('share')">⚡ COMPARTIR CÓMPUTO</button>
+</div>
+<script id="oasis-clean-hud-logic">
+(function() {
+  window.oasisHudAction = async function(mode) {
+    const outTerm = window.termSov || { writeln: (m) => console.log(m), write: () => {} };
+    const did = window.SOVEREIGN_NODE_DID || localStorage.getItem("oasis_node_did") || "did:key:zGuestNode";
+    const model = localStorage.getItem("hermes_local_model") || "oasis-sovereign:1.5b";
+
+    if (mode === "peers") {
+      try {
+        const r = await fetch("/v1/hermes/peers");
+        const d = await r.json();
+        const peers = d.peers || [];
+        outTerm.writeln(`
+🌐 [NODOS CONECTADOS (${peers.length})]:`);
+        if (!peers.length) {
+          outTerm.writeln("  • No hay nodos activos registrados todavía. Pulsa CONECTARSE o COMPARTIR CÓMPUTO.");
+        } else {
+          peers.forEach(p => outTerm.writeln(`  • ${p.did} | modelo=${p.model} | comparte=${p.share_compute ? "SÍ" : "NO"} | estado=${p.status}`));
+        }
+      } catch (e) {
+        outTerm.writeln(`
+❌ Error al consultar nodos: ${e}`);
+      }
+      return;
+    }
+
+    if (mode === "connect") {
+      const sharing = localStorage.getItem("hermes_share_on") === "1";
+      try {
+        const r = await fetch("/v1/hermes/register", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ did, model, share_compute: sharing, status: "connected" })
+        });
+        const d = await r.json();
+        outTerm.writeln(`
+🔌 [CONECTADO]: Nodo ${did} registrado en la malla (nodos activos: ${d.active_peers ?? 1}).`);
+      } catch (e) {
+        outTerm.writeln(`
+❌ Error al conectar: ${e}`);
+      }
+      return;
+    }
+
+    if (mode === "share") {
+      const next = localStorage.getItem("hermes_share_on") === "1" ? "0" : "1";
+      localStorage.setItem("hermes_share_on", next);
+      const enabled = next === "1";
+      try {
+        await fetch("/v1/hermes/register", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ did, model, share_compute: enabled, status: enabled ? "sharing" : "private" })
+        });
+      } catch (_) {}
+      const btn = document.getElementById("btn-hud-share");
+      if (btn) btn.textContent = enabled ? "⚡ COMPARTIR CÓMPUTO: ON" : "⚡ COMPARTIR CÓMPUTO";
+      outTerm.writeln(`
+⚡ [COMPARTIR CÓMPUTO]: ${enabled ? "ACTIVADO (tu IA local puede atender tareas de la malla)" : "DESACTIVADO (modo privado)"}.`);
+    }
+  };
+
+  function hideExtraBlocks() {
+    document.querySelectorAll("button").forEach((b) => {
+      const t = (b.textContent || "").trim();
+      if (/BENCHMARK|PACING C99|PRE-TRIAJE SOAP|LORA LINCOS|RING 0 eBPF|Copiar|Ejecutar/i.test(t)) {
+        b.style.display = "none";
+      }
+    });
+    document.querySelectorAll("div, section, aside").forEach((el) => {
+      if (el.id === "oasis-clean-hud" || el.id === "qr-modal-public" || el.id === "vault-modal") return;
+      const txt = (el.textContent || "");
+      if (txt.includes("ACTIVOS CANÓNICOS") || txt.includes("PILARES 380 A 386")) {
+        if (txt.length < 3500) el.style.display = "none";
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", hideExtraBlocks);
+  } else {
+    hideExtraBlocks();
+  }
+})();
+</script>
+
   <div id="top-bar">
     <div class="logo">🛰️ OASIS SOVEREIGN OS <span style="font-size:10px; color:#718096;">[v22.5.0-QuantumOS-22Mods-Sovereign-Unified]</span></div>
     <div class="hud-actions">
