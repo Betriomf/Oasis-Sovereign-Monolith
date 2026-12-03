@@ -1,0 +1,10 @@
+{
+  "provider": "hienunc229/mailflare",
+  "edge_platform": "cloudflare",
+  "vault_policy": {
+    "private_items_isolated": true,
+    "encrypt_exports": true,
+    "recoverable_via_sha256_manifest": true
+  },
+  "notes": "Configuración de enlace privado con bóveda Oasis; los datos sensibles permanecen cifrados y recuperables."
+}

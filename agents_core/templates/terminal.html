@@ -1134,6 +1134,82 @@
 })();
 </script>
 
+
+<script id="oasis-hf-autonomous-bridge">
+(function() {
+  const DEFAULT_HF_SPACE = "https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal";
+
+  async function askHuggingFaceAutonomous(prompt) {
+    const hfSpaceUrl = localStorage.getItem("oasis_hf_space_url") || DEFAULT_HF_SPACE;
+    const hfModel = localStorage.getItem("hermes_local_model") || "oasis-sovereign:1.5b";
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 10000);
+    try {
+      // Intenta endpoint Gradio/API del Space o backend si está expuesto
+      const apiCandidate = hfSpaceUrl.replace(/\/$/, "") + "/api/predict";
+      const res = await fetch(apiCandidate, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: ctrl.signal,
+        body: JSON.stringify({ data: [prompt, hfModel] })
+      });
+      clearTimeout(timer);
+      if (res.ok) {
+        const j = await res.json();
+        const out = Array.isArray(j.data) ? j.data.join(" ") : (j.response || j.output || "");
+        if (out && String(out).trim()) return String(out).trim();
+      }
+    } catch (_) {
+      clearTimeout(timer);
+    }
+    return null;
+  }
+
+  window.oasisAutonomousAsk = async function(prompt) {
+    const localUrl = localStorage.getItem("hermes_local_url") || "http://127.0.0.1:11434";
+    const model = localStorage.getItem("hermes_local_model") || "oasis-sovereign:1.5b";
+    try {
+      const r = await fetch(localUrl.replace(/\/$/, "") + "/api/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ model, prompt, stream: false, options: { temperature: 0.2, num_predict: 180 } })
+      });
+      if (r.ok) {
+        const d = await r.json();
+        if (d && d.response) return { source: "local-ollama", text: String(d.response).trim() };
+      }
+    } catch (_) {}
+
+    const hfText = await askHuggingFaceAutonomous(prompt);
+    if (hfText) return { source: "huggingface-space", text: hfText };
+
+    try {
+      const vr = await fetch("/v1/vault/get?file=terminal_quick_index.json");
+      if (vr.ok) {
+        const vd = await vr.json();
+        const idx = JSON.parse(vd.content || "{}");
+        const terms = prompt.toLowerCase().split(/\s+/).filter(w => w.length > 2);
+        const hits = (idx.papers || []).filter(p => {
+          const hay = ((p.title || "") + " " + (p.doi || "")).toLowerCase();
+          return terms.some(t => hay.includes(t));
+        }).slice(0, 3);
+        if (hits.length) {
+          return {
+            source: "vault-index",
+            text: hits.map(h => `• [${h.date}] ${h.title} (${h.doi})`).join("\n")
+          };
+        }
+      }
+    } catch (_) {}
+
+    return {
+      source: "offline-guide",
+      text: "Sin respuesta remota o local activa. Configura 'hermes local http://127.0.0.1:11434 <modelo>' o revisa " + DEFAULT_HF_SPACE
+    };
+  };
+})();
+</script>
+
 </body>
 </html>
 
