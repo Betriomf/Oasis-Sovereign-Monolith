@@ -18,6 +18,10 @@ class ThreadedHTTPServer(ThreadingMixIn, HTTPServer):
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
+
+HERMES_PEERS = {}
+HERMES_TASKS = []
+
 VAULT_DIR = os.path.join(BASE_DIR, "vault")
 TEMPLATE_DIR = os.path.join(BASE_DIR, "agents_core", "templates")
 
@@ -159,6 +163,19 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             self._send_json({"vault_files": vault_files, "total": len(vault_files)})
             return
 
+        elif self.path.startswith("/v1/hermes/peers"):
+            now = __import__("time").time()
+            active = {
+                k: v for k, v in HERMES_PEERS.items()
+                if now - v.get("last_seen", 0) < 120
+            }
+            self._send_json({"peers": list(active.values()), "count": len(active)})
+            return
+
+        elif self.path.startswith("/v1/hermes/tasks"):
+            self._send_json({"tasks": HERMES_TASKS[-20:], "total": len(HERMES_TASKS)})
+            return
+
         elif self.path.startswith("/v1/swarm/nodes"):
             self._send_json({"nodes": ["LOCAL_DARWIN_CORE", "OASIS_SILICON_L1"], "count": 2})
             return
@@ -192,6 +209,35 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             payload = json.loads(raw_body)
         except Exception:
             self._send_json({"error": "JSON malformado", "status": "FAILED"}, 400)
+            return
+
+        if self.path == "/v1/hermes/register":
+            did = str(payload.get("did") or "did:key:anon")[:64]
+            HERMES_PEERS[did] = {
+                "did": did,
+                "model": str(payload.get("model") or "local-llm")[:48],
+                "share_compute": bool(payload.get("share_compute", False)),
+                "status": str(payload.get("status") or "idle")[:24],
+                "last_seen": __import__("time").time(),
+            }
+            self._send_json({"status": "REGISTERED", "peer": HERMES_PEERS[did], "active_peers": len(HERMES_PEERS)})
+            return
+
+        if self.path == "/v1/hermes/task":
+            prompt = str(payload.get("prompt") or "").strip()
+            if not prompt:
+                self._send_json({"error": "Prompt vacío"}, 400)
+                return
+            task = {
+                "id": f"task-{len(HERMES_TASKS)+1}",
+                "from_did": str(payload.get("did") or "did:key:guest")[:64],
+                "prompt": prompt[:500],
+                "status": payload.get("status", "queued"),
+                "result": payload.get("result", ""),
+                "worker_did": payload.get("worker_did", ""),
+            }
+            HERMES_TASKS.append(task)
+            self._send_json({"status": "OK", "task": task})
             return
 
         if self.path.startswith("/v1/swarm/heartbeat"):

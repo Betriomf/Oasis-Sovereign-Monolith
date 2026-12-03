@@ -397,6 +397,15 @@
         return;
       }
       if (cmd === "boveda") { openVault(); termSov.write(sovPrompt); return; }
+      if (cmd === "hermes" || cmd.startsWith("hermes ")) {
+        if (window.runHermesCommand) {
+          window.runHermesCommand(cmd, termSov, sovPrompt);
+        } else {
+          termSov.writeln("⚠️ Módulo Hermes no cargado.");
+          termSov.write(sovPrompt);
+        }
+        return;
+      }
       if (cmd === "qr" || cmd.startsWith("qr ")) { if (window.showOasisQRPublic) window.showOasisQRPublic(cmd.slice(2).trim()); termSov.write(sovPrompt); return; }
       if (cmd === "help") {
         termSov.writeln("Comandos de Capa 0 (Product-Builder F01):\r\n  • dict / modules    : Diccionario Soberano Real (23 módulos activos)\r\n  • decisions / adr   : Product-Builder Decision Log + CRM Soberano\r\n  • papers            : Índice de 17 DOIs Zenodo (Yang-Mills SU(3) Lean 4)\r\n  • osure             : Estado flujo product-builder (develop -> main) y osure618\r\n  • boveda            : Bóveda E2EE con Visor y Descargas\r\n  • c99               : Inferencia directa en binario C99 sin GPU\r\n  • v <pregunta>      : Inferencia Velázquez (Capa 0)\r\n  • skills run <name> : Ejecutar skill (pacing_c99, soap_triage, etc.)\r\n  • ls / pwd / cat    : Passthrough a Darwin RPC (Localhost Usuario)");
@@ -797,6 +806,183 @@
     }
   }, true);
   </script>
+
+
+<script id="oasis-hermes-agent">
+(function() {
+  const LS_URL = "oasis_hermes_local_url";
+  const LS_MODEL = "oasis_hermes_local_model";
+  const LS_SHARE = "oasis_hermes_share";
+  let shareTimer = null;
+
+  function getCfg() {
+    return {
+      url: localStorage.getItem(LS_URL) || "http://127.0.0.1:11434",
+      model: localStorage.getItem(LS_MODEL) || "oasis-sovereign:1.5b",
+      share: localStorage.getItem(LS_SHARE) === "1",
+      did: window.SOVEREIGN_NODE_DID || localStorage.getItem("oasis_node_did") || "did:key:zGuestNode"
+    };
+  }
+
+  async function registerNode(shareFlag, status) {
+    const cfg = getCfg();
+    try {
+      const r = await fetch("/v1/hermes/register", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          did: cfg.did,
+          model: cfg.model,
+          share_compute: Boolean(shareFlag),
+          status: status || "idle"
+        })
+      });
+      return r.ok ? await r.json() : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  async function askLocalOllama(prompt) {
+    const cfg = getCfg();
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 12000);
+    try {
+      const res = await fetch(cfg.url.replace(/\/$/, "") + "/api/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: ctrl.signal,
+        body: JSON.stringify({
+          model: cfg.model,
+          prompt: prompt,
+          stream: false,
+          options: { temperature: 0.2, num_predict: 180 }
+        })
+      });
+      clearTimeout(t);
+      if (!res.ok) return null;
+      const data = await res.json();
+      return (data && data.response) ? String(data.response).trim() : null;
+    } catch (_) {
+      clearTimeout(t);
+      return null;
+    }
+  }
+
+  async function askVaultFallback(prompt) {
+    try {
+      const r = await fetch("/v1/vault/get?file=terminal_quick_index.json");
+      if (!r.ok) return null;
+      const d = await r.json();
+      const idx = JSON.parse(d.content || "{}");
+      const terms = prompt.toLowerCase().split(/\s+/).filter(w => w.length > 2);
+      const hits = (idx.papers || []).filter(p => {
+        const hay = ((p.title || "") + " " + (p.doi || "")).toLowerCase();
+        return terms.some(t => hay.includes(t));
+      }).slice(0, 3);
+      if (!hits.length) return null;
+      return hits.map(h => `• [${h.date}] ${h.title} (${h.doi})`).join("\r\n");
+    } catch (_) {
+      return null;
+    }
+  }
+
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const arg = rawCmd.slice(6).trim();
+    const low = arg.toLowerCase();
+    const cfg = getCfg();
+
+    if (!arg || low === "help" || low === "status") {
+      term.writeln(
+        "\x1b[36m🪽 [HERMES AGENT — IA LOCAL PROPIA + CÓMPUTO COMPARTIDO GRATUITO]:\x1b[0m\r\n" +
+        `  • Endpoint local : ${cfg.url} (modelo: ${cfg.model})\r\n` +
+        `  • Compartir nodo : ${cfg.share ? "ACTIVO (opt-in)" : "DESACTIVADO (solo privado)"}\r\n` +
+        "  • Comandos:\r\n" +
+        "    - hermes local <url> [modelo] : Configura tu Ollama/LLM local en este navegador.\r\n" +
+        "    - hermes share on | off       : Activa o desactiva tu nodo en la malla compartida.\r\n" +
+        "    - hermes peers                : Lista los nodos activos disponibles.\r\n" +
+        "    - hermes <pregunta>           : Usa tu IA local primero; si no responde, consulta nodos/bóveda."
+      );
+      term.write(promptStr);
+      return;
+    }
+
+    if (low.startsWith("local ")) {
+      const parts = arg.slice(6).trim().split(/\s+/);
+      if (parts[0]) localStorage.setItem(LS_URL, parts[0]);
+      if (parts[1]) localStorage.setItem(LS_MODEL, parts[1]);
+      const updated = getCfg();
+      term.writeln(`\x1b[32m✅ Hermes local guardado: ${updated.url} | modelo: ${updated.model}\x1b[0m`);
+      term.write(promptStr);
+      return;
+    }
+
+    if (low === "share on") {
+      localStorage.setItem(LS_SHARE, "1");
+      const reg = await registerNode(true, "idle");
+      if (shareTimer) clearInterval(shareTimer);
+      shareTimer = setInterval(() => registerNode(true, "idle"), 45000);
+      term.writeln(`\x1b[32m✅ Nodo registrado para cómputo compartido (${cfg.did}). Nodos activos: ${reg ? reg.active_peers : "?"}\x1b[0m`);
+      term.write(promptStr);
+      return;
+    }
+
+    if (low === "share off") {
+      localStorage.setItem(LS_SHARE, "0");
+      if (shareTimer) { clearInterval(shareTimer); shareTimer = null; }
+      await registerNode(false, "private");
+      term.writeln("\x1b[33m🔒 Modo privado activado: tu nodo ya no acepta tareas compartidas.\x1b[0m");
+      term.write(promptStr);
+      return;
+    }
+
+    if (low === "peers") {
+      try {
+        const r = await fetch("/v1/hermes/peers");
+        const d = await r.json();
+        const peers = d.peers || [];
+        term.writeln(`\x1b[36m🌐 [NODOS HERMES ACTIVOS (${peers.length})]:\x1b[0m`);
+        if (!peers.length) {
+          term.writeln("  • Ningún nodo colaborador registrado ahora mismo. Usa 'hermes share on' para registrar este equipo.");
+        } else {
+          peers.forEach(p => {
+            term.writeln(`  • ${p.did} | modelo=${p.model} | comparte=${p.share_compute ? "SÍ" : "NO"} | estado=${p.status}`);
+          });
+        }
+      } catch (e) {
+        term.writeln("\x1b[31m❌ Error consultando /v1/hermes/peers: " + e + "\x1b[0m");
+      }
+      term.write(promptStr);
+      return;
+    }
+
+    term.writeln(`\x1b[36m🪽 [HERMES]: Consultando IA local (${cfg.url} -> ${cfg.model})...\x1b[0m`);
+    const localAns = await askLocalOllama(arg);
+    if (localAns) {
+      term.writeln("\x1b[32m[RESPUESTA IA LOCAL]:\x1b[0m\r\n" + localAns.replace(/\n/g, "\r\n"));
+      term.write(promptStr);
+      return;
+    }
+
+    term.writeln("\x1b[33mℹ️ IA local no accesible desde el navegador (o CORS/Ollama apagado). Encolando en malla y buscando en bóveda...\x1b[0m");
+    try {
+      await fetch("/v1/hermes/task", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ did: cfg.did, prompt: arg, status: "queued" })
+      });
+    } catch (_) {}
+
+    const vaultAns = await askVaultFallback(arg);
+    if (vaultAns) {
+      term.writeln("\x1b[36m📚 [RESPALDO DESDE BÓVEDA (130 DOIs)]:\x1b[0m\r\n" + vaultAns);
+    } else {
+      term.writeln("  • Tarea registrada en /v1/hermes/tasks. Inicia Ollama con OLLAMA_ORIGINS='*' para inferencia local directa.");
+    }
+    term.write(promptStr);
+  };
+})();
+</script>
 
 </body>
 </html>
