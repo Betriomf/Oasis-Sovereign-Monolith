@@ -223,6 +223,8 @@
   <button type="button" class="hud-btn" id="btn-hud-peers" onclick="window.oasisHudAction && window.oasisHudAction('peers')">🌐 NODOS CONECTADOS</button>
   <button type="button" class="hud-btn" id="btn-hud-connect" style="border-color:#00ff9d;color:#00ff9d;" onclick="window.oasisHudAction && window.oasisHudAction('connect')">🔌 CONECTARSE</button>
   <button type="button" class="hud-btn" id="btn-hud-share" style="border-color:#ffb703;color:#ffb703;" onclick="window.oasisHudAction && window.oasisHudAction('share')">⚡ COMPARTIR CÓMPUTO</button>
+
+  <span id="oasis-hud-status" style="margin-left:auto;font-size:12px;padding:4px 10px;border-radius:6px;background:#0c2219;border:1px solid #1f5c43;color:#a8ffdc;">● Estado: Verificando... | Nodos activos: 0</span>
 </div>
 <script id="oasis-clean-hud-logic">
 (function() {
@@ -1076,6 +1078,59 @@
     }
     term.write(promptStr);
   };
+})();
+</script>
+
+
+<script id="oasis-hud-status-poller">
+(function() {
+  async function updateHudStatus() {
+    const el = document.getElementById("oasis-hud-status");
+    if (!el) return;
+    try {
+      const [hRes, pRes] = await Promise.all([
+        fetch("/v1/health", { cache: "no-store" }),
+        fetch("/v1/hermes/peers", { cache: "no-store" })
+      ]);
+      const hOk = hRes.ok;
+      let peerCount = 0;
+      if (pRes.ok) {
+        const pData = await pRes.json();
+        peerCount = Number(pData.count ?? (Array.isArray(pData.peers) ? pData.peers.length : 0)) || 0;
+      }
+      if (hOk) {
+        el.style.borderColor = "#00ff9d";
+        el.style.color = "#00ff9d";
+        el.textContent = `● Conectado | Nodos activos: ${peerCount}`;
+      } else {
+        el.style.borderColor = "#ffb703";
+        el.style.color = "#ffb703";
+        el.textContent = `◐ Enlace parcial | Nodos activos: ${peerCount}`;
+      }
+    } catch (_) {
+      el.style.borderColor = "#ff6b6b";
+      el.style.color = "#ff9e9e";
+      el.textContent = "○ Sin conexión al gateway | Nodos activos: 0";
+    }
+  }
+
+  const origAction = window.oasisHudAction;
+  if (typeof origAction === "function" && !origAction._wrappedStatus) {
+    const wrapped = async function(mode) {
+      const res = await origAction.apply(this, arguments);
+      setTimeout(updateHudStatus, 250);
+      return res;
+    };
+    wrapped._wrappedStatus = true;
+    window.oasisHudAction = wrapped;
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", updateHudStatus);
+  } else {
+    updateHudStatus();
+  }
+  setInterval(updateHudStatus, 10000);
 })();
 </script>
 
