@@ -223,6 +223,29 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             self._send_json({"status": "REGISTERED", "peer": HERMES_PEERS[did], "active_peers": len(HERMES_PEERS)})
             return
 
+        if self.path == "/v1/velazquez":
+            prompt = str(payload.get("prompt") or payload.get("query") or "").strip()
+            terms = [w.lower() for w in prompt.split() if len(w) > 2]
+            hits = []
+            q_idx = VAULT_DIR / "terminal_quick_index.json"
+            if q_idx.exists():
+                try:
+                    idx_data = json.loads(q_idx.read_text(encoding="utf-8", errors="replace"))
+                    for item in idx_data.get("papers", []):
+                        hay = f"{item.get('title', '')} {item.get('doi', '')} {item.get('date', '')}".lower()
+                        if not terms or any(t in hay for t in terms):
+                            hits.append(f"[{item.get('date', '')}] {item.get('title', '')} ({item.get('doi', '')})")
+                        if len(hits) >= 4:
+                            break
+                except Exception:
+                    pass
+            reply = (
+                "Hermes / Velázquez (respuesta rápida sin bloqueo): "
+                + (("\n" + "\n".join(hits)) if hits else f"consulta recibida ('{prompt[:120]}'). Usa 'hermes <pregunta>' para IA local o 'hermes vault <tema>' para buscar en bóveda.")
+            )
+            self._send_json({"status": "OK", "agent": "hermes-velazquez-fast", "response": reply, "output": reply})
+            return
+
         if self.path == "/v1/hermes/task":
             prompt = str(payload.get("prompt") or "").strip()
             if not prompt:

@@ -1701,6 +1701,99 @@
 })();
 </script>
 
+
+<script id="oasis-hermes-vault-query">
+(function() {
+  async function searchVaultCatalog(queryText) {
+    const q = String(queryText || "").trim().toLowerCase();
+    const terms = q.split(/\s+/).filter(w => w.length > 2);
+    const out = [];
+
+    try {
+      const rFiles = await fetch("/v1/vault/files");
+      if (rFiles.ok) {
+        const dFiles = await rFiles.json();
+        const files = dFiles.files || [];
+        const fileHits = files.filter(f => {
+          const n = String(f.name || "").toLowerCase();
+          return !terms.length || terms.some(t => n.includes(t));
+        }).slice(0, 6);
+        fileHits.forEach(f => out.push("• Archivo en bóveda: " + f.name + " (" + (f.size_kb || 0) + " KB)"));
+      }
+    } catch (_) {}
+
+    try {
+      const rIdx = await fetch("/v1/vault/get?file=terminal_quick_index.json");
+      if (rIdx.ok) {
+        const dIdx = await rIdx.json();
+        const idx = JSON.parse(dIdx.content || "{}");
+        const paperHits = (idx.papers || []).filter(p => {
+          const hay = ((p.title || "") + " " + (p.doi || "") + " " + (p.date || "")).toLowerCase();
+          return !terms.length || terms.some(t => hay.includes(t));
+        }).slice(0, 5);
+        paperHits.forEach(p => out.push("• [" + p.date + "] " + p.title + " -> " + p.doi));
+      }
+    } catch (_) {}
+
+    return out;
+  }
+
+  window.oasisSearchVault = searchVaultCatalog;
+
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const arg = (rawCmd || "").slice(6).trim();
+    const low = arg.toLowerCase();
+
+    if (low === "vault" || low.startsWith("vault ")) {
+      const q = low === "vault" ? "" : arg.slice(6).trim();
+      term.writeln("\x1b[36m🗂️ [HERMES BÓVEDA]: Buscando en catálogo y archivos locales" + (q ? " ('" + q + "')" : "") + "...\x1b[0m");
+      const hits = await searchVaultCatalog(q);
+      if (!hits.length) {
+        term.writeln("  • No se encontraron coincidencias para '" + q + "'. Abre 'boveda' para explorar los archivos.");
+      } else {
+        hits.forEach(line => term.writeln("  " + line));
+        term.writeln("  • Privacidad: los documentos privados se leen solo en tu sesión/RAM sin enviarse a terceros.");
+      }
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
+
+<script id="oasis-vault-label-hermes">
+(function() {
+  function relabelVaultChat() {
+    document.querySelectorAll("#vault-modal button, #vault-modal label, #vault-modal h2, #vault-modal h3, #vault-modal div, #vault-modal span").forEach(function(el) {
+      if (el.children && el.children.length > 0) return;
+      if (el.textContent && el.textContent.includes("Velázquez")) {
+        el.textContent = el.textContent.replace(/Velázquez/g, "Hermes");
+      }
+    });
+  }
+  const origOpenVault = window.openVault;
+  if (typeof origOpenVault === "function" && !origOpenVault._hermesRelabeled) {
+    window.openVault = function() {
+      const res = origOpenVault.apply(this, arguments);
+      setTimeout(relabelVaultChat, 120);
+      return res;
+    };
+    window.openVault._hermesRelabeled = true;
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", relabelVaultChat);
+  } else {
+    relabelVaultChat();
+  }
+})();
+</script>
+
 </body>
 </html>
 

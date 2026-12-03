@@ -199,11 +199,14 @@
     "hashes_for_bitcoin.txt.ots": "ddb84da8689aebc5a129c66dcc3961b2c21a25d4027485f498e8d0f54358d737",
     "hito_navier_stokes_lincos.md": "c8cba8fed6015ea67525e2fd06a8563e52879c8b3d82e96c60c3287cebc33f3d",
     "identity.json": "3a5e794cc33ca2eb74e24827d077057004a0d36dc2ab7a8a01189337a83986db",
+    "local_ai_scout.json": "510d64558a432ce8d069472d5bdb128d9b06301a9b52459f2e7fd74208a3935e",
+    "local_ai_scout.md": "ee74a9fab97aa423cf2599317ad753bbd2b51bd124c4744372b94879dab43515",
     "mailflare_config.json": "a7ea03cfa20d1519a89fddbbb6993b6de98850bb59c2a8870fb9e70799b46d67",
+    "mailflare_recovery_sha256.json": "e73470e560f79816b54ac7d1aeb834debc3072b8f42d78abdccd5ab75c4b33ee",
     "malla_gossip_capa0.md": "cdba2d0a9f470301e21abe7928309654fc6c36798dd87def32ec8893869f73c2",
     "oasis_agent_roles.json": "305392f58ee09919f2125312ad7b2479daa64b4ae8475ab9505045bdb70e92c8",
     "oasis_graphity.json": "d45718432b6c9fab6ec24afc7715205d3a9ebe5ab93ef0576db3b300c53a5930",
-    "oasis_sheets_export.csv": "8d70ab95612fe9251a87e125e96de6b007e6578e1f2667fd811e50834b4269d3",
+    "oasis_sheets_export.csv": "52de347408f9d2a78c4ca70224cb59bbe218516ff6545e0d1ed4b439f0296e94",
     "oasis_tech_index.json": "59cbd0b35693e0122d48138314d846bf57098b78520d50c9a9d1233c32550b2b",
     "osint_surface_audit.md": "38707082081d8444c00e6d52985854ace0df9a2c3098315e0ad47792f2c4cfa8",
     "paper65_phi_collision_data.json": "937f7e828d0b6b18b2de78a28b141ced4e5f5f4dec2a64ed7655668e8b5165f1",
@@ -245,5 +248,5 @@
     "zenodo_deposition_receipt.json": "ddff504dd1ab5325095c358f413fd36b981bfecc15f562b3608cdb24feab1451",
     "zenodo_published_summary.md": "46cff224a4d5bf5c8e23024eb4f3c9aa1a447a97b98ce774b3fc09ce6fd1c233"
   },
-  "total": 244
+  "total": 247
 }
