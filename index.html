@@ -1573,6 +1573,45 @@
 })();
 </script>
 
+
+<script id="oasis-hermes-local-models">
+(function() {
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const arg = (rawCmd || "").slice(6).trim();
+    const low = arg.toLowerCase();
+
+    if (low === "models") {
+      const localUrl = (localStorage.getItem("hermes_local_url") || "http://127.0.0.1:11434").replace(/\/$/, "");
+      term.writeln("\x1b[36m📦 [MODELOS LOCALES EN " + localUrl + "]:\x1b[0m");
+      try {
+        const r = await fetch(localUrl + "/api/tags");
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        const d = await r.json();
+        const list = d.models || [];
+        if (!list.length) {
+          term.writeln("  • No hay modelos descargados en Ollama.");
+        } else {
+          list.slice(0, 12).forEach((m, i) => {
+            const gb = m.size ? (m.size / (1024 ** 3)).toFixed(2) + " GB" : "";
+            term.writeln(`  [${i + 1}] ${m.name} ${gb}`);
+          });
+          term.writeln("  • Usa 'hermes local " + localUrl + " <nombre_modelo>' para cambiar el modelo activo.");
+        }
+      } catch (e) {
+        term.writeln("  • No se pudo leer /api/tags (" + e.message + "). Ejecuta ./oasis_os_init.sh o revisa OLLAMA_ORIGINS='*'.");
+      }
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
 </body>
 </html>
 
