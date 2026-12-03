@@ -1210,6 +1210,65 @@
 })();
 </script>
 
+
+<script id="oasis-hermes-hf-presets">
+(function() {
+  const HF_AGENTS = {
+    "1": {
+      name: "Agente Micro-125M (Thox)",
+      hfRepo: "https://huggingface.co/Thox-ai/thox-micro-125m-instruct-GGUF",
+      ollamaTag: "hf.co/Thox-ai/thox-micro-125m-instruct-GGUF"
+    },
+    "2": {
+      name: "Agente SmolLM2-135M (Sakura)",
+      hfRepo: "https://huggingface.co/webmp3/Sakura-SmolLM2-135M-Instruct-GGUF",
+      ollamaTag: "hf.co/webmp3/Sakura-SmolLM2-135M-Instruct-GGUF"
+    },
+    "3": {
+      name: "Agente Qwen2.5-0.5B V-CORE",
+      hfRepo: "https://huggingface.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF",
+      ollamaTag: "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF"
+    }
+  };
+
+  window.oasisHermesHfPresets = HF_AGENTS;
+
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const arg = (rawCmd || "").slice(6).trim();
+    const low = arg.toLowerCase();
+
+    if (low === "presets" || low === "agents-hf") {
+      term.writeln("\x1b[36m🤖 [AGENTES DE HUGGING FACE DISPONIBLES EN HERMES]:\x1b[0m");
+      Object.entries(HF_AGENTS).forEach(([k, v]) => {
+        term.writeln(`  [${k}] ${v.name} -> ${v.hfRepo}`);
+      });
+      term.writeln("  • Usa 'hermes use 1' (o 2 / 3) para seleccionar agente y 'hermes <tu pregunta>' para contestar.");
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (low.startsWith("use ")) {
+      const slot = arg.slice(4).trim();
+      const chosen = HF_AGENTS[slot];
+      if (!chosen) {
+        term.writeln("\x1b[33m⚠️ Elige 1, 2 o 3 ('hermes presets' para ver la lista).\x1b[0m");
+      } else {
+        localStorage.setItem("hermes_local_model", chosen.ollamaTag);
+        localStorage.setItem("oasis_hf_active_agent", chosen.name);
+        term.writeln(`\x1b[32m✅ Agente activo en Hermes: ${chosen.name} (${chosen.hfRepo})\x1b[0m`);
+      }
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
 </body>
 </html>
 
