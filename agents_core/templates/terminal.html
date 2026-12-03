@@ -1612,6 +1612,95 @@
 })();
 </script>
 
+
+<script id="oasis-hermes-shared-hf">
+(function() {
+  const SHARED_MODELS = {
+    "1": "Thox-ai/thox-micro-125m-instruct-GGUF",
+    "2": "webmp3/Sakura-SmolLM2-135M-Instruct-GGUF",
+    "3": "UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF"
+  };
+
+  async function querySharedHuggingFace(prompt) {
+    const repoId = localStorage.getItem("oasis_shared_hf_repo") || SHARED_MODELS["3"];
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 9000);
+    try {
+      const url = "https://api-inference.huggingface.co/models/" + encodeURIComponent(repoId).replace("%2F", "/");
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: ctrl.signal,
+        body: JSON.stringify({
+          inputs: "Responde en español de forma breve y clara (máximo 3 frases): " + prompt,
+          parameters: { max_new_tokens: 90, temperature: 0.2, return_full_text: false }
+        })
+      });
+      clearTimeout(timer);
+      if (!res.ok) return null;
+      const data = await res.json();
+      if (Array.isArray(data) && data[0] && data[0].generated_text) {
+        return { source: "hf-public (" + repoId + ")", text: String(data[0].generated_text).trim() };
+      }
+      if (data && data.generated_text) {
+        return { source: "hf-public (" + repoId + ")", text: String(data.generated_text).trim() };
+      }
+      return null;
+    } catch (_) {
+      clearTimeout(timer);
+      return null;
+    }
+  }
+
+  const prevAuto = window.oasisAutonomousAsk;
+  window.oasisAutonomousAsk = async function(prompt) {
+    const localUrl = localStorage.getItem("hermes_local_url") || "http://127.0.0.1:11434";
+    const model = localStorage.getItem("hermes_local_model") || "oasis-sovereign:1.5b";
+    try {
+      const r = await fetch(localUrl.replace(/\/$/, "") + "/api/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ model, prompt, stream: false, options: { temperature: 0.2, num_predict: 110 } })
+      });
+      if (r.ok) {
+        const d = await r.json();
+        if (d && d.response) return { source: "local-ollama (" + model + ")", text: String(d.response).trim() };
+      }
+    } catch (_) {}
+
+    const sharedAns = await querySharedHuggingFace(prompt);
+    if (sharedAns && sharedAns.text) return sharedAns;
+
+    if (typeof prevAuto === "function") {
+      return await prevAuto(prompt);
+    }
+    return { source: "fallback", text: "Sin respuesta disponible en este momento." };
+  };
+
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const arg = (rawCmd || "").slice(6).trim();
+    const low = arg.toLowerCase();
+
+    if (low.startsWith("hf-agent ")) {
+      const slot = arg.slice(9).trim();
+      if (SHARED_MODELS[slot]) {
+        localStorage.setItem("oasis_shared_hf_repo", SHARED_MODELS[slot]);
+        term.writeln("\x1b[32m✅ Agente compartido de Hugging Face activo para todos: " + SHARED_MODELS[slot] + "\x1b[0m");
+      } else {
+        term.writeln("\x1b[36m🤖 [AGENTES HF COMPARTIDOS]:\x1b[0m usa 'hermes hf-agent 1', '2' o '3'.");
+      }
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
 </body>
 </html>
 
