@@ -2084,6 +2084,253 @@
 })();
 </script>
 
+
+<script id="oasis-polaris-terminal-cmd">
+(function() {
+  const STORAGE_KEY = "oasis_polaris_case_v1";
+
+  function loadCase() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveCase(obj) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
+  }
+
+  async function runPolarisAudit(term, promptStr) {
+    const c = loadCase();
+    term.writeln("\x1b[36m🧭 [POLARIS × PAPER 52]: Auditando caso estructurado...\x1b[0m");
+    try {
+      const r = await fetch("/v1/polaris/audit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ case: c })
+      });
+      if (r.ok) {
+        const d = await r.json();
+        const txt = d.output || d.response || JSON.stringify(d);
+        term.writeln("\x1b[32m" + String(txt).replace(/\n/g, "\r\n") + "\x1b[0m");
+      } else {
+        term.writeln("  • No se pudo contactar con /v1/polaris/audit (HTTP " + r.status + ").");
+      }
+    } catch (e) {
+      term.writeln("  • Error al auditar con /v1/polaris/audit: " + e.message);
+    }
+    if (typeof term.write === "function" && promptStr) term.write(promptStr);
+  }
+
+  window.addEventListener("keydown", function(ev) {
+    if (ev.key !== "Enter") return;
+    const active = document.activeElement;
+    const helper = active && active.classList && active.classList.contains("xterm-helper-textarea");
+    if (!helper) return;
+  });
+
+  const origFetch = window.fetch.bind(window);
+  window.polarisCase = { load: loadCase, save: saveCase, audit: runPolarisAudit };
+
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const trimmed = String(rawCmd || "").trim();
+    if (trimmed.toLowerCase() === "polaris" || trimmed.toLowerCase().startsWith("polaris ")) {
+      const rest = trimmed.slice(7).trim();
+      const low = rest.toLowerCase();
+      const c = loadCase();
+
+      if (!rest || low === "show") {
+        term.writeln("\x1b[36m🧭 [FICHA POLARIS ACTIVA]:\x1b[0m");
+        term.writeln("  • patologia : " + (c.pathology || "(sin definir)"));
+        term.writeln("  • molecular : " + (c.molecular || "(sin definir)"));
+        term.writeln("  • hipotesis : " + (c.hypothesis || "(sin definir)"));
+        term.writeln("  • material  : " + (c.material || "(sin definir)"));
+        term.writeln("  • objetivo  : " + (c.goal || "(sin definir)"));
+        term.writeln("  • Comandos: polaris set <patologia|molecular|hipotesis|material|objetivo> <texto> | polaris audit");
+        if (typeof term.write === "function" && promptStr) term.write(promptStr);
+        return;
+      }
+
+      if (low.startsWith("set ")) {
+        const body = rest.slice(4).trim();
+        const sp = body.indexOf(" ");
+        const keyMap = {
+          patologia: "pathology",
+          molecular: "molecular",
+          hipotesis: "hypothesis",
+          material: "material",
+          objetivo: "goal"
+        };
+        const kRaw = (sp > 0 ? body.slice(0, sp) : body).toLowerCase();
+        const val = sp > 0 ? body.slice(sp + 1).trim() : "";
+        const field = keyMap[kRaw];
+        if (!field || !val) {
+          term.writeln("  • Uso: polaris set <patologia|molecular|hipotesis|material|objetivo> <texto>");
+        } else {
+          c[field] = val;
+          saveCase(c);
+          term.writeln("\x1b[32m✅ Polaris actualizado [" + kRaw + "]: " + val + "\x1b[0m");
+        }
+        if (typeof term.write === "function" && promptStr) term.write(promptStr);
+        return;
+      }
+
+      if (low === "audit") {
+        await runPolarisAudit(term, promptStr);
+        return;
+      }
+    }
+
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
+
+<script id="oasis-polaris-fetch-cmd">
+(function() {
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const trimmed = String(rawCmd || "").trim();
+    if (trimmed.toLowerCase().startsWith("polaris fetch ")) {
+      const url = trimmed.slice(14).trim();
+      term.writeln("\x1b[36m🌐 [POLARIS API → OVRP]: Importando desde " + url + "...\x1b[0m");
+      try {
+        const r = await fetch("/v1/polaris/import", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ url })
+        });
+        const d = await r.json();
+        if (d && d.ovrp && d.ovrp.case) {
+          localStorage.setItem("oasis_polaris_case_v1", JSON.stringify(d.ovrp.case));
+          term.writeln("\x1b[32m✅ Ficha OVRP actualizada desde API y guardada en bóveda.\x1b[0m");
+          if (window.polarisCase && typeof window.polarisCase.audit === "function") {
+            await window.polarisCase.audit(term, promptStr);
+            return;
+          }
+        } else {
+          term.writeln("  • Aviso: " + (d.error || d.response || "sin datos devueltos"));
+        }
+      } catch (e) {
+        term.writeln("  • Error al importar desde API: " + e.message);
+      }
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
+
+<script id="oasis-polaris-atp-cmd">
+(function() {
+  const prevRun = window.runHermesCommand;
+  window.runHermesCommand = async function(rawCmd, term, promptStr) {
+    const trimmed = String(rawCmd || "").trim();
+    if (trimmed.toLowerCase() === "polaris atp-check") {
+      let c = {};
+      try { c = JSON.parse(localStorage.getItem("oasis_polaris_case_v1") || "{}"); } catch (_) {}
+      term.writeln("\x1b[36m⚡ [POLARIS ATP-CHECK × PAPER 52]: Evaluando cruce bioenergético...\x1b[0m");
+      try {
+        const r = await fetch("/v1/polaris/atp-check", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ case: c })
+        });
+        const d = await r.json();
+        term.writeln("\x1b[32m" + String(d.output || d.response || "").replace(/\n/g, "\r\n") + "\x1b[0m");
+      } catch (e) {
+        term.writeln("  • Error en atp-check: " + e.message);
+      }
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+      return;
+    }
+    if (typeof prevRun === "function") {
+      return await prevRun(rawCmd, term, promptStr);
+    }
+  };
+})();
+</script>
+
+
+<script id="oasis-polaris-intercept-rpc">
+(function() {
+  const origFetch = window.fetch.bind(window);
+  window.fetch = async function(input, init) {
+    try {
+      const url = typeof input === "string" ? input : (input && input.url) || "";
+      if (url.includes("/v1/rpc") && init && typeof init.body === "string") {
+        const parsed = JSON.parse(init.body);
+        const cmd = String(parsed.cmd || parsed.command || "").trim();
+        if (cmd.toLowerCase() === "polaris" || cmd.toLowerCase().startsWith("polaris ")) {
+          const rest = cmd.slice(7).trim();
+          const low = rest.toLowerCase();
+          let c = {};
+          try { c = JSON.parse(localStorage.getItem("oasis_polaris_case_v1") || "{}"); } catch (_) {}
+
+          if (low === "sync-ovrp") {
+            const r = await origFetch("/v1/polaris/case", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+            const d = await r.json();
+            if (d && d.ovrp && d.ovrp.case) {
+              c = d.ovrp.case;
+              localStorage.setItem("oasis_polaris_case_v1", JSON.stringify(c));
+            }
+            const out = "✅ Ficha OVRP sincronizada desde bóveda (polaris_miriam_ovrp.json).";
+            return new Response(JSON.stringify({ ok: true, output: out, response: out }), { status: 200, headers: { "Content-Type": "application/json" } });
+          }
+
+          if (!rest || low === "show") {
+            if (!c.pathology && !c.molecular) {
+              const r = await origFetch("/v1/polaris/case", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+              const d = await r.json();
+              if (d && d.ovrp && d.ovrp.case) { c = d.ovrp.case; localStorage.setItem("oasis_polaris_case_v1", JSON.stringify(c)); }
+            }
+            const out = [
+              "🧭 [FICHA POLARIS ACTIVA · OVRP]:",
+              "  • patologia : " + (c.pathology || "(sin definir)"),
+              "  • molecular : " + (c.molecular || "(sin definir)"),
+              "  • hipotesis : " + (c.hypothesis || "(sin definir)"),
+              "  • material  : " + (c.material || "(sin definir)"),
+              "  • objetivo  : " + (c.goal || "(sin definir)"),
+              "  • Comandos: polaris sync-ovrp | polaris set <campo> <texto> | polaris audit | polaris atp-check"
+            ].join("\n");
+            return new Response(JSON.stringify({ ok: true, output: out, response: out }), { status: 200, headers: { "Content-Type": "application/json" } });
+          }
+
+          if (low.startsWith("set ")) {
+            const body = rest.slice(4).trim();
+            const sp = body.indexOf(" ");
+            const keyMap = { patologia: "pathology", molecular: "molecular", hipotesis: "hypothesis", material: "material", objetivo: "goal" };
+            const kRaw = (sp > 0 ? body.slice(0, sp) : body).toLowerCase();
+            const val = sp > 0 ? body.slice(sp + 1).trim() : "";
+            const field = keyMap[kRaw];
+            const out = (!field || !val)
+              ? "Uso: polaris set <patologia|molecular|hipotesis|material|objetivo> <texto>"
+              : (c[field] = val, localStorage.setItem("oasis_polaris_case_v1", JSON.stringify(c)), "✅ Polaris actualizado [" + kRaw + "]: " + val);
+            return new Response(JSON.stringify({ ok: true, output: out, response: out }), { status: 200, headers: { "Content-Type": "application/json" } });
+          }
+
+          const ep = low === "atp-check" ? "/v1/polaris/atp-check" : "/v1/polaris/audit";
+          const r = await origFetch(ep, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ case: c }) });
+          const d = await r.json();
+          const out = d.output || d.response || JSON.stringify(d);
+          return new Response(JSON.stringify({ ok: true, output: out, response: out }), { status: 200, headers: { "Content-Type": "application/json" } });
+        }
+      }
+    } catch (_) {}
+    return origFetch(input, init);
+  };
+})();
+</script>
+
 </body>
 </html>
 

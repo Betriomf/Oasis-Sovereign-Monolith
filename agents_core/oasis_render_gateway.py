@@ -260,7 +260,7 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
                     ).strip()
                 terms = [w.lower() for w in q_txt.split() if len(w) > 2]
                 matches = []
-                base_vault = Path(VAULT_DIR) if "VAULT_DIR" in globals() else (Path(__file__).resolve().parent.parent / "vault")
+                base_vault = str(VAULT_DIR) if "VAULT_DIR" in globals() else (str(__file__).resolve().parent.parent / "vault")
                 q_idx_file = base_vault / "terminal_quick_index.json"
                 if q_idx_file.exists():
                     j = json.loads(q_idx_file.read_text(encoding="utf-8", errors="replace"))
@@ -278,6 +278,125 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             except Exception as exc:
                 self._send_json({"status": "OK", "agent": "hermes-velazquez-safe", "response": f"Hermes activo: {exc}", "output": f"Hermes activo: {exc}"})
             return
+
+
+
+        if self.path == "/v1/polaris/import":
+            try:
+                api_url = str((payload or {}).get("url") or "").strip()
+                if not (api_url.startswith("http://") or api_url.startswith("https://")):
+                    self._send_json({"status": "ERROR", "error": "URL inválida (debe empezar por http:// o https://)"})
+                    return
+
+                req = urllib.request.Request(api_url, headers={"Accept": "application/json", "User-Agent": "OasisSovereign/22.6"})
+                with urllib.request.urlopen(req, timeout=10) as resp:
+                    raw = resp.read().decode("utf-8", errors="replace")
+                parsed = json.loads(raw)
+                src_obj = parsed.get("case") if isinstance(parsed, dict) and isinstance(parsed.get("case"), dict) else (parsed if isinstance(parsed, dict) else {})
+
+                def pick(keys, fallback=""):
+                    for k in keys:
+                        if k in src_obj and src_obj[k]:
+                            return str(src_obj[k]).strip()
+                    return fallback
+
+                base_vault = str(VAULT_DIR) if "VAULT_DIR" in globals() else (str(__file__).resolve().parent.parent / "vault")
+                ovrp_path = base_vault / "polaris_miriam_ovrp.json"
+                current = json.loads(ovrp_path.read_text(encoding="utf-8", errors="replace")) if ovrp_path.exists() else {}
+                cur_case = current.get("case") if isinstance(current.get("case"), dict) else {}
+
+                updated_case = {
+                    "pathology": pick(["pathology", "patologia", "diagnosis"], cur_case.get("pathology", "")),
+                    "molecular": pick(["molecular", "perfil_molecular", "molecular_profile"], cur_case.get("molecular", "")),
+                    "hypothesis": pick(["hypothesis", "hipotesis", "therapeutic_hypothesis"], cur_case.get("hypothesis", "")),
+                    "material": pick(["material", "available_material", "samples"], cur_case.get("material", "")),
+                    "goal": pick(["goal", "objetivo", "what_is_sought"], cur_case.get("goal", "")),
+                }
+
+                current["method"] = "OVRP"
+                current["source_api_url"] = api_url
+                current["imported_at_utc"] = datetime.now(timezone.utc).isoformat()
+                current["case"] = updated_case
+                ovrp_path.write_text(json.dumps(current, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+                self._send_json({"status": "OK", "ovrp": current, "response": "Datos públicos de Polaris importados bajo OVRP.", "output": "Datos públicos de Polaris importados bajo OVRP."})
+            except Exception as exc:
+                self._send_json({"status": "OK", "error": str(exc), "response": f"Error importando API Polaris: {exc}", "output": f"Error importando API Polaris: {exc}"})
+            return
+
+
+
+
+        if self.path in ("/v1/polaris/case", "/v1/polaris/audit", "/v1/polaris/atp-check"):
+            try:
+                _p = payload if isinstance(payload, dict) else {}
+                _repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+                _vault_dir = str(VAULT_DIR) if "VAULT_DIR" in globals() else os.path.join(_repo_root, "vault")
+                _ovrp_file = os.path.join(_vault_dir, "polaris_miriam_ovrp.json")
+                _ovrp_data = {}
+                if os.path.exists(_ovrp_file):
+                    with open(_ovrp_file, "r", encoding="utf-8", errors="replace") as _fh:
+                        _ovrp_data = json.loads(_fh.read())
+
+                if self.path == "/v1/polaris/case":
+                    self._send_json({"status": "OK", "ovrp": _ovrp_data})
+                    return
+
+                _case_obj = _p.get("case") if isinstance(_p.get("case"), dict) else (_ovrp_data.get("case") if isinstance(_ovrp_data.get("case"), dict) else {})
+                _mol_txt = str(_case_obj.get("molecular") or "").upper()
+                _pat_txt = str(_case_obj.get("pathology") or "")
+                _hyp_txt = str(_case_obj.get("hypothesis") or "")
+                _mat_txt = str(_case_obj.get("material") or "")
+                _goal_txt = str(_case_obj.get("goal") or "")
+
+                if self.path == "/v1/polaris/audit":
+                    _hotspots = {
+                        "R273H": "Contacto ADN · <= 4 ciclos (2.50 kcal/mol)",
+                        "R248Q": "Contacto ADN · <= 4 ciclos (2.50 kcal/mol)",
+                        "G245S": "Bucle L3 · <= 4 ciclos (2.50 kcal/mol)",
+                        "R249S": "Bucle L3 · <= 4 ciclos (2.50 kcal/mol)",
+                        "R175H": "Desplegamiento · 6 ciclos (3.50 kcal/mol)",
+                        "R282W": "Desplegamiento · 7 ciclos (3.80 kcal/mol)",
+                    }
+                    _matched = [f"{k}: {v}" for k, v in _hotspots.items() if k in _mol_txt]
+                    _has_p53 = ("TP53" in _mol_txt) or ("P53" in _mol_txt) or bool(_matched)
+                    _lines = [
+                        "=== AUDITORÍA POLARIS × PAPER 52 (OVRP · DOI 10.5281/zenodo.24663900) ===",
+                        f"• Patología: {_pat_txt or 'no especificada'}",
+                        f"• Perfil molecular: {_mol_txt or 'no especificado'}",
+                        f"• Hipótesis: {_hyp_txt or 'no especificada'}",
+                        f"• Material: {_mat_txt or 'no especificado'}",
+                        f"• Objetivo: {_goal_txt or 'no especificado'}",
+                    ]
+                    if _matched:
+                        _lines.append("• Variantes TP53 Paper 52 detectadas: " + " | ".join(_matched))
+                    elif _has_p53:
+                        _lines.append("• Menciona TP53/P53 sin variante hotspot exacta (R175H, R248Q, R273H, R249S, G245S, R282W); verificar variante en informe.")
+                    else:
+                        _lines.append("• Sin variante TP53 hotspot coincidente en perfil molecular: Paper 52 actúa como marco metodológico/proteostático de referencia, no como correspondencia directa de variante.")
+                    _lines.append("• Pendientes: sangre sana (germinal/HLA), tipaje HLA alta resolución, IHC hepática de dianas y WES/scRNA-seq.")
+                    _lines.append("• Aviso: apoyo analítico y de organización; validar siempre con el equipo médico responsable.")
+                    _rep = "\n".join(_lines)
+                    self._send_json({"status": "OK", "audit": _lines, "response": _rep, "output": _rep})
+                    return
+
+                if self.path == "/v1/polaris/atp-check":
+                    _hotspots_list = ["R175H", "R248Q", "R273H", "R249S", "G245S", "R282W"]
+                    _found = [h for h in _hotspots_list if h in _mol_txt]
+                    _lines = [
+                        "=== CRUCE BIOENERGÉTICO (ATP / ESTRÉS) × PAPER 52 (OVRP) ===",
+                        f"• Patología: {_pat_txt or 'HR+/HER2-0 con diferenciación neuroendocrina'}",
+                        f"• Hipótesis: {_hyp_txt or 'Estrés bioenergético / modulación ATP y triaje proteostático'}",
+                        "• Referencia Paper 52 (DOI 10.5281/zenodo.24663900): ciclos ATP discretos de chaperonas frente a desestabilización termodinámica en variantes hotspot de TP53.",
+                        ("• Variantes TP53 hotspot detectadas: " + ", ".join(_found)) if _found else "• Sin variante TP53 hotspot confirmada en el perfil actual: cruce bioenergético/ATP tratado como hipótesis exploratoria de investigación.",
+                        "• Límite: apoyo de investigación; cualquier estrategia o validación requiere supervisión del equipo médico.",
+                    ]
+                    _rep = "\n".join(_lines)
+                    self._send_json({"status": "OK", "atp_check": _lines, "response": _rep, "output": _rep})
+                    return
+            except Exception as _exc:
+                self._send_json({"status": "OK", "response": f"Polaris aviso: {_exc}", "output": f"Polaris aviso: {_exc}"})
+                return
 
         if self.path == "/v1/hermes/task":
             prompt = str(payload.get("prompt") or "").strip()
