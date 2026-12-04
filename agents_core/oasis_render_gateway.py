@@ -246,15 +246,21 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             self._send_json({"status": "OK", "agent": "hermes-velazquez-fast", "response": reply, "output": reply})
             return
 
+
         if self.path in ("/v1/velazquez", "/v1/chat"):
-            q_txt = ""
-            if isinstance(payload, dict):
-                q_txt = str(payload.get("prompt") or payload.get("query") or payload.get("message") or "").strip()
-            terms = [w.lower() for w in q_txt.split() if len(w) > 2]
-            matches = []
-            q_idx_file = VAULT_DIR / "terminal_quick_index.json"
-            if q_idx_file.exists():
-                try:
+            try:
+                q_txt = ""
+                if isinstance(payload, dict):
+                    q_txt = str(
+                        payload.get("prompt")
+                        or payload.get("query")
+                        or payload.get("message")
+                        or ""
+                    ).strip()
+                terms = [w.lower() for w in q_txt.split() if len(w) > 2]
+                matches = []
+                q_idx_file = VAULT_DIR / "terminal_quick_index.json"
+                if q_idx_file.exists():
                     j = json.loads(q_idx_file.read_text(encoding="utf-8", errors="replace"))
                     for item in j.get("papers", []):
                         hay = f"{item.get('title', '')} {item.get('doi', '')} {item.get('date', '')}".lower()
@@ -262,13 +268,13 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
                             matches.append(f"[{item.get('date', '')}] {item.get('title', '')} ({item.get('doi', '')})")
                         if len(matches) >= 3:
                             break
-                except Exception:
-                    pass
-            msg = (
-                "Hermes / Velázquez activo (respuesta rápida sin bloqueo): "
-                + (("\n" + "\n".join(matches)) if matches else f"consulta '{q_txt[:120]}' atendida. Usa 'hermes <pregunta>' para IA local/HF o 'hermes vault <tema>' para buscar en bóveda.")
-            )
-            self._send_json({"status": "OK", "agent": "hermes-instant", "response": msg, "output": msg})
+                msg = (
+                    "Hermes / Velázquez activo: "
+                    + (("\n" + "\n".join(matches)) if matches else f"consulta '{q_txt[:120]}' atendida. Usa 'hermes <pregunta>' o 'hermes vault <tema>'.")
+                )
+                self._send_json({"status": "OK", "agent": "hermes-instant", "response": msg, "output": msg})
+            except Exception as exc:
+                self._send_json({"status": "OK", "agent": "hermes-fallback", "response": f"Hermes activo ({exc})", "output": f"Hermes activo ({exc})"})
             return
 
         if self.path == "/v1/hermes/task":
