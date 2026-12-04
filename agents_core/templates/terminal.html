@@ -953,7 +953,7 @@
           model: cfg.model,
           prompt: prompt,
           stream: false,
-          options: { temperature: 0.2, num_predict: 180 }
+          options: { temperature: 0.0, num_predict: 180 }
         })
       });
       clearTimeout(t);
@@ -1172,7 +1172,7 @@
       const r = await fetch(localUrl.replace(/\/$/, "") + "/api/generate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ model, prompt, stream: false, options: { temperature: 0.2, num_predict: 180 } })
+        body: JSON.stringify({ model, prompt, stream: false, options: { temperature: 0.0, num_predict: 180 } })
       });
       if (r.ok) {
         const d = await r.json();
@@ -1285,7 +1285,7 @@
 
   async function askCustomProvider(prompt) {
     const cfg = getProviderCfg();
-    const sysPrompt = "Responde en español de forma breve, directa y clara (máximo 4 frases), sin divagar ni inventar datos.";
+    const sysPrompt = "Responde en español de forma breve, directa y clara (máximo 4 frases), sin divagar ni inventar datos. Si no estás seguro de un dato factual, dilo claramente en vez de inventar.";
 
     if (cfg.kind === "claude" && cfg.apiKey) {
       const res = await fetch("https://api.anthropic.com/v1/messages", {
@@ -1319,7 +1319,7 @@
         body: JSON.stringify({
           model: cfg.model || "gpt-4o-mini",
           max_tokens: MAX_TOKENS,
-          temperature: 0.2,
+          temperature: 0.0,
           messages: [
             { role: "system", content: sysPrompt },
             { role: "user", content: prompt }
@@ -1341,7 +1341,7 @@
         system: sysPrompt,
         prompt: prompt,
         stream: false,
-        options: { temperature: 0.2, num_predict: MAX_TOKENS }
+        options: { temperature: 0.0, num_predict: MAX_TOKENS }
       })
     });
     if (!res.ok) throw new Error("HTTP " + res.status);
@@ -1531,7 +1531,7 @@
           model: model,
           prompt: ctxPrompt,
           stream: false,
-          options: { temperature: 0.2, num_predict: 140 }
+          options: { temperature: 0.0, num_predict: 140 }
         })
       });
       if (r.ok) {
@@ -1633,7 +1633,7 @@
         signal: ctrl.signal,
         body: JSON.stringify({
           inputs: "Responde en español de forma breve y clara (máximo 3 frases): " + prompt,
-          parameters: { max_new_tokens: 90, temperature: 0.2, return_full_text: false }
+          parameters: { max_new_tokens: 90, temperature: 0.0, return_full_text: false }
         })
       });
       clearTimeout(timer);
@@ -1660,7 +1660,7 @@
       const r = await fetch(localUrl.replace(/\/$/, "") + "/api/generate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ model, prompt, stream: false, options: { temperature: 0.2, num_predict: 110 } })
+        body: JSON.stringify({ model, prompt, stream: false, options: { temperature: 0.0, num_predict: 110 } })
       });
       if (r.ok) {
         const d = await r.json();
