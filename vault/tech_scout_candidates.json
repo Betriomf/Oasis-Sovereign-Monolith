@@ -1,0 +1,207 @@
+{
+  "zenodo_candidates": [
+    {
+      "source": "zenodo",
+      "id": 24786536,
+      "doi": "10.1007/s10811-026-04012-6",
+      "title": "Unravelling the impact of nitrogen deprivation on the morphology and nanomechanical properties of Parachlorella kessleri",
+      "date": "2026-09-16",
+      "type": "publication",
+      "files": [
+        "Zurita 2026 Unravelling the Impact.pdf"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24787030,
+      "doi": "10.54203/scil.2026.wvj60",
+      "title": "Molecular Detection of Virulence Genes of Salmonella Agona Isolated from Diarrheic Cats in Al-Anbar Province, Iraq",
+      "date": "2026-12-03",
+      "type": "publication",
+      "files": [
+        "WVJ16(2)631-639,2026.pdf"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24786713,
+      "doi": "10.5281/zenodo.24786713",
+      "title": "The Direction of Agreement: When AI Agreement Is Mistaken for Independent Evidence",
+      "date": "2026-12-03",
+      "type": "publication",
+      "files": [
+        "The Direction of Agreement - Alexandra Cary.pdf"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24786464,
+      "doi": "10.5281/zenodo.24786464",
+      "title": "PopuliVerse Monitor 2026/3: November 2026",
+      "date": "2026-12-03",
+      "type": "publication",
+      "files": [
+        "populiverse-monitor-2026-3.pdf"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24785592,
+      "doi": "10.1101/2025.04.04.647214",
+      "title": "Menger cuvature 1.1.2 archive code and results",
+      "date": "2026-12-03",
+      "type": "software",
+      "files": [
+        "menger_curvature-1.1.2-benchmark-raw-outputs.zip",
+        "menger_curvature-1.1.2-source.zip"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24787051,
+      "doi": "10.5281/zenodo.24787051",
+      "title": "PowerGridModel/power-grid-model-io",
+      "date": "2026-12-03",
+      "type": "software",
+      "files": [
+        "PowerGridModel/power-grid-model-io-v2.0.54.zip"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24786639,
+      "doi": "10.21928/juhd.v5n4y2019.pp1-6",
+      "title": "Current Trends in English-Kurdish Movie Subtitling",
+      "date": "2019-09-15",
+      "type": "publication",
+      "files": [
+        "uhdojsadmin,+Journal+manager,+11.pdf"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24786993,
+      "doi": "10.5281/zenodo.24786993",
+      "title": "PREVENTING PEDAGOGICAL CONFLICTS THROUGH THE DEVELOPMENT OF FUTURE TEACHERS' COMMUNICATIVE COMPETENCE BASED ON THE DEVELOPMENT STRATEGY OF NEW UZBEKISTAN",
+      "date": "2026-12-03",
+      "type": "dataset",
+      "files": [
+        "2869-2872.pdf"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24787026,
+      "doi": "10.5281/zenodo.24787026",
+      "title": "Rat liver in normothermic machine perfusion: a zonated model of function and injury",
+      "date": "2026-12-03",
+      "type": "software",
+      "files": [
+        "matthiaskoenig/machine_perfusion-model-0.3.1.zip"
+      ]
+    },
+    {
+      "source": "zenodo",
+      "id": 24734767,
+      "doi": "10.5281/zenodo.24734767",
+      "title": "The Coalition for Resilient Research Data Infrastructure (CRRDI): Strategic Plan Implementation Roadmap, 2027–2030",
+      "date": "2026-12-03",
+      "type": "publication",
+      "files": [
+        "CRRDI Implementation Roadmap - v1.pdf"
+      ]
+    }
+  ],
+  "github_candidates": [
+    {
+      "source": "github",
+      "full_name": "cloudcmd/gritty",
+      "url": "https://github.com/cloudcmd/gritty",
+      "language": "JavaScript",
+      "stars": 112,
+      "license": "MIT",
+      "description": "web terminal emulator"
+    },
+    {
+      "source": "github",
+      "full_name": "SimonSaysGiveMeSmile/SoA-Web",
+      "url": "https://github.com/SimonSaysGiveMeSmile/SoA-Web",
+      "language": "JavaScript",
+      "stars": 15,
+      "license": "NOASSERTION",
+      "description": "Self-hosted browser terminal for AI coding agents like Claude Code and Codex: real PTY shells over WebSocket (node-pty + xterm.js), a phone companion over a tunnel, and tabs that survive restarts. Son"
+    },
+    {
+      "source": "github",
+      "full_name": "santosh0705/xterm-express",
+      "url": "https://github.com/santosh0705/xterm-express",
+      "language": "JavaScript",
+      "stars": 9,
+      "license": "MIT",
+      "description": "Xterm Express is a web based terminal which is not just limited to ssh."
+    },
+    {
+      "source": "github",
+      "full_name": "zhanghaohao/k8s-web-terminal",
+      "url": "https://github.com/zhanghaohao/k8s-web-terminal",
+      "language": "JavaScript",
+      "stars": 8,
+      "license": null,
+      "description": "web terminal for docker container"
+    },
+    {
+      "source": "github",
+      "full_name": "abhishekbabushetty/online-ai-based-code-editor",
+      "url": "https://github.com/abhishekbabushetty/online-ai-based-code-editor",
+      "language": "JavaScript",
+      "stars": 8,
+      "license": null,
+      "description": "A modern, web-based IDE with multi-language support (Python, JS, Java, C++), real-time terminal, VS Code-like UI, AI-powered code assistance (Gemini), file management, theming, and sandboxed execution"
+    },
+    {
+      "source": "github",
+      "full_name": "mattborghi/Julia-Terminal-Web",
+      "url": "https://github.com/mattborghi/Julia-Terminal-Web",
+      "language": "JavaScript",
+      "stars": 5,
+      "license": null,
+      "description": "Julia terminal on the web using XTerm.js, React and Node.js."
+    },
+    {
+      "source": "github",
+      "full_name": "hoshinoick811/dsh-tool-ssh",
+      "url": "https://github.com/hoshinoick811/dsh-tool-ssh",
+      "language": "JavaScript",
+      "stars": 4,
+      "license": "MIT",
+      "description": "MobaXterm-style SSH/SFTP tool plugin for DeepSeek Harness (DSH): saved connection profiles, persistent multiplexed sessions, remote command execution, SFTP file transfer, and a web GUI console with fi"
+    },
+    {
+      "source": "github",
+      "full_name": "giusguerrini/xwterm",
+      "url": "https://github.com/giusguerrini/xwterm",
+      "language": "JavaScript",
+      "stars": 2,
+      "license": "MIT",
+      "description": "Simple web Xterm and ANSI terminal emulator - pure JavaScript, no dependencies"
+    },
+    {
+      "source": "github",
+      "full_name": "cpriest/ace-xterm",
+      "url": "https://github.com/cpriest/ace-xterm",
+      "language": "JavaScript",
+      "stars": 2,
+      "license": "MIT",
+      "description": "A Web Component Combining Ace Editor with an XTerm Terminal as the output target."
+    },
+    {
+      "source": "github",
+      "full_name": "abhishekpd01/WEB-IDE",
+      "url": "https://github.com/abhishekpd01/WEB-IDE",
+      "language": "JavaScript",
+      "stars": 2,
+      "license": "MIT",
+      "description": "A web-based integrated development environment (IDE) built using React.js, Node.js, Express, and Socket.io. It features real-time terminal support with Node-PTY and Xterm.js, a rich code editor powere"
+    }
+  ]
+}

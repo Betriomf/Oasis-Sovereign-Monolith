@@ -1,0 +1,17 @@
+{
+  "method": "OVRP",
+  "case_id": "polaris_miriam_helpmiriam_public",
+  "source_ref": "helpmiriam.com/caso (datos divulgativos públicos compartidos en sesión)",
+  "paper_reference": {
+    "paper": "Paper 52 — Discrete Chaperone Energetic Triage of Clinical TP53 Hotspot Variants (R175H, R248Q, R273H, R249S, G245S, R282W) Under OVRP",
+    "doi": "10.5281/zenodo.24663900"
+  },
+  "case": {
+    "pathology": "Carcinoma de mama infiltrante NST con diferenciación neuroendocrina, HR+/HER2 IHC 0, estadio IV de novo (paso 2 en curso; fuera de guías estándar)",
+    "molecular": "Primario HR+ / HER2 IHC 0; hígado 2026 RE 0%, RP 5% (2+), HER2 0, CgA+ y sinaptofisina+; FGFR1 amplificado (8p11) y 11q13 (CCND1, FGF3/4/19); TP53 sin alteración reportable en F1CDx hueso (RB1 y ESR1 p.D538G en ctDNA, no en tejido óseo); TMB 4, MSS, PD-L1 CPS 0%",
+    "hypothesis": "Terapia N-of-1 guiada por biología tumoral y ejes candidatos (TROP-2/Dato-DXd en curso, FGFR1/11q13, SSTR/PRRT, diferenciación NE/estrés proteostático y bioenergético), sujeta a validación de dianas y decisión médica",
+    "material": "Tejido en Dana-Farber (hueso ilion derecho, hígado segmento IVa recibido 23-sep-2026); pendiente muestra de sangre sana (germinal/HLA), IHC hepática de dianas y WES/scRNA-seq 10x Flex",
+    "goal": "Estructurar y auditar el caso bajo OVRP: priorizar qué datos faltan (sangre sana/HLA, IHC hepática) y contrastar hipótesis frente al marco del Paper 52 sin forzar correspondencia TP53"
+  },
+  "clinical_disclaimer": "Apoyo metodológico y de organización de información; no constituye consejo médico ni decisión clínica."
+}
