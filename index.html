@@ -1794,6 +1794,116 @@
 })();
 </script>
 
+
+<script id="oasis-ask-hermes-guard">
+(function() {
+  async function runAskWithHermesFallback(queryText, outEl) {
+    const q = String(queryText || "").trim();
+    if (!q) return;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 4500);
+    let textOut = "";
+    try {
+      const r = await fetch("/v1/velazquez", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: ctrl.signal,
+        body: JSON.stringify({ prompt: q })
+      });
+      clearTimeout(timer);
+      if (r.ok) {
+        const raw = await r.text();
+        if (raw && raw.trim()) {
+          try {
+            const d = JSON.parse(raw);
+            textOut = d.response || d.output || raw;
+          } catch (_) {
+            textOut = raw;
+          }
+        }
+      }
+    } catch (_) {
+      clearTimeout(timer);
+    }
+
+    if (!textOut && typeof window.oasisAutonomousAsk === "function") {
+      const fb = await window.oasisAutonomousAsk(q);
+      if (fb && fb.text) textOut = "[" + (fb.source || "hermes") + "]: " + fb.text;
+    }
+
+    if (!textOut) {
+      textOut = "Hermes listo: escribe 'hermes <consulta>' o 'hermes vault <tema>'.";
+    }
+
+    if (window.termSov && typeof window.termSov.writeln === "function") {
+      window.termSov.writeln("\r\n" + String(textOut).replace(/\n/g, "\r\n"));
+    }
+    if (outEl) outEl.textContent = String(textOut);
+    if (typeof window.oasisScrollToBottom === "function") window.oasisScrollToBottom();
+  }
+
+  window.oasisAskSafe = runAskWithHermesFallback;
+})();
+</script>
+
+
+<script id="oasis-ask-v-hermes-auto">
+(function() {
+  async function askOrVWithHermes(inputText, outEl) {
+    const q = String(inputText || "").replace(/^(ask|v)\s+/i, "").trim();
+    if (!q) return;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 3500);
+    let answer = "";
+    try {
+      const r = await fetch("/v1/velazquez", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: ctrl.signal,
+        body: JSON.stringify({ prompt: q })
+      });
+      clearTimeout(timer);
+      if (r.ok) {
+        const raw = await r.text();
+        if (raw && raw.trim()) {
+          try {
+            const d = JSON.parse(raw);
+            answer = d.response || d.output || "";
+          } catch (_) {
+            answer = raw.trim();
+          }
+        }
+      }
+    } catch (_) {
+      clearTimeout(timer);
+    }
+
+    if (!answer) {
+      if (typeof window.oasisSearchVault === "function") {
+        const vHits = await window.oasisSearchVault(q);
+        if (vHits && vHits.length) answer = "[Hermes · Bóveda]:\n" + vHits.join("\n");
+      }
+    }
+    if (!answer && typeof window.oasisAutonomousAsk === "function") {
+      const auto = await window.oasisAutonomousAsk(q);
+      if (auto && auto.text) answer = "[Hermes · " + (auto.source || "agente") + "]: " + auto.text;
+    }
+    if (!answer) {
+      answer = "[Hermes]: Listo para '" + q + "'. Usa 'hermes <pregunta>' o 'hermes vault <tema>'.";
+    }
+
+    if (window.termSov && typeof window.termSov.writeln === "function") {
+      window.termSov.writeln("\r\n" + String(answer).replace(/\n/g, "\r\n"));
+    }
+    if (outEl) outEl.textContent = String(answer);
+    if (typeof window.oasisScrollToBottom === "function") window.oasisScrollToBottom();
+    return answer;
+  }
+
+  window.oasisAskAutoHermes = askOrVWithHermes;
+})();
+</script>
+
 </body>
 </html>
 

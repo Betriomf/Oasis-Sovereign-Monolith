@@ -17,12 +17,28 @@ curl -sf http://127.0.0.1:11434/api/tags >/dev/null 2>&1 \
   && echo "✅ Ollama activo (OLLAMA_ORIGINS='*')" \
   || echo "ℹ️ Ollama no está en marcha (Hermes usará respaldo de bóveda / nodo remoto)"
 
-echo "=== 2. Verificando Gateway Oasis en 127.0.0.1:8080 ==="
+echo "=== 2. Verificando y levantando Gateway Oasis en 127.0.0.1:8080 ==="
+python3 -m py_compile agents_core/oasis_render_gateway.py
+
 if ! curl -sf http://127.0.0.1:8080/v1/health >/dev/null 2>&1; then
   pkill -f "agents_core/oasis_render_gateway.py" 2>/dev/null || true
   sleep 1
   nohup python3 -u agents_core/oasis_render_gateway.py > gateway.log 2>&1 &
-  sleep 1
+
+  READY=0
+  for _ in {1..15}; do
+    if curl -sf http://127.0.0.1:8080/v1/health >/dev/null 2>&1; then
+      READY=1
+      break
+    fi
+    sleep 0.3
+  done
+
+  if [ "$READY" -eq 0 ]; then
+    echo "❌ El puerto 8080 no llegó a responder. Últimas líneas de gateway.log:"
+    tail -n 25 gateway.log || true
+    exit 1
+  fi
 fi
 
 python3 - << 'PYEOF'
