@@ -231,6 +231,7 @@
     "plugins_ledger.json": "bc37673ed3e7fd617ee686823914aa732eb2175223b117bb656274d60aa44072",
     "polaris_miriam_dataset.jsonl": "c92b68df37b328c80407e6b2df058e6fce8809caccb1900644eaee688c36344f",
     "polaris_miriam_divulgativo_api.json": "42f8243a71f0d5010da56235d6749e1e7aec0b9c0ef12c36a9de2f05a6d88360",
+    "polaris_miriam_issue_borrador.md": "fb386918f9570fd9cb76908afd80d986ccf905fd6952f9559dd36b79f36a5993",
     "polaris_miriam_metrics_ovrp.json": "84831c5e3a12da9cfbb3964248aa74776cff18d04a40c338a5cb867b14e2033f",
     "polaris_miriam_nota_divulgativa.md": "48fa25be39f138a1f2529c0b8518b240f76275eec9e8ddedf05c1782846a3b5d",
     "polaris_miriam_ovrp.json": "5fc3c595477bffb124f33bcf36946d7ab4ef525fe8c127d5208cbf8e144b3c27",
@@ -253,5 +254,5 @@
     "zenodo_deposition_receipt.json": "ddff504dd1ab5325095c358f413fd36b981bfecc15f562b3608cdb24feab1451",
     "zenodo_published_summary.md": "46cff224a4d5bf5c8e23024eb4f3c9aa1a447a97b98ce774b3fc09ce6fd1c233"
   },
-  "total": 252
+  "total": 253
 }
