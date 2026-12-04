@@ -1904,6 +1904,186 @@
 })();
 </script>
 
+
+<script id="oasis-v226-ui-controls">
+(function() {
+  function ensureScrollbarAndArrows() {
+    if (!document.getElementById("oasis-always-scroll-style")) {
+      const st = document.createElement("style");
+      st.id = "oasis-always-scroll-style";
+      st.textContent = `
+        html, body { overflow-y: scroll !important; scrollbar-gutter: stable; }
+        .xterm-viewport, pre, #viewer-text, #vault-files { overflow-y: scroll !important; }
+      `;
+      document.head.appendChild(st);
+    }
+
+    if (!document.getElementById("oasis-scroll-arrows-box")) {
+      const box = document.createElement("div");
+      box.id = "oasis-scroll-arrows-box";
+      box.style.cssText =
+        "position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:6px;align-items:center;" +
+        "background:#06110c;border:1px solid #00ff9d;border-radius:6px;padding:4px 6px;font-family:monospace;";
+
+      const mkBtn = (label, title, fn) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        b.title = title;
+        b.style.cssText =
+          "background:#0b1f16;color:#00ff9d;border:1px solid #00ff9d66;border-radius:4px;" +
+          "padding:4px 8px;font-size:12px;font-weight:bold;cursor:pointer;";
+        b.onclick = fn;
+        return b;
+      };
+
+      const scrollStep = (delta) => {
+        window.scrollBy({ top: delta, behavior: "smooth" });
+        document.querySelectorAll(".xterm-viewport, pre, #viewer-text, #vault-files").forEach(el => {
+          el.scrollTop = Math.max(0, el.scrollTop + delta);
+        });
+      };
+
+      box.appendChild(mkBtn("▲", "Subir", () => scrollStep(-320)));
+      box.appendChild(mkBtn("▼", "Bajar", () => scrollStep(320)));
+      box.appendChild(mkBtn("⬇ FINAL", "Ir al final", () => {
+        window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" });
+        document.querySelectorAll(".xterm-viewport, pre, #viewer-text, #vault-files").forEach(el => {
+          el.scrollTop = el.scrollHeight;
+        });
+      }));
+      document.body.appendChild(box);
+    }
+  }
+
+  function deduplicateVaultButtonsAndWirePeers() {
+    const seenVault = [];
+    document.querySelectorAll("button, a, [role='button']").forEach(el => {
+      const txt = (el.textContent || "").trim().toUpperCase();
+      if (txt.includes("BÓVEDA") || txt.includes("BOVEDA")) {
+        seenVault.push(el);
+      }
+      if (txt.includes("NODOS CONECTADOS") || txt.includes("NODOS")) {
+        if (!el._oasisPeersWired) {
+          el._oasisPeersWired = true;
+          el.addEventListener("click", async (ev) => {
+            ev.preventDefault();
+            let info = "Nodos conectados: comprobando...";
+            try {
+              const r = await fetch("/v1/hermes/peers");
+              if (r.ok) {
+                const d = await r.json();
+                const peers = d.peers || [];
+                info = peers.length
+                  ? "Nodos reales conectados (" + peers.length + "): " + peers.map(p => p.id || p.url || JSON.stringify(p)).join(", ")
+                  : "Nodos reales conectados: 0 activos ahora mismo (malla /v1/hermes/peers consultada).";
+              }
+            } catch (e) {
+              info = "No se pudo consultar /v1/hermes/peers: " + e.message;
+            }
+            if (window.termSov && typeof window.termSov.writeln === "function") {
+              window.termSov.writeln("\r\n\x1b[36m📡 " + info + "\x1b[0m");
+            } else {
+              alert(info);
+            }
+          });
+        }
+      }
+    });
+
+    if (seenVault.length > 1) {
+      seenVault.slice(1).forEach(dup => {
+        dup.style.display = "none";
+      });
+    }
+  }
+
+  function ensureHermesModelDropdown() {
+    if (document.getElementById("oasis-hermes-model-bar")) return;
+    const bar = document.createElement("div");
+    bar.id = "oasis-hermes-model-bar";
+    bar.style.cssText =
+      "position:fixed;left:12px;bottom:14px;z-index:9998;display:flex;gap:6px;align-items:center;flex-wrap:wrap;" +
+      "background:#06110c;border:1px solid #00e5ff88;border-radius:6px;padding:4px 8px;" +
+      "font-family:monospace;font-size:11px;color:#00ff9d;";
+
+    const savedCustom = JSON.parse(localStorage.getItem("oasis_custom_models") || "[]");
+    const baseModels = [
+      "oasis-sovereign:1.5b",
+      "qwen2.5:1.5b",
+      "hf.co/nvidia/Nemotron-Mini-4B-Instruct-GGUF",
+      "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF",
+      "instinct"
+    ];
+    const allModels = Array.from(new Set([...baseModels, ...savedCustom]));
+    const current = localStorage.getItem("hermes_local_model") || "oasis-sovereign:1.5b";
+
+    const lbl = document.createElement("span");
+    lbl.textContent = "IA Hermes:";
+    lbl.style.color = "#00e5ff";
+
+    const sel = document.createElement("select");
+    sel.id = "oasis-hermes-model-select";
+    sel.style.cssText = "background:#0b1f16;color:#00ff9d;border:1px solid #00ff9d66;border-radius:4px;padding:2px 6px;";
+
+    const populate = (list, activeVal) => {
+      sel.innerHTML = "";
+      list.forEach(m => {
+        const opt = document.createElement("option");
+        opt.value = m;
+        opt.textContent = m;
+        if (m === activeVal) opt.selected = true;
+        sel.appendChild(opt);
+      });
+    };
+    populate(allModels, current);
+
+    sel.onchange = () => {
+      localStorage.setItem("hermes_local_model", sel.value);
+      if (window.termSov && typeof window.termSov.writeln === "function") {
+        window.termSov.writeln("\r\n\x1b[32m✅ Modelo Hermes seleccionado: " + sel.value + "\x1b[0m");
+      }
+    };
+
+    const addBtn = document.createElement("button");
+    addBtn.type = "button";
+    addBtn.textContent = "+ IA";
+    addBtn.title = "Añadir nombre de modelo (ej. instinct)";
+    addBtn.style.cssText =
+      "background:#0c2630;color:#00e5ff;border:1px solid #00e5ff66;border-radius:4px;padding:2px 7px;cursor:pointer;font-weight:bold;";
+    addBtn.onclick = () => {
+      const name = prompt("Nombre del modelo IA para añadir a Hermes (ej. instinct):", "instinct");
+      if (!name || !name.trim()) return;
+      const clean = name.trim();
+      const updated = Array.from(new Set([...allModels, clean]));
+      localStorage.setItem("oasis_custom_models", JSON.stringify(updated.filter(x => !baseModels.includes(x))));
+      localStorage.setItem("hermes_local_model", clean);
+      populate(updated, clean);
+      if (window.termSov && typeof window.termSov.writeln === "function") {
+        window.termSov.writeln("\r\n\x1b[32m✅ IA añadida y activa en Hermes: " + clean + "\x1b[0m");
+      }
+    };
+
+    bar.appendChild(lbl);
+    bar.appendChild(sel);
+    bar.appendChild(addBtn);
+    document.body.appendChild(bar);
+  }
+
+  function initAll() {
+    ensureScrollbarAndArrows();
+    deduplicateVaultButtonsAndWirePeers();
+    ensureHermesModelDropdown();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initAll);
+  } else {
+    initAll();
+  }
+})();
+</script>
+
 </body>
 </html>
 

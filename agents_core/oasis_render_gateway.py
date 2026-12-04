@@ -247,6 +247,7 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             return
 
 
+
         if self.path in ("/v1/velazquez", "/v1/chat"):
             try:
                 q_txt = ""
@@ -259,7 +260,8 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
                     ).strip()
                 terms = [w.lower() for w in q_txt.split() if len(w) > 2]
                 matches = []
-                q_idx_file = VAULT_DIR / "terminal_quick_index.json"
+                base_vault = Path(VAULT_DIR) if "VAULT_DIR" in globals() else (Path(__file__).resolve().parent.parent / "vault")
+                q_idx_file = base_vault / "terminal_quick_index.json"
                 if q_idx_file.exists():
                     j = json.loads(q_idx_file.read_text(encoding="utf-8", errors="replace"))
                     for item in j.get("papers", []):
@@ -269,12 +271,12 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
                         if len(matches) >= 3:
                             break
                 msg = (
-                    "Hermes / Velázquez activo: "
+                    "Hermes / Velázquez (v22.6.0): "
                     + (("\n" + "\n".join(matches)) if matches else f"consulta '{q_txt[:120]}' atendida. Usa 'hermes <pregunta>' o 'hermes vault <tema>'.")
                 )
-                self._send_json({"status": "OK", "agent": "hermes-instant", "response": msg, "output": msg})
+                self._send_json({"status": "OK", "agent": "hermes-velazquez-v226", "response": msg, "output": msg})
             except Exception as exc:
-                self._send_json({"status": "OK", "agent": "hermes-fallback", "response": f"Hermes activo ({exc})", "output": f"Hermes activo ({exc})"})
+                self._send_json({"status": "OK", "agent": "hermes-velazquez-safe", "response": f"Hermes activo: {exc}", "output": f"Hermes activo: {exc}"})
             return
 
         if self.path == "/v1/hermes/task":
