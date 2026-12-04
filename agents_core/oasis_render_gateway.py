@@ -223,7 +223,7 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             self._send_json({"status": "REGISTERED", "peer": HERMES_PEERS[did], "active_peers": len(HERMES_PEERS)})
             return
 
-        if self.path == "/v1/velazquez":
+        if self.path == "/v1/velazquez_legacy_disabled":
             prompt = str(payload.get("prompt") or payload.get("query") or "").strip()
             terms = [w.lower() for w in prompt.split() if len(w) > 2]
             hits = []
@@ -298,7 +298,7 @@ class OasisGatewayHandler(BaseHTTPRequestHandler):
             self._send_json({"status": "HEARTBEAT_ACK", "silicon": "cold", "power_w": 0.85})
             return
 
-        elif self.path in ["/v1/velazquez", "/v1/chat"]:
+        elif self.path in ["/v1/velazquez_legacy_disabled", "/v1/chat"]:
             prompt = payload.get("prompt", payload.get("message", "")).strip()
             if not prompt:
                 self._send_json({"error": "Pregunta vacía"}, 400)
