@@ -1,0 +1,23 @@
+{
+  "method": "OVRP",
+  "case_ref": "polaris_miriam_helpmiriam_public",
+  "frameworks": {
+    "ovrp_doi": "10.5281/zenodo.24443531",
+    "paper39_doi": "10.5281/zenodo.24600415",
+    "paper40_focus": "Thermodynamic destabilization (ddG) and finite chaperone energetic budget (PDB: 1TUP; WT, R273H, R248Q, R175H, Y220C)",
+    "paper52_doi": "10.5281/zenodo.24663900"
+  },
+  "current_audit_snapshot": {
+    "axes_total": 8,
+    "evidence_points": 400,
+    "max_points": 800,
+    "completeness_pct": 50.0,
+    "tp53_hotspot_confirmed": 0
+  },
+  "bridge_principles": [
+    "No asignar metricas ddG o ciclos ATP de variantes p53 sin variante confirmada en el perfil reportado.",
+    "Tratar la brecha de 400/800 pts como presupuesto de validacion ordenado por impacto y disponibilidad de muestra.",
+    "Mantener verificacion formal en Lean 4 sin sorry y trazabilidad con hashes."
+  ],
+  "clinical_disclaimer": "Apoyo metodologico y de organizacion de datos; no constituye consejo medico ni decision clinica."
+}
