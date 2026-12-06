@@ -1,0 +1,20 @@
+{
+  "prediction_1_ergodicity_breaking": {
+    "d_fr_initial": 2.065846,
+    "d_fr_ergodic_step40": 8.429e-08,
+    "d_fr_reducible_step40_plateau": 1.85459,
+    "falsification_triggered_on_reducible": true
+  },
+  "prediction_2_rg_noise_phase_transition": {
+    "subcritical_noise_sigma_0.25": {
+      "g_star_deterministic": 2.64,
+      "mean_g_final": 2.5197,
+      "collapse_rate_pct": 0.0
+    },
+    "supercritical_noise_sigma_2.10": {
+      "g_star_deterministic": 2.64,
+      "mean_g_final": 0.0352,
+      "collapse_rate_pct": 80.0
+    }
+  }
+}

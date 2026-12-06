@@ -1,0 +1,77 @@
+{
+  "zenodo_continuation_records": [
+    {
+      "doi": "10.5281/zenodo.22991128",
+      "publication_date": "2026",
+      "title": "An Anatomical Review of 'Group Invariance of f-Divergences and the Fisher-Rao Distance': Symmetry, Reduction, and Horizons in Information Geometry"
+    },
+    {
+      "doi": "10.5281/zenodo.21636601",
+      "publication_date": "2026-07-28",
+      "title": "jayalengkara: Fisher-Rao Information Geometry as a Computational Medium"
+    },
+    {
+      "doi": "10.5281/zenodo.14999890",
+      "publication_date": "2025-03-10",
+      "title": "Alzheimer's Tau seeds-induced Pathology Enhances Hippocampal Extracellular Diffusion"
+    },
+    {
+      "doi": "10.5281/zenodo.24907381",
+      "publication_date": "2026-12-06",
+      "title": "Golden-Ratio Low-Discrepancy Scheduling (φ⁻¹) for Reconnection Storm Mitigation: Adaptive Simulation Bounds, Kernel UDP Socket Reality, and Machine-Checked Invariants"
+    },
+    {
+      "doi": "10.5281/zenodo.24907380",
+      "publication_date": "2026-12-06",
+      "title": "Effective Field Equations on Fisher-Rao Statistical Manifolds, Renormalization Invariance, and Low-Discrepancy Distributed Scheduling"
+    },
+    {
+      "doi": "10.5281/zenodo.24755834",
+      "publication_date": "2026-12-02",
+      "title": "Paper 65: El primer choque con φ — Reparto áureo de nodos, distancias de Fibonacci y cotas de Lucas"
+    },
+    {
+      "doi": "10.5281/zenodo.24731721",
+      "publication_date": "2026-12-01",
+      "title": "Information-Geometric Discourse Analysis of the Holy Quran: Statistical Manifolds, Fisher-Rao Divergences, and Topological Semantic Trajectories"
+    },
+    {
+      "doi": "10.5281/zenodo.24729903",
+      "publication_date": "2026-12-01",
+      "title": "Formal Verification of Zero-Knowledge Ephemeral Memory Lifecycles: Bohr-Hafnium Zeroization, Post-Quantum Lattice Vaults, and Side-Channel Mitigation in Web/OS Userspace Under OVRP"
+    }
+  ],
+  "atlas_arxiv_references": [],
+  "dpi_numerical_audit": {
+    "trials": 1000,
+    "dimension": 4,
+    "fisher_rao_dpi_violations": 0,
+    "kl_dpi_violations": 0,
+    "mean_fisher_rao_contraction_ratio": 0.2365,
+    "mean_kl_contraction_ratio": 0.0655
+  },
+  "rg_flow_rk4_audit": {
+    "eta_fr": 0.35,
+    "gamma_0": 1.25,
+    "kappa_0": 2.0,
+    "g_star_analytic": 2.64,
+    "trajectories": {
+      "g0_0.15": {
+        "g_final_rk4": 2.64,
+        "abs_error_vs_analytic_fixed_point": 1.288e-14
+      },
+      "g0_1.0": {
+        "g_final_rk4": 2.64,
+        "abs_error_vs_analytic_fixed_point": 1.288e-14
+      },
+      "g0_2.64": {
+        "g_final_rk4": 2.64,
+        "abs_error_vs_analytic_fixed_point": 4.441e-16
+      },
+      "g0_5.5": {
+        "g_final_rk4": 2.64,
+        "abs_error_vs_analytic_fixed_point": 1.332e-14
+      }
+    }
+  }
+}
