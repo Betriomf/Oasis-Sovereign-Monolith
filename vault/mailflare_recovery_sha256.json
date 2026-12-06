@@ -241,6 +241,7 @@
     "quarantine_hashes.json": "f7bc74a94a55bca530bf71d685bf4413b5110052abff54e539771a7f362489b8",
     "qwen25_agents_backup.md": "5378f53ca76024558a1a91b2d1e5445a060957d05845f71ece0ec7b426213865",
     "qwen25_agents_summary.json": "bf923fd5382fd4b1184ecbde9d496c630b1d0d4fa66ab83c7ee579d29ff9e554",
+    "scheduler_ovrp_audit.json": "bbd96c04ff4497949a0c87060a0a3d5eef5226ea9bfafc3d0cb8686204bd6057",
     "sec_posture_audit.md": "11398bec17a20fda6cd98c852ed93de669739cac399660d1f3d4d66ee9f17ed4",
     "soap_fine_tuning_capa0.jsonl": "01fc2290fe36bcc2e923f8b22d6191dffe6ff084e83a8deb3d4fe775ad52c832",
     "swarm_peers.json": "80bbe1f8ecbe0d5224e2a74d556b31ab8e4d32f23e88b618303454f616621404",
@@ -254,5 +255,5 @@
     "zenodo_deposition_receipt.json": "ddff504dd1ab5325095c358f413fd36b981bfecc15f562b3608cdb24feab1451",
     "zenodo_published_summary.md": "46cff224a4d5bf5c8e23024eb4f3c9aa1a447a97b98ce774b3fc09ce6fd1c233"
   },
-  "total": 253
+  "total": 254
 }

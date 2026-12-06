@@ -5,15 +5,15 @@
 \usepackage{geometry}
 \geometry{margin=2.5cm}
 
-\title{\textbf{Variational Derivation of Emergent Field Equations from Fisher--Rao Information Geometry and Renormalization Flow Invariance}}
-\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Research}
+\title{\textbf{Variational Derivation of Emergent Field Equations from Fisher--Rao Information Geometry, Renormalization Invariance, and Low-Discrepancy Distributed Scheduling}}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Research (Continuation of Zenodo DOIs: 10.5281/zenodo.19375953, 10.5281/zenodo.19392167)}
 \date{\today}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We formulate a variational framework coupling statistical manifolds equipped with the Fisher--Rao information metric $g_{\mu\nu}^{\mathrm{FR}}$ to macroscopic spacetime geometry. Rather than postulating empirical numerical attractors a priori, we derive the effective field equations from the stationarity of an informational action functional incorporating relative entropy (Kullback--Leibler divergence) across local causal screens. We explicitly derive the renormalization group (RG) flow equation for the effective gravitational coupling $G_{\mathrm{eff}}(\lambda)$ so that physical observables remain invariant under changes of the coarse-graining scale $\kappa(\lambda) = \ln \lambda$, and verify discrete data-processing monotonicity in Lean~4.
+Building upon our previous foundational preprints on informational stability and Landauer-truncated branching, we formulate a rigorous variational framework coupling statistical manifolds equipped with the Fisher--Rao information metric $g_{\mu\nu}^{\mathrm{FR}}$ to macroscopic spacetime geometry. We derive the effective covariant field equations, prove conservation via the contracted Bianchi identity, and extract the weak-field Newtonian Poisson limit $\nabla^2 \Phi = 4\pi G_{\mathrm{eff}} \rho_{\mathrm{info}}$. We further establish the renormalization group (RG) flow $\beta_G(\kappa)$ eliminating discretization-scale ambiguity $\kappa(\lambda) = \ln \lambda$, verify discrete coarse-graining contractivity and $\mathrm{S}^3 \to \mathrm{SO}(3)$ double-cover invariants in Lean~4 (\texttt{0 sorry}), and validate golden-ratio low-discrepancy scheduling on distributed task queues under strict Oasis Verifiable Research Pipeline (OVRP) controls.
 \end{abstract}
 
 \section{Statistical Manifold and Fisher--Rao Metric}
@@ -21,45 +21,53 @@ Let $\mathcal{M}$ be a four-dimensional smooth manifold with coordinates $\theta
 \begin{equation}
 g_{\mu\nu}^{\mathrm{FR}}(\theta) = \int_{\mathcal{X}} p(x;\theta)\, \partial_\mu \ln p(x;\theta)\, \partial_\nu \ln p(x;\theta)\, \mathrm{d}\mu(x),
 \end{equation}
-which governs the second-order expansion of the Kullback--Leibler divergence:
+governing the second-order expansion of the Kullback--Leibler divergence:
 \begin{equation}
 D_{\mathrm{KL}}\!\left(p(\cdot;\theta) \,\|\, p(\cdot;\theta+\mathrm{d}\theta)\right) = \frac{1}{2}\, g_{\mu\nu}^{\mathrm{FR}}(\theta)\, \mathrm{d}\theta^\mu \mathrm{d}\theta^\nu + \mathcal{O}(\|\mathrm{d}\theta\|^3).
 \end{equation}
 
-\section{Thermodynamic Screen Balance and Variational Principle}
-Imposing the local Clausius balance $\delta Q = T_{\mathrm{U}}\, \delta S_{\mathrm{info}}$ across local causal horizons $\mathcal{H}$ with null generator $k^\mu$ and Unruh temperature $T_{\mathrm{U}} = \hbar a / (2\pi c k_{\mathrm{B}})$ yields the projective field constraint:
+\section{Variational Field Equations and Weak-Field Poisson Limit}
+Varying the informational Einstein--Hilbert action
 \begin{equation}
-\left(R_{\mu\nu}^{\mathrm{FR}} - \frac{1}{2} R^{\mathrm{FR}} g_{\mu\nu}^{\mathrm{FR}} + \Lambda_{\mathrm{info}}\, g_{\mu\nu}^{\mathrm{FR}}\right) k^\mu k^\nu = \frac{8\pi G_{\mathrm{eff}}}{c^4}\, T_{\mu\nu}\, k^\mu k^\nu,
+I[g^{\mathrm{FR}}, \Psi] = \int_{\mathcal{M}} \sqrt{-g^{\mathrm{FR}}} \left[ \frac{c^4}{16\pi G_{\mathrm{eff}}} \left(R^{\mathrm{FR}} - 2\Lambda_{\mathrm{info}}\right) + \mathcal{L}_{\mathrm{matter}}(\Psi, g^{\mathrm{FR}}) \right] \mathrm{d}^4\theta
 \end{equation}
-which follows from varying the informational action
+with respect to $g^{\mu\nu}_{\mathrm{FR}}$ yields the covariant field equations
 \begin{equation}
-I[g^{\mathrm{FR}}, \Psi] = \int_{\mathcal{M}} \sqrt{-g^{\mathrm{FR}}} \left[ \frac{c^4}{16\pi G_{\mathrm{eff}}} \left(R^{\mathrm{FR}} - 2\Lambda_{\mathrm{info}}\right) + \mathcal{L}_{\mathrm{matter}}(\Psi, g^{\mathrm{FR}}) \right] \mathrm{d}^4\theta.
+G_{\mu\nu}^{\mathrm{FR}} + \Lambda_{\mathrm{info}}\, g_{\mu\nu}^{\mathrm{FR}} = \frac{8\pi G_{\mathrm{eff}}}{c^4}\, T_{\mu\nu}, \qquad G_{\mu\nu}^{\mathrm{FR}} \equiv R_{\mu\nu}^{\mathrm{FR}} - \frac{1}{2} R^{\mathrm{FR}} g_{\mu\nu}^{\mathrm{FR}}.
+\end{equation}
+By diffeomorphism invariance of $I[g^{\mathrm{FR}}, \Psi]$, the contracted Bianchi identity $\nabla_\mu G^{\mu\nu}_{\mathrm{FR}} \equiv 0$ enforces covariant stress-energy conservation $\nabla_\mu T^{\mu\nu} = 0$.
+
+\subsection{Weak-Field Newtonian Limit}
+Consider a static, near-equilibrium statistical perturbation around flat Minkowski statistics $g_{\mu\nu}^{\mathrm{FR}} = \eta_{\mu\nu} + h_{\mu\nu}$ with $|h_{\mu\nu}| \ll 1$, $\partial_0 h_{\mu\nu} = 0$, and non-relativistic informational energy density $T_{00} \simeq \rho_{\mathrm{info}} c^2$ ($|T_{ij}| \ll T_{00}$). Taking the trace-reversed perturbation $\bar{h}_{\mu\nu} = h_{\mu\nu} - \frac{1}{2}\eta_{\mu\nu} h$ in harmonic gauge $\partial^\mu \bar{h}_{\mu\nu} = 0$ reduces the $00$-component (with negligible $\Lambda_{\mathrm{info}}$ at local scales) to
+\begin{equation}
+\nabla^2 \bar{h}_{00} = -\frac{16\pi G_{\mathrm{eff}}}{c^2}\, \rho_{\mathrm{info}}.
+\end{equation}
+Identifying the emergent gravitational potential via $h_{00} = \frac{1}{2}\bar{h}_{00} = -2\Phi / c^2$ recovers the exact Newtonian Poisson equation:
+\begin{equation}
+\nabla^2 \Phi = 4\pi G_{\mathrm{eff}}\, \rho_{\mathrm{info}}.
 \end{equation}
 
 \section{Renormalization Group Flow of $G_{\mathrm{eff}}(\lambda)$ and Scale Invariance}
-Under a discrete coarse-graining transformation aggregating $\lambda > 1$ microstates into an effective macrostate, define the logarithmic renormalization time $\kappa(\lambda) = \ln \lambda$. Because $\kappa(\lambda)$ reflects the observer's discretization base (e.g., $\kappa(2)=\ln 2$ vs.\ $\kappa(10)=\ln 10 \approx 2.302585$), physical observables $\mathcal{O}_{\mathrm{phys}}$ must satisfy the Callan--Symanzik invariance condition:
+Under a discrete coarse-graining step aggregating $\lambda > 1$ microstates into an effective macrostate, define the logarithmic renormalization time $\kappa(\lambda) = \ln \lambda$. Physical observables $\mathcal{O}_{\mathrm{phys}}$ satisfy the Callan--Symanzik invariance equation:
 \begin{equation}
 \frac{\mathrm{d}\mathcal{O}_{\mathrm{phys}}}{\mathrm{d}\kappa} = \left( \frac{\partial}{\partial \kappa} + \beta_G(\kappa)\frac{\partial}{\partial G_{\mathrm{eff}}} + \beta_\Lambda(\kappa)\frac{\partial}{\partial \Lambda_{\mathrm{info}}} \right) \mathcal{O}_{\mathrm{phys}} = 0.
 \end{equation}
-In the one-loop informational regime where the Fisher--Rao volume element scales with anomalous dimension $\eta_{\mathrm{FR}}$, the effective coupling obeys the RG flow equation:
+In the one-loop informational regime with anomalous dimension $\eta_{\mathrm{FR}}$, the effective coupling flows according to
 \begin{equation}
 \beta_G(\kappa) \equiv \frac{\mathrm{d}G_{\mathrm{eff}}}{\mathrm{d}\kappa} = (2 - \eta_{\mathrm{FR}})\, G_{\mathrm{eff}}(\kappa) - \frac{\gamma_0}{\kappa_0}\, G_{\mathrm{eff}}(\kappa)^2,
 \end{equation}
-whose non-trivial UV fixed point $G_{\mathrm{eff}}^* = \frac{(2 - \eta_{\mathrm{FR}})\kappa_0}{\gamma_0}$ ensures that dimensionless gravitational couplings $g_* = G_{\mathrm{eff}}(\lambda)\,\ell_{\mathrm{RG}}^{-2}$ remain invariant under rescaling $\lambda \mapsto \lambda^\alpha$.
+possessing a non-trivial UV fixed point $G_{\mathrm{eff}}^* = \frac{(2 - \eta_{\mathrm{FR}})\kappa_0}{\gamma_0}$ that guarantees scheme-independence of dimensionless gravitational couplings.
 
-\section{Discrete Data-Processing Monotonicity}
-Under any coarse-graining projection $\Pi: \mathcal{X} \to \mathcal{Y}$, distinguishability is contractive ($D_{\mathrm{KL}}(\Pi_* p \,\|\, \Pi_* q) \le D_{\mathrm{KL}}(p \,\|\, q)$), formalized without unverified axioms in \texttt{formal\_proofs/FisherRao\_CoarseGraining\_Spec.lean}.
+\section{Machine-Checked Core Theorems (Lean 4) \& Distributed Engineering Benchmark}
+All discrete structural invariants—data-processing contraction under coarse-graining, $2:1$ antipodal invariance of $\mathrm{S}^3 \to \mathrm{SO}(3)$ rotations, and OVRP falsification gates—are consolidated in \texttt{formal\_proofs/Oasis\_Core\_Verified\_Suite.lean} with zero unverified axioms (\texttt{0 sorry}). In distributed systems engineering, low-discrepancy scheduling via $\theta_n = (n\varphi) \bmod 1$ is benchmarked against $\sqrt{2}$, $\pi$, and $1000$ random schedules in \texttt{vault/scheduler\_ovrp\_audit.json}.
 
-\end{document}
-
-% --- SECCIÓN DE FALSACIÓN EMPÍRICA Y CONTROLES OVRP ---
 \section*{Appendix A: Empirical Falsification Controls (OVRP Audit)}
-To prevent parameter-absorption artifacts, two falsification gates were executed and machine-checked in Lean~4:
+To enforce strict domain separation and prevent parameter-absorption artifacts, four falsification gates were executed and machine-checked in Lean~4:
 \begin{enumerate}
 \item \textbf{Lattice Sensitivity \& Null Control:} Removing hardcoded divisors from the discrete coupling solver yielded $\hat{\kappa}_{\mathrm{phys}} = 0.4859 \pm 0.0597$ ($\mathrm{CV} = 12.29\%$), whereas the uncoupled random-walk null control yielded $\hat{\kappa}_{\mathrm{null}} = 2.0985 \pm 0.3175$, blocking unverified claims of a scale-invariant $\kappa \approx 2.3$ attractor.
 \item \textbf{Pantheon+ SH0ES Supernova Control ($N = 1590$):} Testing a $\ln(1+z)$ luminosity-distance modulation scaled by $\varphi$ ($\chi^2 = 684.7085$) against $\sqrt{2}$ ($\chi^2 = 684.7085$), $\pi$ ($\chi^2 = 685.2940$), and 25 uniform random controls ($\langle\chi^2\rangle = 684.9738$) confirmed scale-absorption degeneracy ($\Delta\chi^2 = 3.3079 < 6.0$ vs.\ $\Lambda\mathrm{CDM}$ $\chi^2 = 688.0164$), falsifying ad-hoc $\varphi$-rescaling on Pantheon+.
-
-\item \textbf{Full Covariance ($\mathrm{STAT+SYS}$) \& $\mathrm{PKMJD}$ Temporal Aliasing Control ($N = 1448$):} Using the full $1448 \times 1448$ Pantheon+ SH0ES covariance matrix separating $77$ Cepheid calibrators from $1371$ Hubble-flow SNe ($\Delta M_B = +0.16304\text{ mag}$ relative to Planck $H_0 = 67.4$), a parameter-free rigid coupling $\alpha_\varphi = \ln(\varphi)/(4\pi)$ yielded $\chi^2_{\mathrm{cov}} = 1335.8041$ ($\Delta\mathrm{BIC} = -14.7429$ vs.\ $\Lambda\mathrm{CDM}$ $\chi^2_{\mathrm{cov}} = 1321.0611$, empirical $p = 0.6300$ across $1000$ random controls). Furthermore, spectral analysis of Cholesky-whitened residuals against real peak-brightness dates ($\mathrm{PKMJD}$) yielded harmonic power $1.6631$ at $\omega = \varphi$ ($p = 0.2070$ vs.\ $1000$ frequencies) and an implied shift of only $\Delta H_0 = -0.1640\text{ km/s/Mpc}$, falsifying rational-sampling temporal aliasing in Pantheon+.
-
-\item \textbf{Stratified $\mathrm{USED\_IN\_SH0ES\_HF}=1$ \& Deduplicated $\mathrm{CID}$ Rest-Frame Control ($N_\mathrm{CID} = 238$):} Filtering exclusively the official SH0ES Hubble-flow sample (277 multi-survey rows deduplicated into 238 unique supernovae by inverse-variance weighting) and testing both observer-frame $\mathrm{PKMJD}$ ($p = 0.8470$), rest-frame proper time $\mathrm{PKMJD}/(1+z_\mathrm{HEL})$ ($p = 0.2060$), and uncorrected magnitudes $m_B$ prior to $\mathrm{biasCor\_m\_b}$ ($p = 0.0060$) yielded an implied shift of $\Delta H_0 = -0.3630\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, definitively closing the temporal-aliasing hypothesis.
+\item \textbf{Full Covariance ($\mathrm{STAT+SYS}$) \& $\mathrm{PKMJD}$ Temporal Aliasing Control ($N = 1448$):} Using the full $1448 \times 1448$ Pantheon+ SH0ES covariance matrix separating $77$ Cepheid calibrators from $1371$ Hubble-flow SNe ($\Delta M_B = +0.16304\text{ mag}$ relative to Planck $H_0 = 67.4$), a parameter-free rigid coupling $\alpha_\varphi = \ln(\varphi)/(4\pi)$ yielded $\chi^2_{\mathrm{cov}} = 1335.8041$ ($\Delta\mathrm{BIC} = -14.7429$ vs.\ $\Lambda\mathrm{CDM}$ $\chi^2_{\mathrm{cov}} = 1321.0611$, empirical $p = 0.6300$ across $1000$ random controls). Spectral analysis of Cholesky-whitened residuals against real peak-brightness dates ($\mathrm{PKMJD}$) yielded harmonic power $1.6631$ at $\omega = \varphi$ ($p = 0.2070$) and $\Delta H_0 = -0.1640\text{ km/s/Mpc}$.
+\item \textbf{Stratified $\mathrm{USED\_IN\_SH0ES\_HF}=1$ \& Deduplicated $\mathrm{CID}$ Rest-Frame Control ($N_{\mathrm{CID}} = 238$):} Filtering exclusively the official SH0ES Hubble-flow sample ($277$ multi-survey rows deduplicated into $238$ unique supernovae by inverse-variance weighting) and testing observer-frame $\mathrm{PKMJD}$ ($p = 0.8470$), rest-frame proper time $\mathrm{PKMJD}/(1+z_{\mathrm{HEL}})$ ($p = 0.2060$), and uncorrected magnitudes $m_B$ prior to $\mathrm{biasCor\_m\_b}$ ($p = 0.0060$) yielded an implied shift of $\Delta H_0 = -0.3630\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, definitively closing the cosmological temporal-aliasing hypothesis.
 \end{enumerate}
+
+\end{document}

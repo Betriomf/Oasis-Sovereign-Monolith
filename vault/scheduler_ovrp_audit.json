@@ -1,0 +1,28 @@
+{
+  "protocol": "OVRP-Engineering-LowDiscrepancy-Scheduler-Audit",
+  "n_shards": 32,
+  "n_tasks": 2048,
+  "candidate_golden_ratio": {
+    "alpha": 0.61803399,
+    "max_prefix_imbalance": 2.0,
+    "final_max_overflow": 1.0,
+    "final_std_load": 0.75
+  },
+  "control_sqrt2": {
+    "alpha": 0.41421356,
+    "max_prefix_imbalance": 2.0,
+    "final_max_overflow": 2.0,
+    "final_std_load": 0.7071
+  },
+  "control_pi": {
+    "alpha": 0.14159265,
+    "max_prefix_imbalance": 11.0,
+    "final_max_overflow": 10.0,
+    "final_std_load": 8.8247
+  },
+  "null_1000_mean_prefix_imbalance": 6.643,
+  "null_1000_min_prefix_imbalance": 1.0,
+  "p_value_prefix_imbalance": 0.269,
+  "p_value_final_std": 0.182,
+  "engineering_advantage_verified": false
+}
