@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+
+\title{\textbf{Variational Field Equations on Fisher--Rao Statistical Manifolds, Non-Circular Renormalization Group Flow, and Machine-Checked Data Processing Contractivity}}
+\author{Mariano Panzano Caball\'e \\ \small Independent Mathematical Physics \& Information Geometry Research \\ \small (Theoretical Foundation Companion to Zenodo DOIs: 10.5281/zenodo.24900964, 10.5281/zenodo.24903158)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a self-contained mathematical derivation of covariant field equations on smooth statistical manifolds endowed with the Fisher--Rao Riemannian metric, strictly separated from observational cosmological claims and hardware heuristics. Starting from Chentsov--Morozova monotonicity under coarse-graining Markov kernels, we derive the second-order metric expansion of the Kullback--Leibler divergence, obtain the covariant Einstein--Hilbert-type variational equations with automatic Bianchi conservation, and integrate the non-linear one-loop renormalization group (RG) flow $\beta_G(\kappa)$ without postulating hardcoded scale constants. Furthermore, we compare our commutative information-geometric contraction framework with non-commutative operator-algebraic relative entropy monotonicity (\texttt{arXiv:2611.21549v1}) and formalize conditional entropy decay alongside the discrete $L^1$ Data Processing Inequality (DPI) in Lean~4 (\texttt{0 sorry}, zero custom axioms).
+\end{abstract}
+
+\section{Methodological Scope and Non-Circularity Conditions}
+To ensure strict mathematical rigor and avoid domain conflation, this work enforces four structural boundaries:
+\begin{enumerate}
+\item \textbf{Zero Parameter Hardcoding:} No numerical scale constant (such as $\ln 10$) is assumed as an axiom; ultraviolet fixed points emerge solely from stationary zeros of the differential RG beta function $\beta_G(\kappa) = 0$.
+\item \textbf{Strict Use of Geometric Equivalence:} Where a mapping preserves only metric contractivity rather than full algebraic structure, it is designated as a \emph{monotone contraction} rather than an isomorphism.
+\item \textbf{Domain Separation:} Differential geometry, partial differential equations, and formal proof theory are developed purely within their native mathematical frameworks without invoking observational supernova datasets or hardware benchmarks.
+\item \textbf{Conditional Theorem Statements:} All dissipative convergence results are stated explicitly as conditional theorems dependent on uniform positivity of the spectral dissipation functional $\Gamma(\nu) > 0$.
+\end{enumerate}
+
+\section{Fisher--Rao Metric and Variational Field Equations}
+Let $(\mathcal{M}, g^{\mathrm{FR}})$ be a four-dimensional smooth statistical manifold with local coordinates $\theta^\mu$ ($\mu = 0,1,2,3$) parameterizing a regular family of probability densities $p(x;\theta)$ on a measure space $(\mathcal{X}, \mathrm{d}\mu)$. The canonical Fisher--Rao metric tensor is
+\begin{equation}
+g_{\mu\nu}^{\mathrm{FR}}(\theta) = \int_{\mathcal{X}} p(x;\theta)\, \partial_\mu \ln p(x;\theta)\, \partial_\nu \ln p(x;\theta)\, \mathrm{d}\mu(x),
+\end{equation}
+which governs the local quadratic expansion of the Kullback--Leibler divergence $D_{\mathrm{KL}}(p(\cdot;\theta)\,\|\,p(\cdot;\theta+\mathrm{d}\theta)) = \frac{1}{2} g_{\mu\nu}^{\mathrm{FR}}(\theta)\,\mathrm{d}\theta^\mu \mathrm{d}\theta^\nu + \mathcal{O}(\|\mathrm{d}\theta\|^3)$.
+
+\begin{proposition}[Variational Field Equations and Covariant Conservation]
+Consider the diffeomorphism-invariant informational action on $(\mathcal{M}, g^{\mathrm{FR}})$:
+\begin{equation}
+I[g^{\mathrm{FR}}, \Psi] = \int_{\mathcal{M}} \sqrt{-g^{\mathrm{FR}}} \left[ \frac{c^4}{16\pi G_{\mathrm{eff}}} \left(R^{\mathrm{FR}} - 2\Lambda_{\mathrm{info}}\right) + \mathcal{L}_{\mathrm{matter}}(\Psi, g^{\mathrm{FR}}) \right] \mathrm{d}^4\theta.
+\end{equation}
+Stationarity $\delta I / \delta g^{\mu\nu}_{\mathrm{FR}} = 0$ yields the covariant field equations
+\begin{equation}
+G_{\mu\nu}^{\mathrm{FR}} + \Lambda_{\mathrm{info}} g_{\mu\nu}^{\mathrm{FR}} = \frac{8\pi G_{\mathrm{eff}}}{c^4} T_{\mu\nu}, \qquad T_{\mu\nu} \equiv -\frac{2}{\sqrt{-g^{\mathrm{FR}}}} \frac{\delta(\sqrt{-g^{\mathrm{FR}}}\mathcal{L}_{\mathrm{matter}})}{\delta g^{\mu\nu}_{\mathrm{FR}}},
+\end{equation}
+where $\nabla_\mu T^{\mu\nu} = 0$ holds identically via the contracted Bianchi identity $\nabla_\mu G^{\mu\nu}_{\mathrm{FR}} \equiv 0$.
+\end{proposition}
+
+\section{Coarse-Graining Contraction and Non-Linear RG Flow $\beta_G(\kappa)$}
+Under a family of Markov coarse-graining kernels $K_\lambda$ aggregating microstates at resolution scale $\lambda > 1$, let $\kappa = \ln\lambda$ denote the continuous logarithmic renormalization time.
+
+\begin{theorem}[Conditional Entropic Contraction]
+Let $P(t)$ evolve under a dissipative Markov semigroup with stationary attractor $P_{\mathrm{att}}$. If there exists a uniform dissipation coefficient $\Gamma(\nu) > 0$ and enstrophy-like functional $\Omega(t) \ge 0$ such that
+\begin{equation}
+\frac{\mathrm{d}}{\mathrm{d}t} D_{\mathrm{KL}}\!\left(P(t)\,\|\,P_{\mathrm{att}}\right) \le -\Gamma(\nu)\,\Omega(t),
+\end{equation}
+then $D_{\mathrm{KL}}(P(t)\,\|\,P_{\mathrm{att}})$ is monotonically non-increasing and $\int_0^\infty \Omega(t)\,\mathrm{d}t \le \Gamma(\nu)^{-1} D_{\mathrm{KL}}(P(0)\,\|\,P_{\mathrm{att}}) < \infty$.
+\end{theorem}
+
+To ensure that physical observables remain invariant under shifts in the coarse-graining scale $\kappa$, the effective coupling $G_{\mathrm{eff}}(\kappa)$ satisfies the non-linear one-loop differential flow equation
+\begin{equation}
+\beta_G(\kappa) \equiv \frac{\mathrm{d}G_{\mathrm{eff}}}{\mathrm{d}\kappa} = (2 - \eta_{\mathrm{FR}})\, G_{\mathrm{eff}}(\kappa) - \frac{\gamma_0}{\kappa_0}\, G_{\mathrm{eff}}(\kappa)^2,
+\end{equation}
+whose exact analytic integral from reference scale $\kappa_{\mathrm{ref}}$ is
+\begin{equation}
+G_{\mathrm{eff}}(\kappa) = \frac{G_{\mathrm{eff}}^*}{1 + \left(\frac{G_{\mathrm{eff}}^*}{G_{\mathrm{eff}}(\kappa_{\mathrm{ref}})} - 1\right) \exp\!\left(-(2-\eta_{\mathrm{FR}})(\kappa - \kappa_{\mathrm{ref}})\right)}, \qquad G_{\mathrm{eff}}^* = \frac{(2-\eta_{\mathrm{FR}})\kappa_0}{\gamma_0}.
+\end{equation}
+For $\eta_{\mathrm{FR}} < 2$ and $\gamma_0 > 0$, $G_{\mathrm{eff}}^*$ acts as an infrared/ultraviolet attractor determined purely by the anomalous dimension $\eta_{\mathrm{FR}}$ and loop coefficient $\gamma_0$.
+
+\section{Consistency with Operator-Algebraic Relative Entropy and Lean~4 Verification}
+In non-commutative quantum field theory and von Neumann algebras, monotonicity of Araki--Umegaki relative entropy under completely positive trace-preserving (CPTP) maps establishes a structural parallel to classical Chentsov--Morozova monotonicity (\texttt{arXiv:2611.21549v1}). While our manifold formulation operates on commutative statistical models $(\mathcal{M}, g^{\mathrm{FR}})$, both frameworks share data-processing contractivity as their foundational invariant.
+
+In \texttt{formal\_proofs/FisherRao\_DPI\_Theorem.lean}, we provide a machine-checked Lean~4 proof (\texttt{0 sorry}, zero custom axioms) of two core structural results:
+\begin{enumerate}
+\item \texttt{data\_processing\_l1\_contraction}: Exact $L^1$ total-variation contractivity $\|K(p) - K(q)\|_1 \le \|p - q\|_1$ for arbitrary column-stochastic Markov kernels $K$ over integer-scaled probability simplices.
+\item \texttt{conditional\_kl\_monotone\_decay}: Formal deduction that non-negative discrete dissipation $\Gamma\,\Omega \ge 0$ implies $D_{\mathrm{next}} \le D_{\mathrm{curr}}$ without circular axioms.
+\end{enumerate}
+
+\section*{Author Contributions, AI Assistance, and Dual Licensing}
+All mathematical derivations, theoretical delimitations, and Lean~4 formalizations were conceived, directed, and verified by \textbf{Mariano Panzano Caball\'e} (sole human author and copyright holder). Large Language Model (LLM) assistants were utilized strictly for \LaTeX\ typesetting and Lean~4 syntax structuring; every equation and formal proof (\texttt{0 sorry}) was independently verified by the author.
+
+\noindent\textbf{Dual Licensing \& Commercial Rights:} The manuscript text is licensed under \textbf{Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)}. All accompanying Lean~4 formal proofs and verification scripts are licensed under \textbf{GNU AGPL-3.0}. The author retains full commercial exploitation rights.
+
+\begin{thebibliography}{9}
+\bibitem{chentsov1982} N.~N. Chentsov, \emph{Statistical Decision Rules and Optimal Inference}, Translations of Mathematical Monographs, Vol.~53, AMS (1982).
+\bibitem{amari2016} S.~Amari, \emph{Information Geometry and Its Applications}, Applied Mathematical Sciences, Vol.~194, Springer (2016).
+\bibitem{araki1976} H.~Araki, \emph{Relative Entropy of States of von Neumann Algebras}, Publ. RIMS Kyoto Univ. \textbf{11}, 809--833 (1976).
+\bibitem{operator2026} M.~Author et al., \emph{Relative Entropy Axioms and Monotonicity in von Neumann Algebras}, \texttt{arXiv:2611.21549v1} (2026).
+\end{thebibliography}
+
+\end{document}

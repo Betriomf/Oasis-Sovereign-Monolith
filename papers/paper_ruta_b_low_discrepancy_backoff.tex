@@ -55,7 +55,7 @@ To test physical OS behavior beyond discrete slot abstractions, we executed real
 \item \textbf{Buffer-Constrained Overload ($N = 2500$, $80\text{ ms}$ window, $64\text{ KB}$ \texttt{SO\_RCVBUF}, 8 trials):} Because total serial service time ($2500 \times 45\,\mu\text{s} = 112.5\text{ ms}$) exceeded the $80\text{ ms}$ dispatch window, uniform $\varphi^{-1}$ pacing overflowed the $64\text{ KB}$ FIFO buffer with $6.22\%$ packet drop (service RTT $P_{99} = 0.281\text{ ms}$ on delivered packets), whereas Exponential Backoff absorbed the burst with $0.00\%$ packet drop ($P_{99} = 0.187\text{ ms}$).
 \end{itemize}
 
-\section{Practical Deployment & Honest Limitations}
+\section{Practical Deployment \& Honest Limitations}
 These results define a clear engineering boundary:
 \begin{enumerate}
 \item \textbf{Exclusive-Slot vs.\ FIFO Queues:} Low-discrepancy sequences ($\varphi^{-1}$ and Van der Corput) excel when concurrent clients compete for exclusive time slots or stateless client-side HTTP retry windows (deployed in \texttt{static/js/oasis\_golden\_scheduler.js}), but cannot prevent overflow in finite kernel FIFO buffers when arrival rate exceeds service capacity ($W < N\cdot t_{\mathrm{serv}}$).
