@@ -89,3 +89,11 @@ window.runOasisPhiBench = function () {
   console.table([diag]);
   return diag;
 };
+
+// Auto-diagnóstico rápido disponible en consola y terminal web via window.runOasisPhiBench()
+window.runOasisPhiBench = function () {
+  const sched = new window.OasisGoldenScheduler({ baseWindowMs: 120, maxWindowMs: 4000 });
+  const diag = sched.runBrowserDiagnostic(2048, 32);
+  console.table([diag]);
+  return diag;
+};
