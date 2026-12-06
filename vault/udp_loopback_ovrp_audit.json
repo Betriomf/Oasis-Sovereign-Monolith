@@ -1,0 +1,16 @@
+{
+  "environment": "macOS Darwin real UDP loopback sockets (127.0.0.1)",
+  "n_clients": 400,
+  "window_ms": 40.0,
+  "trials": 10,
+  "exp_backoff_jitter": {
+    "p99_mean_ms": 43.82,
+    "cpu_ns_per_op": 656.2,
+    "total_timeouts": 0
+  },
+  "phi_u64_o1": {
+    "p99_mean_ms": 46.66,
+    "cpu_ns_per_op": 1147.6,
+    "total_timeouts": 0
+  }
+}

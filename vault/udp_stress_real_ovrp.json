@@ -1,0 +1,15 @@
+{
+  "n_clients": 2500,
+  "window_ms": 80.0,
+  "trials": 8,
+  "exp_backoff_jitter": {
+    "p99_service_rtt_ms": 0.187,
+    "mean_service_rtt_ms": 0.123,
+    "mean_drop_pct": 0.0
+  },
+  "phi_u64_o1": {
+    "p99_service_rtt_ms": 0.281,
+    "mean_service_rtt_ms": 0.124,
+    "mean_drop_pct": 6.22
+  }
+}

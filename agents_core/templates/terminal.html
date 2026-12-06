@@ -2331,6 +2331,126 @@
 })();
 </script>
 
+
+<script id="oasis-polaris-direct-term">
+(function() {
+  const STORAGE_KEY = "oasis_polaris_case_v1";
+
+  function getCase() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {}; }
+    catch (_) { return {}; }
+  }
+
+  function setCase(obj) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(obj || {}));
+  }
+
+  function writeTerm(term, text, promptStr) {
+    const out = String(text || "").replace(/\r?\n/g, "\r\n");
+    if (term && typeof term.writeln === "function") {
+      term.writeln("\r\n" + out);
+      if (typeof term.write === "function" && promptStr) term.write(promptStr);
+    } else if (window.termSov && typeof window.termSov.writeln === "function") {
+      window.termSov.writeln("\r\n" + out);
+    }
+  }
+
+  async function handlePolarisLine(rawLine, term, promptStr) {
+    const trimmed = String(rawLine || "").trim();
+    if (!/^polaris(\s|$)/i.test(trimmed)) return false;
+
+    const rest = trimmed.replace(/^polaris/i, "").trim();
+    const low = rest.toLowerCase();
+    let c = getCase();
+
+    if (low === "sync-ovrp") {
+      try {
+        const r = await fetch("/v1/polaris/case", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+        const d = await r.json();
+        if (d && d.ovrp && d.ovrp.case) {
+          c = d.ovrp.case;
+          setCase(c);
+          writeTerm(term, "\x1b[32m✅ Ficha OVRP sincronizada desde vault/polaris_miriam_ovrp.json.\x1b[0m", promptStr);
+          return true;
+        }
+      } catch (e) {
+        writeTerm(term, "⚠️ Error al sincronizar OVRP: " + e.message, promptStr);
+        return true;
+      }
+    }
+
+    if (!rest || low === "show") {
+      if (!c.pathology && !c.molecular) {
+        try {
+          const r = await fetch("/v1/polaris/case", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+          const d = await r.json();
+          if (d && d.ovrp && d.ovrp.case) { c = d.ovrp.case; setCase(c); }
+        } catch (_) {}
+      }
+      const lines = [
+        "\x1b[36m🧭 [FICHA POLARIS ACTIVA · OVRP]:\x1b[0m",
+        "  • patologia : " + (c.pathology || "(sin definir)"),
+        "  • molecular : " + (c.molecular || "(sin definir)"),
+        "  • hipotesis : " + (c.hypothesis || "(sin definir)"),
+        "  • material  : " + (c.material || "(sin definir)"),
+        "  • objetivo  : " + (c.goal || "(sin definir)"),
+        "  • Subcomandos: polaris sync-ovrp | polaris set <patologia|molecular|hipotesis|material|objetivo> <texto> | polaris audit | polaris atp-check"
+      ];
+      writeTerm(term, lines.join("\n"), promptStr);
+      return true;
+    }
+
+    if (low.startsWith("set ")) {
+      const body = rest.slice(4).trim();
+      const sp = body.indexOf(" ");
+      const keyMap = { patologia: "pathology", molecular: "molecular", hipotesis: "hypothesis", material: "material", objetivo: "goal" };
+      const kRaw = (sp > 0 ? body.slice(0, sp) : body).toLowerCase();
+      const val = sp > 0 ? body.slice(sp + 1).trim() : "";
+      const field = keyMap[kRaw];
+      if (!field || !val) {
+        writeTerm(term, "Uso: polaris set <patologia|molecular|hipotesis|material|objetivo> <texto>", promptStr);
+      } else {
+        c[field] = val;
+        setCase(c);
+        writeTerm(term, "\x1b[32m✅ Polaris [" + kRaw + "] actualizado.\x1b[0m", promptStr);
+      }
+      return true;
+    }
+
+    const ep = low === "atp-check" ? "/v1/polaris/atp-check" : "/v1/polaris/audit";
+    try {
+      const r = await fetch(ep, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ case: c })
+      });
+      const d = await r.json();
+      writeTerm(term, "\x1b[32m" + (d.output || d.response || JSON.stringify(d)) + "\x1b[0m", promptStr);
+    } catch (e) {
+      writeTerm(term, "⚠️ Error al consultar " + ep + ": " + e.message, promptStr);
+    }
+    return true;
+  }
+
+  window.oasisHandlePolaris = handlePolarisLine;
+
+  // Interceptar cualquier envío de formulario o input de consola si existe
+  document.addEventListener("keydown", function(ev) {
+    if (ev.key !== "Enter") return;
+    const el = document.activeElement;
+    if (!el) return;
+    const val = typeof el.value === "string" ? el.value.trim() : "";
+    if (/^polaris(\s|$)/i.test(val)) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      el.value = "";
+      handlePolarisLine(val, window.termSov, "");
+    }
+  }, true);
+})();
+</script>
+
+  <script src="/static/js/oasis_golden_scheduler.js"></script>
 </body>
 </html>
 

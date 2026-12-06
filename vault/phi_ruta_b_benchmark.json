@@ -1,0 +1,98 @@
+{
+  "load_30pct": {
+    "exp_backoff_jitter": {
+      "p99_mean_ms": 67.55,
+      "p99_std_ms": 5.14,
+      "fail_pct": 0.0
+    },
+    "van_der_corput": {
+      "p99_mean_ms": 98.41,
+      "p99_std_ms": 0.19,
+      "fail_pct": 0.0
+    },
+    "phi_consec": {
+      "p99_mean_ms": 98.62,
+      "p99_std_ms": 0.19,
+      "fail_pct": 0.0
+    },
+    "phi_hash": {
+      "p99_mean_ms": 99.29,
+      "p99_std_ms": 0.33,
+      "fail_pct": 0.0
+    },
+    "ks_stat_phi_vs_eb": 0.4511,
+    "ks_p_value": 0.0
+  },
+  "load_50pct": {
+    "exp_backoff_jitter": {
+      "p99_mean_ms": 118.46,
+      "p99_std_ms": 10.53,
+      "fail_pct": 0.0
+    },
+    "van_der_corput": {
+      "p99_mean_ms": 98.66,
+      "p99_std_ms": 0.13,
+      "fail_pct": 0.0
+    },
+    "phi_consec": {
+      "p99_mean_ms": 98.91,
+      "p99_std_ms": 0.12,
+      "fail_pct": 0.0
+    },
+    "phi_hash": {
+      "p99_mean_ms": 98.88,
+      "p99_std_ms": 0.36,
+      "fail_pct": 0.0
+    },
+    "ks_stat_phi_vs_eb": 0.3157,
+    "ks_p_value": 0.0
+  },
+  "load_70pct": {
+    "exp_backoff_jitter": {
+      "p99_mean_ms": 172.88,
+      "p99_std_ms": 14.71,
+      "fail_pct": 0.0
+    },
+    "van_der_corput": {
+      "p99_mean_ms": 98.72,
+      "p99_std_ms": 0.1,
+      "fail_pct": 0.0
+    },
+    "phi_consec": {
+      "p99_mean_ms": 98.89,
+      "p99_std_ms": 0.07,
+      "fail_pct": 0.0
+    },
+    "phi_hash": {
+      "p99_mean_ms": 99.23,
+      "p99_std_ms": 0.21,
+      "fail_pct": 0.0
+    },
+    "ks_stat_phi_vs_eb": 0.2221,
+    "ks_p_value": 0.0
+  },
+  "load_90pct": {
+    "exp_backoff_jitter": {
+      "p99_mean_ms": 224.44,
+      "p99_std_ms": 12.32,
+      "fail_pct": 0.24
+    },
+    "van_der_corput": {
+      "p99_mean_ms": 98.85,
+      "p99_std_ms": 0.12,
+      "fail_pct": 0.0
+    },
+    "phi_consec": {
+      "p99_mean_ms": 99.02,
+      "p99_std_ms": 0.09,
+      "fail_pct": 0.0
+    },
+    "phi_hash": {
+      "p99_mean_ms": 99.29,
+      "p99_std_ms": 0.19,
+      "fail_pct": 0.0
+    },
+    "ks_stat_phi_vs_eb": 0.1969,
+    "ks_p_value": 0.0
+  }
+}
