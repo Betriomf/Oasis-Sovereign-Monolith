@@ -1,0 +1,18 @@
+{
+  "protocol": "OVRP-Phase2-Covariant-STAT+SYS-Rigid-Audit",
+  "dataset_sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+  "cov_matrix_sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+  "n_supernovae_total": 1448,
+  "n_cepheids_calibrators": 77,
+  "n_hubble_flow": 1371,
+  "scale_anchor_gap_mag_planck_vs_shoes": 0.16304,
+  "rigid_alpha_phi_apriori": 0.038294,
+  "extra_free_parameters_k": 0,
+  "chi2_cov_lcdm": 1321.0611,
+  "chi2_cov_phi_rigid": 1335.8041,
+  "delta_aic_bic": -14.7429,
+  "null_1000_mean_chi2": 1335.0291,
+  "null_1000_min_chi2": 1318.3563,
+  "empirical_p_value": 0.63,
+  "approved": false
+}

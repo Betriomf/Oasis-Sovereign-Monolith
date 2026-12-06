@@ -1,0 +1,14 @@
+{
+  "protocol": "OVRP-Phase3-MJD-Temporal-Aliasing-Audit",
+  "n_supernovae": 1448,
+  "harmonic_power_phi": 1.663121,
+  "harmonic_power_annual_365_25d": 0.063605,
+  "harmonic_power_sqrt2": 0.708523,
+  "null_1000_mean_power": 1.015355,
+  "null_1000_max_power": 7.035186,
+  "p_value_phi_aliasing": 0.207,
+  "p_value_annual_aliasing": 0.946,
+  "phase_split_delta_mu_mag": 0.00528,
+  "implied_delta_H0_km_s_Mpc": -0.164,
+  "temporal_aliasing_hypothesis_confirmed": false
+}

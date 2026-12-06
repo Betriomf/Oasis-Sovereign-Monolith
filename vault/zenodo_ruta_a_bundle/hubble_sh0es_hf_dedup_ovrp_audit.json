@@ -1,0 +1,13 @@
+{
+  "protocol": "OVRP-Phase4-SH0ES-HF-CID-Deduplicated-RestFrame-Audit",
+  "raw_hf_rows": 277,
+  "unique_cids": 238,
+  "obs_frame_mu_corr_phi_power": 0.000767,
+  "obs_frame_mu_corr_p_value": 0.847,
+  "rest_frame_mu_corr_phi_power": 0.008202,
+  "rest_frame_mu_corr_p_value": 0.206,
+  "rest_frame_raw_mB_phi_power": 0.02864,
+  "rest_frame_raw_mB_p_value": 0.006,
+  "rest_frame_implied_delta_H0_km_s_Mpc": -0.363,
+  "confirmed": false
+}
