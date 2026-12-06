@@ -200,6 +200,8 @@
     "hashes_for_bitcoin.txt": "1ba8ebe393bdba3c586f11cbecc94e34cfb6a0190d26a71f2faf16650f76e628",
     "hashes_for_bitcoin.txt.ots": "ddb84da8689aebc5a129c66dcc3961b2c21a25d4027485f498e8d0f54358d737",
     "hito_navier_stokes_lincos.md": "c8cba8fed6015ea67525e2fd06a8563e52879c8b3d82e96c60c3287cebc33f3d",
+    "hubble_covariant_ovrp_audit.json": "de1a2780311fe250c772e422c0dddb2c8bccef05dc209744629042e2ed76e3cf",
+    "hubble_mjd_aliasing_ovrp_audit.json": "ff10370584ae1d5916d40933375ef719e8b55c51b34e3e23ecc66c445015cc48",
     "hubble_pantheon_ovrp_audit.json": "c5ee62e4c1e7c1b3fb45c101f9e7de2efbabeeb03d56b1ec3ec3ce521474e714",
     "identity.json": "3a5e794cc33ca2eb74e24827d077057004a0d36dc2ab7a8a01189337a83986db",
     "local_ai_scout.json": "510d64558a432ce8d069472d5bdb128d9b06301a9b52459f2e7fd74208a3935e",
@@ -251,5 +253,5 @@
     "zenodo_deposition_receipt.json": "ddff504dd1ab5325095c358f413fd36b981bfecc15f562b3608cdb24feab1451",
     "zenodo_published_summary.md": "46cff224a4d5bf5c8e23024eb4f3c9aa1a447a97b98ce774b3fc09ce6fd1c233"
   },
-  "total": 250
+  "total": 252
 }
