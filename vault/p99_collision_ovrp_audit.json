@@ -1,0 +1,31 @@
+{
+  "protocol": "OVRP-Engineering-P99-Collision-Reconnection-Storm",
+  "n_nodes": 2048,
+  "n_slots": 64,
+  "window_ms": 100.0,
+  "candidate_phi_inv": {
+    "collisions": 1984,
+    "collision_rate": 0.96875,
+    "p99_latency_ms": 128.2471,
+    "mean_latency_ms": 68.6134
+  },
+  "control_sqrt2": {
+    "collisions": 1984,
+    "collision_rate": 0.96875,
+    "p99_latency_ms": 128.965,
+    "mean_latency_ms": 68.6084
+  },
+  "control_pi": {
+    "collisions": 1984,
+    "collision_rate": 0.96875,
+    "p99_latency_ms": 133.3558,
+    "mean_latency_ms": 70.0482
+  },
+  "control_exp_backoff_1000_mean_p99_ms": 686.0502,
+  "control_exp_backoff_1000_mean_collisions": 1986.37,
+  "control_random_phase_1000_mean_p99_ms": 130.7714,
+  "p99_reduction_vs_exp_backoff_pct": 81.31,
+  "p_value_vs_exp_backoff": 0.0,
+  "p_value_vs_random_phases": 0.063,
+  "verified": false
+}
