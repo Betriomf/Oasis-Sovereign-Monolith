@@ -1,0 +1,49 @@
+{
+  "protocol": "OVRP-Blind-Sensitivity-And-Null-Control",
+  "hardcoded_kappa_in_solver": false,
+  "runs": [
+    {
+      "n_grid": 16,
+      "steps": 120,
+      "dt": 0.1,
+      "seed": 101,
+      "kappa_emergent_phys": 0.463119,
+      "kappa_null_control": 1.738486
+    },
+    {
+      "n_grid": 24,
+      "steps": 150,
+      "dt": 0.08,
+      "seed": 202,
+      "kappa_emergent_phys": 0.399408,
+      "kappa_null_control": 1.849745
+    },
+    {
+      "n_grid": 32,
+      "steps": 180,
+      "dt": 0.05,
+      "seed": 303,
+      "kappa_emergent_phys": 0.552559,
+      "kappa_null_control": 2.287877
+    },
+    {
+      "n_grid": 48,
+      "steps": 200,
+      "dt": 0.04,
+      "seed": 404,
+      "kappa_emergent_phys": 0.528466,
+      "kappa_null_control": 2.517982
+    }
+  ],
+  "summary": {
+    "mean_kappa_phys": 0.485888,
+    "std_kappa_phys": 0.059697,
+    "cv_phys": 0.122863,
+    "mean_kappa_null": 2.098523,
+    "std_kappa_null": 0.317537,
+    "separation_sigma": 4.9911,
+    "sensitivity_pass": 0,
+    "null_control_clean": 1,
+    "certified_physical_constant": false
+  }
+}

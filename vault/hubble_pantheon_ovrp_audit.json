@@ -1,0 +1,31 @@
+{
+  "protocol": "OVRP-Hubble-PantheonPlus-Blind-Control",
+  "dataset_path": "vault/data/Pantheon+SH0ES.dat",
+  "dataset_sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+  "supernovae_count": 1590,
+  "lcdm_pure_chi2": 688.0164,
+  "candidate_phi": {
+    "constant": 1.618034,
+    "chi2": 684.7085,
+    "chi2_red": 0.431177,
+    "best_alpha": -0.027193,
+    "offset_M0": 43.067231
+  },
+  "control_sqrt2": {
+    "constant": 1.414214,
+    "chi2": 684.7085,
+    "chi2_red": 0.431177,
+    "best_alpha": -0.027577,
+    "offset_M0": 43.067388
+  },
+  "control_pi": {
+    "constant": 3.141593,
+    "chi2": 685.294,
+    "chi2_red": 0.431545,
+    "best_alpha": -0.015915,
+    "offset_M0": 43.062625
+  },
+  "control_random_25_mean_chi2": 684.9738,
+  "delta_chi2_phi_vs_lcdm": 3.3079,
+  "phi_beats_controls_statistically": false
+}
