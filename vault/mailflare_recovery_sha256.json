@@ -203,6 +203,7 @@
     "hubble_covariant_ovrp_audit.json": "de1a2780311fe250c772e422c0dddb2c8bccef05dc209744629042e2ed76e3cf",
     "hubble_mjd_aliasing_ovrp_audit.json": "ff10370584ae1d5916d40933375ef719e8b55c51b34e3e23ecc66c445015cc48",
     "hubble_pantheon_ovrp_audit.json": "c5ee62e4c1e7c1b3fb45c101f9e7de2efbabeeb03d56b1ec3ec3ce521474e714",
+    "hubble_sh0es_hf_dedup_ovrp_audit.json": "71b8fc5b690497d617ac2c9f9974edd0d7e051275fa0cf52cf2bf845072491be",
     "identity.json": "3a5e794cc33ca2eb74e24827d077057004a0d36dc2ab7a8a01189337a83986db",
     "local_ai_scout.json": "510d64558a432ce8d069472d5bdb128d9b06301a9b52459f2e7fd74208a3935e",
     "local_ai_scout.md": "ee74a9fab97aa423cf2599317ad753bbd2b51bd124c4744372b94879dab43515",
@@ -253,5 +254,5 @@
     "zenodo_deposition_receipt.json": "ddff504dd1ab5325095c358f413fd36b981bfecc15f562b3608cdb24feab1451",
     "zenodo_published_summary.md": "46cff224a4d5bf5c8e23024eb4f3c9aa1a447a97b98ce774b3fc09ce6fd1c233"
   },
-  "total": 252
+  "total": 253
 }
