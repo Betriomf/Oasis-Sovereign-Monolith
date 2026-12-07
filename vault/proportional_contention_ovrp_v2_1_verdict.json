@@ -1,0 +1,315 @@
+{
+  "preregistration_id": "PREREG-PROPORTIONAL-CONTENTION-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "0e8dcc46669a41c5510df3dfd44cee7a9e1848bd894e81d09227bde561063aa0",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "NO CONCLUYENTE",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "6d564f5865c9b453edd514975605bd45d7e7b1e9",
+        "unix_ts": 1796677723,
+        "subject": "prereg(proportional-contention-v2.1): OTS-stamped pre-registration for invariant 9:1 contention scaling [18, 36, 54, 72 VUs]"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_200_ok_delivery": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 32,
+    "range_min": 100.0,
+    "range_max": 100.0,
+    "threshold": 98.0
+  },
+  "proportional_tiers": [
+    {
+      "vus": 18,
+      "workers": 2,
+      "max_queue": 4,
+      "density_ratio": "9:1",
+      "measured_ratio_range": [
+        0.408052,
+        0.763946
+      ],
+      "mean_ratio": 0.6074,
+      "verdict": "CONFIRMADO",
+      "seeds": [
+        {
+          "seed": 15001,
+          "phi_p99_ms": 95.12,
+          "aws_p99_ms": 135.04,
+          "p99_ratio": 0.7044,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15002,
+          "phi_p99_ms": 94.26,
+          "aws_p99_ms": 231.0,
+          "p99_ratio": 0.4081,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15003,
+          "phi_p99_ms": 96.41,
+          "aws_p99_ms": 126.2,
+          "p99_ratio": 0.7639,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15004,
+          "phi_p99_ms": 95.81,
+          "aws_p99_ms": 165.31,
+          "p99_ratio": 0.5796,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15005,
+          "phi_p99_ms": 95.72,
+          "aws_p99_ms": 143.35,
+          "p99_ratio": 0.6677,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15006,
+          "phi_p99_ms": 94.88,
+          "aws_p99_ms": 170.13,
+          "p99_ratio": 0.5577,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15007,
+          "phi_p99_ms": 93.88,
+          "aws_p99_ms": 135.1,
+          "p99_ratio": 0.6949,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15008,
+          "phi_p99_ms": 94.79,
+          "aws_p99_ms": 196.4,
+          "p99_ratio": 0.4826,
+          "phi_ok_pct": 100.0
+        }
+      ]
+    },
+    {
+      "vus": 36,
+      "workers": 4,
+      "max_queue": 8,
+      "density_ratio": "9:1",
+      "measured_ratio_range": [
+        0.481565,
+        0.850243
+      ],
+      "mean_ratio": 0.6978,
+      "verdict": "NO CONCLUYENTE",
+      "seeds": [
+        {
+          "seed": 15001,
+          "phi_p99_ms": 98.05,
+          "aws_p99_ms": 115.32,
+          "p99_ratio": 0.8502,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15002,
+          "phi_p99_ms": 97.32,
+          "aws_p99_ms": 115.03,
+          "p99_ratio": 0.846,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15003,
+          "phi_p99_ms": 97.43,
+          "aws_p99_ms": 128.73,
+          "p99_ratio": 0.7569,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15004,
+          "phi_p99_ms": 97.9,
+          "aws_p99_ms": 140.52,
+          "p99_ratio": 0.6967,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15005,
+          "phi_p99_ms": 98.89,
+          "aws_p99_ms": 153.69,
+          "p99_ratio": 0.6434,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15006,
+          "phi_p99_ms": 99.39,
+          "aws_p99_ms": 162.78,
+          "p99_ratio": 0.6106,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15007,
+          "phi_p99_ms": 99.2,
+          "aws_p99_ms": 142.37,
+          "p99_ratio": 0.6968,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15008,
+          "phi_p99_ms": 98.48,
+          "aws_p99_ms": 204.5,
+          "p99_ratio": 0.4816,
+          "phi_ok_pct": 100.0
+        }
+      ]
+    },
+    {
+      "vus": 54,
+      "workers": 6,
+      "max_queue": 12,
+      "density_ratio": "9:1",
+      "measured_ratio_range": [
+        0.488455,
+        0.79116
+      ],
+      "mean_ratio": 0.6835,
+      "verdict": "CONFIRMADO",
+      "seeds": [
+        {
+          "seed": 15001,
+          "phi_p99_ms": 98.41,
+          "aws_p99_ms": 129.34,
+          "p99_ratio": 0.7609,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15002,
+          "phi_p99_ms": 97.55,
+          "aws_p99_ms": 123.3,
+          "p99_ratio": 0.7912,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15003,
+          "phi_p99_ms": 100.64,
+          "aws_p99_ms": 128.29,
+          "p99_ratio": 0.7845,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15004,
+          "phi_p99_ms": 98.07,
+          "aws_p99_ms": 137.4,
+          "p99_ratio": 0.7138,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15005,
+          "phi_p99_ms": 97.96,
+          "aws_p99_ms": 154.1,
+          "p99_ratio": 0.6357,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15006,
+          "phi_p99_ms": 97.2,
+          "aws_p99_ms": 160.3,
+          "p99_ratio": 0.6064,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15007,
+          "phi_p99_ms": 95.93,
+          "aws_p99_ms": 139.64,
+          "p99_ratio": 0.687,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15008,
+          "phi_p99_ms": 96.89,
+          "aws_p99_ms": 198.36,
+          "p99_ratio": 0.4885,
+          "phi_ok_pct": 100.0
+        }
+      ]
+    },
+    {
+      "vus": 72,
+      "workers": 8,
+      "max_queue": 16,
+      "density_ratio": "9:1",
+      "measured_ratio_range": [
+        0.61555,
+        0.810955
+      ],
+      "mean_ratio": 0.7023,
+      "verdict": "NO CONCLUYENTE",
+      "seeds": [
+        {
+          "seed": 15001,
+          "phi_p99_ms": 99.19,
+          "aws_p99_ms": 145.42,
+          "p99_ratio": 0.6821,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15002,
+          "phi_p99_ms": 99.11,
+          "aws_p99_ms": 138.75,
+          "p99_ratio": 0.7143,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15003,
+          "phi_p99_ms": 100.08,
+          "aws_p99_ms": 123.41,
+          "p99_ratio": 0.811,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15004,
+          "phi_p99_ms": 99.79,
+          "aws_p99_ms": 142.89,
+          "p99_ratio": 0.6984,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15005,
+          "phi_p99_ms": 99.81,
+          "aws_p99_ms": 151.74,
+          "p99_ratio": 0.6578,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15006,
+          "phi_p99_ms": 98.97,
+          "aws_p99_ms": 131.58,
+          "p99_ratio": 0.7522,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15007,
+          "phi_p99_ms": 98.62,
+          "aws_p99_ms": 143.59,
+          "p99_ratio": 0.6868,
+          "phi_ok_pct": 100.0
+        },
+        {
+          "seed": 15008,
+          "phi_p99_ms": 97.22,
+          "aws_p99_ms": 157.94,
+          "p99_ratio": 0.6156,
+          "phi_ok_pct": 100.0
+        }
+      ]
+    }
+  ]
+}
