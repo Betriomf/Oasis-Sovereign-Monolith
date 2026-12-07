@@ -1,0 +1,24 @@
+{
+  "preregistration_id": "PREREG-K6-CLOUD-DISTRIBUTED-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-K6-SCALE-CURVE-OVRP-V2.1-2026-12-07 (commit 220a201 -> 100 VUs mean 0.5625, 500 VUs local CPU contention REFUTADO)"
+  ],
+  "timestamp_utc": "2026-12-07T22:30:00Z",
+  "question": "Separating load generation onto distributed k6 Cloud external load zones (500 real virtual users) against an isolated remote bounded HTTP gateway (Oracle Cloud Always Free VM, 62 workers, queue depth 125) across N=5 independent runs, does per-client golden-ratio (phi^-1) dispatch + retry backoff eliminate local CPU context-switch distortion and achieve P99 latency ratio < 0.70x of AWS Decorrelated Jitter with >= 98.0% HTTP 200 completion?",
+  "quantitative_prediction": {
+    "min_independent_runs_N": 5,
+    "distributed_vus": 500,
+    "remote_gateway_workers": 62,
+    "remote_gateway_max_queue": 125,
+    "p99_latency_ratio_phi_over_aws_max": 0.70,
+    "min_200_ok_delivery_pct": 98.0
+  },
+  "refutation_threshold": "Any run where distributed k6 Cloud P99 latency ratio (phi^-1 / AWS Decorrelated Jitter) >= 0.70 (NO CONCLUYENTE if range straddles 0.70, REFUTADO if min >= 0.70) or HTTP 200 OK completion < 98.0%.",
+  "internal_control": "Identical 500-VU k6 Cloud workload executing AWS Decorrelated Jitter dispatch + retry backoff from the exact same cloud load zones against the exact same remote Oracle Cloud VM gateway.",
+  "datasets": [
+    "Distributed k6 Cloud external VUs -> Remote Oracle Cloud Always Free HTTP gateway (500 VUs x 5 paired runs)"
+  ],
+  "seeds": [14001, 14002, 14003, 14004, 14005],
+  "reproduction_command": "TARGET_URL=http://<ORACLE_VM_PUBLIC_IP>:8080/work python3 tools/k6_cloud_eval_ovrp_v2_1.py"
+}
