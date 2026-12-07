@@ -1,0 +1,26 @@
+{
+  "preregistration_id": "PREREG-C99-NATIVE-UDP-KERNEL-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-UDP-KERNEL-REAL-OVRP-V2.1-2026-12-07 (commit 1ef8250 -> REFUTADO Python user-space timer coalescing)",
+    "PREREG-C99-MICROKERNEL-OVRP-V2.1-2026-12-07 (commit 5868e43 -> 0.357-0.701 ns/op native C99 compute)",
+    "PREREG-CALIBRATED-ADMISSION-PHI-OVRP-V2.1-2026-12-07 (commit ad1f274 -> 100% 429 elimination, 100% 200 OK)"
+  ],
+  "timestamp_utc": "2026-12-07T21:45:00Z",
+  "question": "Eliminating Python interpreter and timer-coalescing overhead via pure C99 (-O3) POSIX UDP sockets against a bounded kernel receive buffer (SO_RCVBUF = 16 KB, 600 burst datagrams over a 15 ms dispatch window) across N=10 seeds, does native C99 golden-ratio pacing (phi^-1) achieve lower socket packet drop rate and lower P99 burst completion latency (< 0.90x) than native C99 AWS Decorrelated Jitter?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "burst_datagrams_per_seed": 600,
+    "socket_rcvbuf_bytes": 16384,
+    "dispatch_window_ms": 15.0,
+    "p99_latency_ratio_c99_phi_over_aws_max": 0.90,
+    "min_c99_phi_delivery_pct": 98.0
+  },
+  "refutation_threshold": "Any seed where C99 phi^-1 P99 latency >= 0.90 * C99 AWS Decorrelated Jitter (NO CONCLUYENTE if range straddles 0.90, REFUTADO if min >= 0.90) or packet delivery < 98.0%.",
+  "internal_control": "Native C99 (-O3) AWS Decorrelated Jitter executing inside the exact same binary, POSIX UDP socket pair, 16 KB SO_RCVBUF, 15 ms window, and N=10 seeds.",
+  "datasets": [
+    "Live macOS kernel POSIX UDP sockets driven directly from clang -O3 C99 binary (600 datagrams x 10 seeds)"
+  ],
+  "seeds": [11001, 11002, 11003, 11004, 11005, 11006, 11007, 11008, 11009, 11010],
+  "reproduction_command": "python3 tools/c99_native_udp_kernel_ovrp_v2_1.py"
+}
