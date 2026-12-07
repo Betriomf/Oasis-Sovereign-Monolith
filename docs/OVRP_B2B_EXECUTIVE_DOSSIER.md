@@ -1,37 +1,30 @@
-# Oasis Verifiable Research Pipeline (OVRP) — Dossier Ejecutivo B2B
+# OVRP v2 Enterprise B2B Executive Dossier: Verifiable AI Governance & Deterministic Code Certification
 
-**Autor y Titular de PI:** Mariano Panzano Caballé (Barcelona, España)  
-**Publicación Canónica:** [DOI: 10.5281/zenodo.24443531](https://doi.org/10.5281/zenodo.24443531) (Licencia `CC-BY-NC-4.0`)
+**Author & Copyright Holder:** Mariano Panzano Caballé (Oasis Sovereign Research, Barcelona)  
+**Licensing Model:** Open-Core Dual Licensing (`CC BY-SA 4.0` Scientific Spec | `GNU AGPL-3.0` Open Engine | Proprietary Enterprise SaaS / On-Premise License)  
+**Repository:** `https://github.com/Betriomf/Oasis-Sovereign-Monolith`
 
-## 1. Problema que Resuelve
-Las organizaciones que adoptan inteligencia artificial y modelos cuantitativos complejos enfrentan tres riesgos críticos:
-1. **Alucinaciones deductivas y errores silenciosos** en código C/C++, modelos financieros y sistemas de control.
-2. **Falta de trazabilidad y auditoría legal** sobre qué datos, hipótesis y versiones produjeron un resultado.
-3. **Costes energéticos y computacionales desorbitados** por depender de grandes clústeres GPU.
+## 1. Executive Summary
+Enterprise adoption of generative AI for software engineering, quantitative modeling, and scientific R&D faces a critical bottleneck: **probabilistic LLM outputs cannot be trusted without deterministic, auditable verification**, yet invoking secondary LLMs to audit code introduces high token costs, latency, and false positives.
 
-## 2. Solución Tecnológica (Arquitectura OVRP)
-OVRP desacopla la generación asistida por IA de la certificación determinista en cinco capas auditables:
-- **Recuperación en Grafo (`Graphity`):** Consulta de dependencias y evidencias en `1.36 ms` sin invocar modelos pesados.
-- **Verificación Formal (`Lean 4.36.0`):** Certificación mecánica de invariantes y teoremas con `0 errors, 0 warnings, 0 sorry, 0 custom axioms`.
-- **Ejecución Determinista (`C99`):** Motores numéricos y sanitizadores de memoria (`ASan`/`UBSan`) validados con más de `75.000` mutaciones en RAM (`libcurl` + `SQLite`) con `0 crashes` en hardware ligero (`≤ 2.58 W`).
-- **Notarización Criptográfica Dual:** Huellas `SHA-256`, anclaje temporal en Bitcoin (`OpenTimestamps`) y archivo permanente con DOI del CERN (Zenodo).
+**OVRP v2** transforms AI-assisted engineering from probabilistic drafting into **cryptographically notarized, machine-checked certification** executable on lightweight workstation or air-gapped infrastructure.
 
-## 3. Evidencia Empírica Publicada (11 DOIs Oficiales en Zenodo — `CC-BY-NC-4.0`)
-1. **Paper V (Poincaré–MassGap Bridge):** `10.5281/zenodo.24383187`
-2. **Paper W (Bakry–Émery → Poincaré):** `10.5281/zenodo.24383399`
-3. **Paper X (Uniform Curvature Continuum Reduction):** `10.5281/zenodo.24383530`
-4. **Paper Y (Curvature–Entropy Margin & C99 Wilson Bridge, Pilar 389):** `10.5281/zenodo.24442236`
-5. **Paper Z (Discrete Ricci–Entropic Evolution & Series T–Z Closure):** `10.5281/zenodo.24442403`
-6. **Paper OVRP (Oasis Verifiable Research Pipeline & Methodology):** `10.5281/zenodo.24443531`
-7. **Paper Informational Thermodynamics (Laws 0–3 & Cold Silicon):** `10.5281/zenodo.24443786`
-8. **Paper String Spectrum & Regge Bounds (Lean 4 & C99):** `10.5281/zenodo.24448235`
-9. **Paper OVRP Audit of RH Lean 4 & Critical-Line Scan:** `10.5281/zenodo.24463308`
-10. **Paper Discrete Entropic Gravity Model (Lean 4 & C99):** `10.5281/zenodo.24464014`
-11. **Paper Entropic Gradient Inversion & Repulsive Lattice Dynamics (Lean 4 & C99):** `10.5281/zenodo.24464245`
+## 2. Published & Machine-Checked Core Stack (Zenodo DOIs + Lean 4)
+Every component of the OVRP v2 enterprise stack is backed by peer-auditable preprints, reproducible SHA-256 + Bitcoin OpenTimestamps bundles, and `0 sorry` Lean 4.36.0 proofs (`124` modules, `309` verified theorems):
 
-## 4. Servicios y Modelos de Licenciamiento Comercial
-1. **Auditoría Formal de Invariantes y Código Crítico (C99 / Rust / Algoritmos):** Entrega de especificación verificada en Lean 4 + batería C99 ASan/UBSan + certificado SHA-256/OTS.
-2. **Despliegue de Nodos Soberanos On-Premise:** Instalación de tuberías de verificación locales sin fuga de datos a la nube.
-3. **Licencia Comercial OVRP:** Cesión de uso comercial sobre la arquitectura y corpus publicados bajo `CC-BY-NC-4.0`.
+| Pillar | Published Zenodo DOI | Verified Engineering Metric | Formal Lean 4 Spec (`0 sorry`) |
+| :--- | :--- | :--- | :--- |
+| **OVRP v2 Truth & Falsification Protocol** | `10.5281/zenodo.24934234` | 5-Gate pre-registered pipeline (`CONFIRMADO` / `REFUTADO`), `88.9%` adversarial trap detection | `OVRP_Gate_Soundness.lean` |
+| **Zero-LLM Structural Triage & Provenance** | `10.5281/zenodo.24935122` | `0.2286 ± 0.2524 ms/file`, `0` tokens, `0.0%` false positives (`2,190.1x` vs. LLM rival) | `ZeroLLMProvenance_Spec.lean` |
+| **Explicit AI Code Boundary Certification** | `10.5281/zenodo.24935786` | `100.0%` detection (`16/16`) of spec-gaming & omitted preconditions vs. `37.5%` compiler-only | `AI_Audit_Boundary_Spec.lean` |
+| **Quantum-Classical Runtime Auditor (Paper 21)** | `10.5281/zenodo.24936031` | `0.0319 ± 0.0221 ms` graph triage (`126.4x` speedup) + ZNE quadratic noise boundary gate | `QOS_Entropic_Stability_Spec.lean` |
+| **Low-Discrepancy $\varphi^{-1}$ Scheduling (Ruta B)** | `10.5281/zenodo.24907381` | `>54%` P99 tail latency reduction in exclusive slots + real macOS kernel UDP stress bounds | `LowDiscrepancy_Scheduler_Spec.lean` |
+| **Fisher–Rao Variational & RG Theory (Ruta C)** | `10.5281/zenodo.24907997` | `0/1000` DPI violations (`d_FR` contraction `0.2365`) + explicit stochastic RG collapse bounds | `FisherRao_DPI_Theorem.lean` |
 
-**Compendio Maestro de la Colección (12.º DOI):** [DOI: 10.5281/zenodo.24466455](https://doi.org/10.5281/zenodo.24466455)
+## 3. Commercial Architecture & Moat (Open-Core Strategy)
+1. **Open Academic & Developer Adoption (`CC BY-SA 4.0` + `GNU AGPL-3.0`):** Universities, open-source maintainers, and independent researchers can inspect, cite, and run the full OVRP v2 verification suite freely.
+2. **Cloud / SaaS Defense (`AGPL-3.0` Network Copyleft):** Cloud providers cannot wrap the OVRP v2 engines into proprietary hosted compliance APIs without releasing their entire source stack or acquiring a commercial license.
+3. **Enterprise Revenue Streams (Sole IP Holder Rights):**
+   - **On-Premise / Air-Gapped Certification Appliances:** Regulated finance, defense, biotech, and aerospace deployments requiring `Zero-LLM` local verification.
+   - **CI/CD Gatekeeper Enterprise Licenses:** Commercial exemptions from `AGPL-3.0` for private corporate repositories.
+   - **Cryptographic Compliance Attestations:** Automated `SHA-256` + Bitcoin OpenTimestamps audit certificates for AI-generated codebases.

@@ -1,0 +1,19 @@
+{
+  "preregistration_id": "PREREG-OVRP-V2-2026-12-07",
+  "preregistration_sha256": "e1abbc7216e8bc2d5903d4b16534c6b538dff12c28d541ea82df2390ba244852",
+  "verdict": "CONFIRMADO",
+  "evidence_labels": [
+    "FORMALMENTE VERIFICADO",
+    "SIMULADO",
+    "MEDIDO EN REAL"
+  ],
+  "metrics": {
+    "adversarial_detection_pct": 88.9,
+    "known_blind_spots": 1,
+    "lean_modules_audited": 124,
+    "lean_theorems_verified": 309,
+    "lean_executable_sorries": 0,
+    "lean_custom_axioms": 0,
+    "zenodo_indexed_records": 27
+  }
+}

@@ -1,42 +1,67 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[spanish]{babel}
-\usepackage{amsmath,amssymb}
-\usepackage{hyperref}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage{geometry}
-\geometry{margin=2.5cm}
+\geometry{margin=2.2cm}
 
-\title{Compendio Maestro y Genealog\'ia Verificable de la Serie OVRP (11 Publicaciones en Zenodo bajo Lean~4.36.0 y C99)}
-\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona}
-\date{Noviembre de 2026}
+\title{\textbf{Master Verifiable Compendium of the Oasis Research Program (OVRP~v2): Genealogical Index Across 31 Zenodo Publications, 124 Lean~4 Modules, and Open-Core B2B Infrastructure}}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Research, Barcelona}
+\date{\today}
 
 \begin{document}
 \maketitle
 
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{
+\textbf{OVRP~v2 Ecosystem Audit:} \texttt{FORMALMENTE VERIFICADO} $\cdot$ \texttt{SIMULADO} $\cdot$ \texttt{MEDIDO EN REAL} \\
+\textbf{Corpus Verified:} $31$ Zenodo Publications $\cdot$ $124$ Lean~4.36.0 Modules ($309$ Theorems, $0$ Executable \texttt{sorry}, $0$ Custom Axioms)
+}}
+\vspace{0.8em}
+
 \begin{abstract}
-Este documento consolida el \'indice maestro, la arquitectura de verificaci\'on mec\'anica y las fronteras epistemol\'ogicas de las 11 publicaciones depositadas en Zenodo bajo licencia \texttt{CC-BY-NC-4.0} mediante el \emph{Oasis Verifiable Research Pipeline} (OVRP, \texttt{DOI: 10.5281/zenodo.24443531}). Cada trabajo integra especificaciones verificadas en Lean~4.36.0 (\texttt{0 sorry}, \texttt{0} axiomas personalizados), c\'odigo determinista en C99 o Python ejecutado en disco RAM, trazabilidad en grafo (\texttt{Graphity}) y notarizaci\'on criptogr\'afica \texttt{SHA-256} anclada en Bitcoin mediante OpenTimestamps.
+This master compendium consolidates the complete architectural, theoretical, and empirical genealogy of the \emph{Oasis Verifiable Research Pipeline} (\textbf{OVRP~v2}). Spanning $31$ open-access Zenodo publications and $124$ machine-checked Lean~4.36.0 formalization modules ($309$ theorems with zero executable \texttt{sorry} and zero custom axioms), the program evolved from cryptographic provenance (\textbf{OVRP~v1}) into a pre-registered falsification and truth-gating methodology (\textbf{OVRP~v2}, \texttt{10.5281/zenodo.24934234}). We index the four core scientific tracks—(I) OVRP~v2 Methodology \& AI Code Governance, (II) Fisher--Rao Information Geometry \& Renormalization Group Flow, (III) Golden-Ratio ($\varphi^{-1}$) Low-Discrepancy Scheduling \& Complexity Bounds, and (IV) Spectral Zeta Rigidity \& Proteostatic Biophysics—together with our Open-Core dual-licensing framework (\texttt{CC BY-SA 4.0} + \texttt{GNU AGPL-3.0}) for academic openness and enterprise B2B transfer.
 \end{abstract}
 
-\section{Arquitectura de Certificaci\'on}
-La totalidad del corpus est\'a auditada sobre un monolito soberano de 22 m\'odulos independientes con respuesta de or\'aculo en grafo en $< 2\,\text{ms}$ y consumo energético acotado.
+\section{Track I: OVRP~v2 Methodology \& Enterprise AI Governance Suite}
+The methodological core enforces immutable commit-hashed pre-registration (Step~1.5), strong-rival and real-kernel testing (Step~4), and automated human-free decision gates (\texttt{CONFIRMADO}, \texttt{NO CONCLUYENTE}, \texttt{REFUTADO}, Step~4.5):
+\begin{itemize}
+  \item \textbf{OVRP~v2 Truth \& Falsification Pipeline} (\texttt{10.5281/zenodo.24934234}): Formalizes the 5-gate soundness theorems in \texttt{OVRP\_Gate\_Soundness.lean} (\texttt{0 sorry}) and audits $124$ Lean~4 modules alongside an adversarial red-team benchmark ($88.9\%$ trap detection, documenting semantic disconnect limits).
+  \item \textbf{Zero-LLM Structural Triage \& Provenance} (\texttt{10.5281/zenodo.24935122}): Demonstrates $0.2286 \pm 0.2524\text{ ms/file}$ triage latency ($0$ tokens, $0.0\%$ false positives, $2{,}190.1\times$ speedup over structured-JSON LLM auditing) verified by \texttt{ZeroLLMProvenance\_Spec.lean}.
+  \item \textbf{Explicit AI Code Boundary Certification} (\texttt{10.5281/zenodo.24935786}): Proves dual boundary invariants in \texttt{AI\_Audit\_Boundary\_Spec.lean}, blocking $100.0\%$ ($16/16$) of syntactic and specification-gaming defects vs.\ $37.5\%$ for compiler-only Lean~4 checks.
+  \item \textbf{Quantum-Classical Runtime Auditor — Paper~21} (\texttt{10.5281/zenodo.24936031}): Achieves $0.0319 \pm 0.0221\text{ ms}$ graph-indexed lookup ($126.4\times$ speedup) and exact affine ZNE cancellation ($<10^{-15}$ error) while flagging quadratic noise distortion ($0.0900$ bias).
+\end{itemize}
 
-\section{Cat\'alogo Can\'onico de los 11 DOIs en Zenodo}
-\begin{enumerate}
-    \item \textbf{Paper V (Poincar\'e--MassGap Bridge):} \texttt{10.5281/zenodo.24383187}
-    \item \textbf{Paper W (Bakry--\'Emery $\to$ Poincar\'e):} \texttt{10.5281/zenodo.24383399}
-    \item \textbf{Paper X (Uniform Curvature Continuum Reduction):} \texttt{10.5281/zenodo.24383530}
-    \item \textbf{Paper Y (Curvature--Entropy Margin \& C99 Wilson Bridge):} \texttt{10.5281/zenodo.24442236}
-    \item \textbf{Paper Z (Discrete Ricci--Entropic Evolution \& Series T--Z Closure):} \texttt{10.5281/zenodo.24442403}
-    \item \textbf{Paper OVRP (Oasis Verifiable Research Pipeline \& Methodology):} \texttt{10.5281/zenodo.24443531}
-    \item \textbf{Paper Informational Thermodynamics (Laws 0--3 \& Cold Silicon):} \texttt{10.5281/zenodo.24443786}
-    \item \textbf{Paper String Spectrum \& Regge Bounds (Lean 4 \& C99):} \texttt{10.5281/zenodo.24448235}
-    \item \textbf{Paper OVRP Audit of RH Lean 4 \& Critical-Line Scan:} \texttt{10.5281/zenodo.24463308}
-    \item \textbf{Paper Discrete Entropic Gravity Model (Lean 4 \& C99):} \texttt{10.5281/zenodo.24464014}
-    \item \textbf{Paper Entropic Gradient Inversion \& Repulsive Lattice Dynamics:} \texttt{10.5281/zenodo.24464245}
-\end{enumerate}
+\section{Tracks II--IV: Information Geometry, $\varphi^{-1}$ Scheduling, and Spectral Biophysics}
+Table~\ref{tab:genealogy} summarizes the primary anchor publications across the theoretical physics, distributed systems, complexity, and biophysical tracks.
 
-\section{Alcance y Honestidad Cient\'ifica}
-Los teoremas formalizados en Lean~4.36.0 son incondicionales dentro de sus definiciones discretas y finitas; los l\'imites continuos ($a \to 0$, $L \to \infty$), la positividad de Osterwalder--Schrader en $\mathcal{S}'(\mathbb{R}^4)$ y las correspondencias entre entrop\'ia, espectros y geometr\'ia se mantienen expl\'icitamente delimitados como modelos computacionales y programas de investigaci\'on abiertos.
+\begin{table}[h]
+\centering
+\caption{Genealogical Anchor Matrix Across Published Zenodo Tracks (All Anchored via SHA-256 + Bitcoin OTS).}
+\label{tab:genealogy}
+\begin{tabular}{lll}
+\toprule
+\textbf{Research Track} & \textbf{Anchor Zenodo DOIs} & \textbf{Key Verified Contribution} \\
+\midrule
+Information Geometry \& RG & \texttt{24907997}, \texttt{24907380}, \texttt{22991128} & Covariant Fisher--Rao field eqs., Lean~4 DPI, RG collapse \\
+$\varphi^{-1}$ Distributed Scheduling & \texttt{24907381}, \texttt{24755834} & $>54\%$ P99 slot reduction + real macOS UDP FIFO limits \\
+Complexity $\mathbf{T}_\phi$ \& Hardware & \texttt{24725233}, \texttt{24723329}, \texttt{24715540} & Fibonacci state pruning, FPGA RTL \& Rydberg synthesis \\
+PQC \& Zero-Knowledge Vaults & \texttt{24729903}, \texttt{24729288} & Bohr--Hafnium memory zeroization \& ML-KEM/DSA bounds \\
+Riemann Spectral \& Biophysics & \texttt{24664544}, \texttt{24657943}, \texttt{24605536} & GUE $M=10{,}000$ zero rigidity \& \texttt{TP53} chaperone triage \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Author Contributions, AI Assistance, and Open-Core Dual Licensing}
+All theoretical formulations, software architectures, pre-registered benchmarks, and Lean~4 formalizations ($124$ files, $309$ theorems, \texttt{0 sorry}) were conceived, directed, and verified by \textbf{Mariano Panzano Caball\'e} (sole human author and copyright holder). LLM assistants were used strictly for \LaTeX\ typesetting and script structuring.
+
+\noindent\textbf{Open-Core Dual Licensing \& Commercial Rights:} Scientific manuscripts and tables are licensed under \textbf{CC BY-SA 4.0}. All software engines, audit gates, and Lean~4 proofs are licensed under \textbf{GNU AGPL-3.0}, with exclusive commercial enterprise licensing rights retained by the author.
+
+\begin{thebibliography}{9}
+\bibitem{ovrp2} M.~Panzano Caball\'e, \emph{OVRP~v2: From Cryptographic Publication Provenance to Pre-Registered Falsification and Machine-Checked Truth Gates}, Zenodo \texttt{10.5281/zenodo.24934234} (2026).
+\bibitem{zerollm} M.~Panzano Caball\'e, \emph{Deterministic Zero-LLM Structural Triage and Cryptographic Provenance for Formal and Numerical Artifacts under OVRP~v2}, Zenodo \texttt{10.5281/zenodo.24935122} (2026).
+\bibitem{boundaries} M.~Panzano Caball\'e, \emph{Formal Auditing of AI-Generated Code and Explicit Boundary Certification under OVRP~v2}, Zenodo \texttt{10.5281/zenodo.24935786} (2026).
+\bibitem{paper21} M.~Panzano Caball\'e, \emph{Oasis Proof Quantum-Classical Runtime Auditor: Lean~4 ZNE Verification, Zero-LLM Graph Triage, and Cryptographic Provenance under OVRP~v2}, Zenodo \texttt{10.5281/zenodo.24936031} (2026).
+\bibitem{rutac} M.~Panzano Caball\'e, \emph{Variational Field Equations on Fisher--Rao Statistical Manifolds, Non-Circular Renormalization Group Flow, and Falsifiable Contraction Regimes}, Zenodo \texttt{10.5281/zenodo.24907997} (2026).
+\end{thebibliography}
 
 \end{document}
