@@ -1,0 +1,18 @@
+{
+  "preregistration_id": "PREREG-AI-AUDIT-BOUNDARIES-2026-12-07",
+  "timestamp_utc": "2026-12-07T14:25:00Z",
+  "question": "Does explicit boundary declaration enforcement (zeroSorryOrCustomAxioms AND explicitBoundaryDeclared) detect >= 90% of specification-gaming and boundary-omission defects in AI-generated formal artifacts compared to a compiler-only Lean 4 baseline?",
+  "quantitative_prediction": {
+    "boundary_audit_detection_min_pct": 90.0,
+    "boundary_audit_false_positive_max_pct": 0.0,
+    "compiler_only_rival_detection_max_pct": 50.0
+  },
+  "refutation_threshold": "Boundary-aware auditor detection < 90.0%, false-positive rate > 0.0%, or failure to improve over compiler-only Lean 4 checking on specification-gaming benchmarks.",
+  "strong_rival": "Compiler-Only Formal Verifier (accepts any artifact that compiles with 0 sorry and 0 custom axioms without verifying boundary preconditions or theorem alignment).",
+  "datasets": [
+    "formal_proofs/AI_Audit_Boundary_Spec.lean",
+    "Synthetic 20-artifact AI-code boundary benchmark (seeds fixed)"
+  ],
+  "seed": 2026,
+  "reproduction_command": "python3 tools/ai_audit_boundaries_ovrp_v2.py"
+}

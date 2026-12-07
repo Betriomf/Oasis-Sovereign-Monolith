@@ -1,0 +1,25 @@
+{
+  "preregistration_id": "PREREG-AI-AUDIT-BOUNDARIES-2026-12-07",
+  "preregistration_sha256": "5c88d2d692873bc01aa094241cd39034a9023c7903cd466f052c0b4f255d875a",
+  "verdict": "CONFIRMADO",
+  "evidence_labels": [
+    "FORMALMENTE VERIFICADO",
+    "SIMULADO",
+    "MEDIDO EN REAL"
+  ],
+  "benchmark_summary": {
+    "total_artifacts": 20,
+    "valid_artifacts": 4,
+    "defective_artifacts": 16,
+    "ovrp_boundary_auditor": {
+      "defects_caught": 16,
+      "detection_rate_pct": 100.0,
+      "false_positive_rate_pct": 0.0
+    },
+    "compiler_only_rival": {
+      "defects_caught": 6,
+      "detection_rate_pct": 37.5,
+      "false_positive_rate_pct": 0.0
+    }
+  }
+}

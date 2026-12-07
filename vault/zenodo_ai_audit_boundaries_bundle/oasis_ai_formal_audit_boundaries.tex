@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
+
+\title{\textbf{Formal Auditing of AI-Generated Code and Explicit Boundary Certification under OVRP~v2}}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Research, Barcelona \\ \small (Companion Study to OVRP~v2 DOI: 10.5281/zenodo.24934234 and Zero-LLM Provenance DOI: 10.5281/zenodo.24935122)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{
+\textbf{OVRP~v2 Evidence Labels:} \texttt{FORMALMENTE VERIFICADO} $\cdot$ \texttt{SIMULADO} $\cdot$ \texttt{MEDIDO EN REAL} \\
+\textbf{Gate Verdict (Step~4.5):} \texttt{CONFIRMADO} \quad \textbf{Preregistration:} \texttt{PREREG-AI-AUDIT-BOUNDARIES-2026-12-07}
+}}
+\vspace{0.8em}
+
+\begin{abstract}
+Large-scale synthesis of formal proofs and safety-critical code by Large Language Models (LLMs) shifts the verification bottleneck from initial compilation to specification alignment and boundary auditing. A proof module that compiles cleanly in Lean~4 with zero \texttt{sorry} can still fail in production if the AI agent engages in specification gaming (e.g., proving a trivial tautology) or omits physical and operational boundary conditions. Extending recent work on formal specification synthesis (\texttt{arXiv:2612.01482v1}) and control-boundary security (\texttt{arXiv:2612.04847v1}), we formalize \textbf{Explicit Boundary Certification} (\texttt{AI\_Audit\_Boundary\_Spec.lean}, \texttt{0 sorry}) within \textbf{OVRP~v2}. Under a commit-hashed pre-registration, we evaluate our dual-predicate auditor against a compiler-only Lean~4 baseline across $20$ AI-generated code artifacts ($16$ defective, $4$ valid), achieving $100.0\%$ defect detection ($0.0\%$ false positives) versus $37.5\%$ detection for compiler-only verification.
+\end{abstract}
+
+\section{Formal Specification of Explicit Boundary Certification}
+In complex formal and numerical pipelines, kernel type-checking is a necessary condition for deductive validity, but it does not prevent an upstream generative model from silently dropping required preconditions.
+
+\begin{definition}[Boundary-Verified Audit State]
+An artifact $c$ satisfies \texttt{boundaryVerified(c)} iff two independent Boolean invariants hold simultaneously: (i) \texttt{c.zeroSorryOrCustomAxioms = true} (zero \texttt{sorry} placeholders and zero ad-hoc axioms), and (ii) \texttt{c.explicitBoundaryDeclared = true} (all required physical, asymptotic, and operational boundary conditions are explicitly bound in the specification without trivial tautologies).
+\end{definition}
+
+\begin{theorem}[Composite Audit Soundness]
+In \texttt{formal\_proofs/AI\_Audit\_Boundary\_Spec.lean} (\texttt{0 errors, 0 warnings, 0 sorry}), the conjunction \texttt{c.zeroSorryOrCustomAxioms = true $\wedge$ c.explicitBoundaryDeclared = true} is both necessary and sufficient for \texttt{boundaryVerified(c)}. Consequently, compiler acceptance alone is strictly insufficient whenever required boundary preconditions are omitted.
+\end{theorem}
+
+\section{Pre-Registered Benchmark vs.\ Compiler-Only Baseline}
+Following Step~1.5 and Step~4 of OVRP~v2, the benchmark corpus and refutation criteria were committed in \texttt{PREREG-AI-AUDIT-BOUNDARIES-2026-12-07} prior to execution. The benchmark comprises $4$ valid modules, $6$ modules with syntactic/axiomatic defects (\texttt{sorry} or custom \texttt{axiom}), and $10$ specification-gaming modules that compile with zero \texttt{sorry} while proving trivial tautologies (\texttt{: True}) or omitting mandatory boundary hypotheses.
+
+\begin{table}[h]
+\centering
+\caption{Pre-Registered Defect Detection Across $20$ AI-Generated Formal Artifacts ($16$ Defective, $4$ Valid).}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Audit Mechanism} & \textbf{Syntactic Traps} & \textbf{Boundary / Spec-Gaming} & \textbf{Total Detection} & \textbf{False Positives} \\
+\midrule
+OVRP~v2 Boundary Auditor & $6/6$ ($100\%$) & $10/10$ ($100\%$) & \textbf{16/16 (100.0\%)} & \textbf{0.0\%} \\
+Compiler-Only Lean~4 (Rival) & $6/6$ ($100\%$) & $0/10$ ($0\%$) & $6/16$ ($37.5\%$) & $0.0\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Honest Scope Boundary:} While explicit boundary declaration eliminates syntactic and structural specification gaming, verifying whether the declared mathematical boundary accurately models a real-world physical or regulatory environment still requires domain-expert review during Step~1.5 pre-registration.
+
+\section*{Author Contributions, AI Assistance, and Open-Core Dual Licensing}
+Conceived, implemented, and verified by \textbf{Mariano Panzano Caball\'e} (sole human author and copyright holder). LLM assistance was restricted to \LaTeX\ typesetting; all Lean~4 proofs (\texttt{0 sorry}) and benchmark scripts were verified by the author.
+
+\noindent\textbf{Open-Core Dual Licensing \& Commercial Rights:} Scientific text and tables are licensed under \textbf{CC BY-SA 4.0}. Software boundary auditors and Lean~4 specifications are licensed under \textbf{GNU AGPL-3.0}, with exclusive commercial enterprise licensing rights retained by the author.
+
+\begin{thebibliography}{9}
+\bibitem{panzano_ovrp2} M.~Panzano Caball\'e, \emph{OVRP~v2: From Cryptographic Publication Provenance to Pre-Registered Falsification and Machine-Checked Truth Gates}, Zenodo \texttt{10.5281/zenodo.24934234} (2026).
+\bibitem{panzano_zerollm} M.~Panzano Caball\'e, \emph{Deterministic Zero-LLM Structural Triage and Cryptographic Provenance for Formal and Numerical Artifacts under OVRP~v2}, Zenodo \texttt{10.5281/zenodo.24935122} (2026).
+\bibitem{zhang2026spec} W.~Zhang et al., \emph{SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task}, \texttt{arXiv:2612.01482v1} (2026).
+\bibitem{promptinj2026} \emph{Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies}, \texttt{arXiv:2612.04847v1} (2026).
+\end{thebibliography}
+
+\end{document}
