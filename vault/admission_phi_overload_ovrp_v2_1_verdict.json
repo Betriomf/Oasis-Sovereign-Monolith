@@ -1,0 +1,181 @@
+{
+  "preregistration_id": "PREREG-ADMISSION-PHI-OVERLOAD-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "5838ce14643cd279d20b1b8464c9402e9404a42d24f1f9b9ee40bfcee4a27409",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "REFUTADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "3894e94ee47e6d7ff4f330f39267ea447750c0c1",
+        "unix_ts": 1796674025,
+        "subject": "prereg(admission-phi-v2.1): OTS-stamped pre-registration for Token-Bucket + phi^-1 admission control under 72-agent overload"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "NO CONCLUYENTE",
+    "reason": "RANGE_CROSSES_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 0.477183,
+    "range_max": 1.298527,
+    "threshold": 0.75
+  },
+  "gate_200_ok_delivery": {
+    "verdict": "NO CONCLUYENTE",
+    "reason": "RANGE_CROSSES_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 93.06,
+    "range_max": 100.0,
+    "threshold": 95.0
+  },
+  "summary_stats": {
+    "mean_ratio": 0.9311,
+    "min_ratio": 0.4772,
+    "max_ratio": 1.2985,
+    "total_phi_429_retries": 589,
+    "total_rival_429_retries": 453,
+    "http_429_reduction_pct": -30.02,
+    "min_phi_ok_pct": 93.06
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "ADMISSION_PHI_C1_P99_RATIO",
+      "statement": "Token-Bucket + phi^-1 P99 ratio over unthrottled AWS Jitter under 72-agent overload across N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "NO CONCLUYENTE",
+      "range": [
+        0.477183,
+        1.298527
+      ]
+    },
+    {
+      "claim_id": "ADMISSION_PHI_C2_429_COLLAPSE",
+      "statement": "HTTP 429 overload rejection reduction >= 70.0% across all 720 agent requests.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "REFUTADO",
+      "measured_reduction_pct": -30.02
+    },
+    {
+      "claim_id": "ADMISSION_PHI_C3_DELIVERY_FLOOR",
+      "statement": "HTTP 200 OK completion >= 95.0% across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "NO CONCLUYENTE",
+      "range": [
+        93.06,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 7001,
+      "phi_admission_p99_ms": 347.9,
+      "rival_p99_ms": 729.07,
+      "p99_ratio_phi_over_rival": 0.4772,
+      "phi_429_retries": 56,
+      "rival_429_retries": 43,
+      "phi_ok_pct": 94.44,
+      "rival_ok_pct": 93.06
+    },
+    {
+      "seed": 7002,
+      "phi_admission_p99_ms": 243.22,
+      "rival_p99_ms": 248.75,
+      "p99_ratio_phi_over_rival": 0.9778,
+      "phi_429_retries": 60,
+      "rival_429_retries": 37,
+      "phi_ok_pct": 100.0,
+      "rival_ok_pct": 84.72
+    },
+    {
+      "seed": 7003,
+      "phi_admission_p99_ms": 321.33,
+      "rival_p99_ms": 436.74,
+      "p99_ratio_phi_over_rival": 0.7357,
+      "phi_429_retries": 46,
+      "rival_429_retries": 50,
+      "phi_ok_pct": 98.61,
+      "rival_ok_pct": 87.5
+    },
+    {
+      "seed": 7004,
+      "phi_admission_p99_ms": 287.18,
+      "rival_p99_ms": 272.97,
+      "p99_ratio_phi_over_rival": 1.0521,
+      "phi_429_retries": 58,
+      "rival_429_retries": 48,
+      "phi_ok_pct": 98.61,
+      "rival_ok_pct": 90.28
+    },
+    {
+      "seed": 7005,
+      "phi_admission_p99_ms": 258.5,
+      "rival_p99_ms": 241.09,
+      "p99_ratio_phi_over_rival": 1.0722,
+      "phi_429_retries": 54,
+      "rival_429_retries": 44,
+      "phi_ok_pct": 95.83,
+      "rival_ok_pct": 88.89
+    },
+    {
+      "seed": 7006,
+      "phi_admission_p99_ms": 296.58,
+      "rival_p99_ms": 294.78,
+      "p99_ratio_phi_over_rival": 1.0061,
+      "phi_429_retries": 70,
+      "rival_429_retries": 49,
+      "phi_ok_pct": 98.61,
+      "rival_ok_pct": 83.33
+    },
+    {
+      "seed": 7007,
+      "phi_admission_p99_ms": 349.07,
+      "rival_p99_ms": 268.82,
+      "p99_ratio_phi_over_rival": 1.2985,
+      "phi_429_retries": 60,
+      "rival_429_retries": 66,
+      "phi_ok_pct": 93.06,
+      "rival_ok_pct": 84.72
+    },
+    {
+      "seed": 7008,
+      "phi_admission_p99_ms": 280.29,
+      "rival_p99_ms": 347.8,
+      "p99_ratio_phi_over_rival": 0.8059,
+      "phi_429_retries": 78,
+      "rival_429_retries": 25,
+      "phi_ok_pct": 98.61,
+      "rival_ok_pct": 95.83
+    },
+    {
+      "seed": 7009,
+      "phi_admission_p99_ms": 245.49,
+      "rival_p99_ms": 269.69,
+      "p99_ratio_phi_over_rival": 0.9103,
+      "phi_429_retries": 63,
+      "rival_429_retries": 56,
+      "phi_ok_pct": 94.44,
+      "rival_ok_pct": 94.44
+    },
+    {
+      "seed": 7010,
+      "phi_admission_p99_ms": 259.72,
+      "rival_p99_ms": 266.37,
+      "p99_ratio_phi_over_rival": 0.975,
+      "phi_429_retries": 44,
+      "rival_429_retries": 35,
+      "phi_ok_pct": 98.61,
+      "rival_ok_pct": 88.89
+    }
+  ]
+}
