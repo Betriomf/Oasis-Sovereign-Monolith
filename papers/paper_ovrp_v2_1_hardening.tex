@@ -1,0 +1,63 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\title{\textbf{OVRP~v2.1: Chronologically Sealed Pre-Registration, Range-Based Verdict Gating, and Claim-Level Evidence Provenance}}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Research, Barcelona \\ \small (Methodological Hardening Release Linked to OVRP~v2.0 DOI: 10.5281/zenodo.24934234)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{
+\textbf{OVRP~v2.1 Global Verdict:} \texttt{CONFIRMADO} \quad \textbf{Preregistration:} \texttt{PREREG-OVRP-V2.1-HARDENING-2026-12-07} \\
+\textbf{Git Commit Chronology:} Verified (\texttt{270f76e} $\prec$ \texttt{b603ef7}) \quad \textbf{Zero-Regression Guard:} $124$ Lean~4 Modules ($309$ Theorems, $0$ Broken)
+}}
+\vspace{0.8em}
+
+\begin{abstract}
+Following an external methodological audit of \textbf{OVRP~v2.0} (\texttt{10.5281/zenodo.24934234}), we introduce and empirically validate \textbf{OVRP~v2.1}, a six-point structural hardening that enforces strict operational compliance between protocol specification and executable code. Specifically, OVRP~v2.1 implements: (1) an isolated, version-hashed verdict engine (\texttt{ovrp\_v2\_1\_verdict\_engine.py}) decoupled from self-audit files, (2) mandatory internal baseline controls (capping un-controlled runs at \texttt{NO CONCLUYENTE}), (3) cryptographically timestamped pre-registration commits (\texttt{ots stamp}) strictly preceding execution commits in Git history, (4) multi-seed worst-case range gating ($[\min, \max]$ across $N \ge 10$ seeds), (5) automated environment and seed manifests, and (6) claim-level rather than paper-level evidence badges. Against an OVRP~v2.0 mean-based internal control, v2.1 downgrades borderline range-crossing runs ($[0.7424, 1.0810]\text{ ms}$ vs.\ $1.00\text{ ms}$ threshold) from \texttt{CONFIRMADO} to \texttt{NO CONCLUYENTE} while preserving $100\%$ backward compatibility across $124$ Lean~4 modules.
+\end{abstract}
+
+\section{Six-Point Architectural Hardening}
+While OVRP~v2.0 established pre-registration and automated decision gates, external review identified that co-committing pre-registrations with verdicts and relying on single-scalar averages could still mask borderline variance. OVRP~v2.1 resolves all six structural gaps without breaking existing v2.0 artifacts:
+\begin{enumerate}
+  \item \textbf{Chronological Commit \& OTS Proof:} Pre-registration \texttt{PREREG-OVRP-V2.1-HARDENING-2026-12-07} was committed and Bitcoin-timestamped in commit \texttt{270f76e} prior to authoring the verdict engine in commit \texttt{b603ef7}; \texttt{verify\_prereg\_chronology()} enforces this ordering automatically.
+  \item \textbf{Isolated Verdict Engine:} Rule evaluation depends solely on experimental run arrays and preregistered thresholds, eliminating file-existence proxies.
+  \item \textbf{Mandatory Internal Control:} Any run lacking a paired internal control baseline under identical seeds is capped at \texttt{NO CONCLUYENTE}.
+  \item \textbf{Worst-Case $[\min, \max]$ Range Gating ($N=10$ Seeds):} Every seed $s \in \{1001,\dots,1010\}$ must satisfy the threshold; if $[\min, \max]$ straddles the threshold, the verdict degrades to \texttt{NO CONCLUYENTE}.
+  \item \textbf{Deterministic Environment Manifest:} Captures Python~3.14, Lean~4.36.0, OS architecture, engine SHA-256, and single-command reproduction metadata (\texttt{vault/ovrp\_v2\_1\_env\_manifest.json}).
+  \item \textbf{Claim-Level Evidence Tagging:} Each scientific claim carries its own verified evidence classification (Table~\ref{tab:claims}).
+\end{enumerate}
+
+\begin{table}[h]
+\centering
+\caption{Claim-Level Evidence Matrix and Comparative Gate Evaluation (OVRP~v2.0 vs.\ OVRP~v2.1).}
+\label{tab:claims}
+\begin{tabular}{llcc}
+\toprule
+\textbf{Claim / Test Scenario} & \textbf{Evidence Level} & \textbf{OVRP~v2.0} & \textbf{OVRP~v2.1} \\
+\midrule
+\texttt{C1}: Pre-reg commit precedes engine (\texttt{270f76e} $\prec$ \texttt{b603ef7}) & \texttt{MEDIDO EN REAL} & Unchecked & \textbf{Verified (True)} \\
+\texttt{C2}: Borderline range $[0.7424, 1.0810]\text{ ms}$ vs.\ $1.00\text{ ms}$ & \texttt{SIMULADO} & \texttt{CONFIRMADO} & \textbf{NO CONCLUYENTE} \\
+\texttt{C3}: Valid latency $[0.35, 0.53]\text{ ms}$ without internal control & \texttt{SIMULADO} & \texttt{CONFIRMADO} & \textbf{NO CONCLUYENTE} \\
+\texttt{C4}: Zero regression across $124$ Lean~4 modules ($309$ thms) & \texttt{FORMALMENTE VERIFICADO} & Pass & \textbf{Pass (0 broken)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Author Contributions, AI Assistance, and Open-Core Dual Licensing}
+Conceived, implemented, and verified by \textbf{Mariano Panzano Caball\'e} (sole human author and copyright holder). LLM assistance was used strictly for \LaTeX\ typesetting; all engine code, multi-seed runs, and zero-regression Lean~4 checks were executed and verified by the author.
+
+\noindent\textbf{Open-Core Dual Licensing \& Commercial Rights:} Scientific text and tables are licensed under \textbf{CC BY-SA 4.0}. Software verdict engines and verification scripts are licensed under \textbf{GNU AGPL-3.0}, with exclusive commercial enterprise licensing rights retained by the author.
+
+\begin{thebibliography}{9}
+\bibitem{panzano_ovrp2} M.~Panzano Caball\'e, \emph{OVRP~v2: From Cryptographic Publication Provenance to Pre-Registered Falsification and Machine-Checked Truth Gates}, Zenodo \texttt{10.5281/zenodo.24934234} (2026).
+\bibitem{panzano_compendium} M.~Panzano Caball\'e, \emph{Master Verifiable Compendium of the Oasis Research Program (OVRP~v2)}, Zenodo \texttt{10.5281/zenodo.24936323} (2026).
+\bibitem{konnov2026} I.~Konnov, \emph{Who Checks the Model Checkers: Hardened Testing of TLA+ Tools}, \texttt{arXiv:2612.06013v1} (2026).
+\end{thebibliography}
+
+\end{document}
