@@ -1,0 +1,24 @@
+{
+  "preregistration_id": "PREREG-C99-CPU-ENERGY-EFFICIENCY-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-C99-MICROKERNEL-OVRP-V2.1-2026-12-07 (commit 5868e43 -> 0.357-0.701 ns/op wall-clock)",
+    "PREREG-PROPORTIONAL-CONTENTION-OVRP-V2.1-2026-12-07 (commit 72364d2 -> invariant ~0.61-0.70x P99 ratio across 9:1 density)"
+  ],
+  "timestamp_utc": "2026-12-07T22:45:00Z",
+  "question": "Under sustained scheduling load (50,000,000 phi^-1 + BitMaskOS 0x8800 scheduling decisions per seed across N=10 seeds = 5e8 decisions) measured via kernel process CPU time (CLOCK_PROCESS_CPUTIME_ID / getrusage ru_utime), does the native C99 (-O3) microkernel reduce total CPU time by >= 99.0% (> 100x CPU-cycle efficiency) compared to Python 3 while maintaining >= 99.9% bit-exact state equivalence?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "decisions_per_seed": 50000000,
+    "cpu_time_reduction_min_pct": 99.0,
+    "c99_cpu_ns_per_decision_max": 2.0,
+    "bit_exact_match_floor_pct": 99.9
+  },
+  "refutation_threshold": "Any seed where C99 CPU time reduction < 99.0% (< 100x efficiency), C99 CPU time >= 2.0 ns/decision, or any bit-exact state mismatch.",
+  "internal_control": "Pure Python 3 loop executing the exact same 64-bit golden-ratio Weyl step and BitMaskOS 0x8800 gate measured with identical kernel process CPU clocks across N=10 seeds.",
+  "datasets": [
+    "macOS kernel CLOCK_PROCESS_CPUTIME_ID / getrusage measurements over 5x10^8 scheduling decisions (10 seeds)"
+  ],
+  "seeds": [16001, 16002, 16003, 16004, 16005, 16006, 16007, 16008, 16009, 16010],
+  "reproduction_command": "python3 tools/c99_cpu_energy_efficiency_ovrp_v2_1.py"
+}
