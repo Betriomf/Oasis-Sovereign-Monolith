@@ -1,0 +1,23 @@
+{
+  "preregistration_id": "PREREG-C99-MICROKERNEL-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-WAN-INTERLEAVED-AB-OVRP-V2.1-2026-12-07 (commit 42848d8 -> NO CONCLUYENTE interleaved WAN DNS [0.7208..1.4321])"
+  ],
+  "timestamp_utc": "2026-12-07T21:30:00Z",
+  "question": "Compiled with clang -O3 inside /Volumes/OasisRAM across N=10 independent seeds (1,000,000 operations per seed), does the native C99 Oasis phi^-1 Weyl-phase + BitMaskOS (0x8800) scheduler execute in < 25.0 ns/op with > 40.0x speedup over pure Python 3 while producing bit-identical 64-bit state checksums?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "operations_per_seed": 1000000,
+    "c99_ns_per_op_max": 25.0,
+    "speedup_c99_over_python_min": 40.0,
+    "bit_exact_checksum_match_pct": 100.0
+  },
+  "refutation_threshold": "Any seed where C99 latency >= 25.0 ns/op, speedup <= 40.0x (NO CONCLUYENTE if range straddles threshold, REFUTADO if all fail), or any bit-level checksum mismatch between C99 and Python.",
+  "internal_control": "Pure Python 3 implementation executing the exact same 64-bit golden-ratio multiplicative Weyl step and BitMaskOS 0x8800 gate across 1,000,000 operations and identical N=10 seeds.",
+  "datasets": [
+    "Native macOS Apple Silicon / x86_64 clang -O3 binary in /Volumes/OasisRAM vs Python 3 (10^6 ops x 10 seeds = 10^7 ops)"
+  ],
+  "seeds": [9001, 9002, 9003, 9004, 9005, 9006, 9007, 9008, 9009, 9010],
+  "reproduction_command": "python3 tools/c99_microkernel_bench_ovrp_v2_1.py"
+}
