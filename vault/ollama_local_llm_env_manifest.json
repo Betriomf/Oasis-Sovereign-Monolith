@@ -1,0 +1,23 @@
+{
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "preregistration_sha256": "edefd4d2a9f0ac7ea3d2389e5b4964530eefa60ddcb29b4a19f8e1643a54f17f",
+  "python_version": "3.14.7",
+  "lean_version": "Lean (version 4.36.0, x86_64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "os_platform": "macOS-12.3-x86_64-i386-64bit-Mach-O",
+  "machine_arch": "x86_64",
+  "seeds": [
+    12001,
+    12002,
+    12003,
+    12004,
+    12005,
+    12006,
+    12007,
+    12008,
+    12009,
+    12010
+  ],
+  "reproduction_command": "python3 tools/ollama_local_llm_ovrp_v2_1.py",
+  "ollama_model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest"
+}

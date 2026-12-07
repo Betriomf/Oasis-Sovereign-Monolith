@@ -1,0 +1,162 @@
+{
+  "preregistration_id": "PREREG-OLLAMA-LOCAL-LLM-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "edefd4d2a9f0ac7ea3d2389e5b4964530eefa60ddcb29b4a19f8e1643a54f17f",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "ollama_model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+  "overall_verdict": "NO CONCLUYENTE",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "303dc13d09df758a880ef6afe88e25cea8ae83a9",
+        "unix_ts": 1796675856,
+        "subject": "prereg(ollama-local-v2.1): OTS-stamped pre-registration for concurrent local Ollama LLM inference pacing benchmark"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "NO CONCLUYENTE",
+    "reason": "RANGE_CROSSES_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 0.841182,
+    "range_max": 1.453608,
+    "threshold": 0.92
+  },
+  "gate_200_ok_delivery": {
+    "verdict": "NO CONCLUYENTE",
+    "reason": "RANGE_CROSSES_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 91.67,
+    "range_max": 100.0,
+    "threshold": 99.0
+  },
+  "summary_stats": {
+    "mean_ratio": 1.1143,
+    "min_ratio": 0.8412,
+    "max_ratio": 1.4536,
+    "mean_phi_ok_pct": 99.17
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "OLLAMA_C1_P99_RATIO",
+      "statement": "Local Ollama (hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest) 12-agent concurrent inference P99 ratio (phi^-1 / AWS Jitter) across N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "NO CONCLUYENTE",
+      "range": [
+        0.841182,
+        1.453608
+      ]
+    },
+    {
+      "claim_id": "OLLAMA_C2_DELIVERY_FLOOR",
+      "statement": "HTTP 200 inference completion >= 99.0% across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "NO CONCLUYENTE",
+      "range": [
+        91.67,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 12001,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 38870.23,
+      "aws_p99_ms": 46209.08,
+      "p99_ratio_phi_over_aws": 0.8412,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12002,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 59410.9,
+      "aws_p99_ms": 45740.52,
+      "p99_ratio_phi_over_aws": 1.2989,
+      "phi_ok_pct": 91.67,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12003,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 45609.1,
+      "aws_p99_ms": 36837.29,
+      "p99_ratio_phi_over_aws": 1.2381,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12004,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 43241.49,
+      "aws_p99_ms": 41615.14,
+      "p99_ratio_phi_over_aws": 1.0391,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12005,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 39860.3,
+      "aws_p99_ms": 38093.76,
+      "p99_ratio_phi_over_aws": 1.0464,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12006,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 54958.28,
+      "aws_p99_ms": 59539.34,
+      "p99_ratio_phi_over_aws": 0.9231,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 91.67
+    },
+    {
+      "seed": 12007,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 47077.09,
+      "aws_p99_ms": 42738.93,
+      "p99_ratio_phi_over_aws": 1.1015,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12008,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 42742.82,
+      "aws_p99_ms": 41108.11,
+      "p99_ratio_phi_over_aws": 1.0398,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12009,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 55392.66,
+      "aws_p99_ms": 38107.02,
+      "p99_ratio_phi_over_aws": 1.4536,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    },
+    {
+      "seed": 12010,
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "phi_p99_ms": 41225.7,
+      "aws_p99_ms": 35494.5,
+      "p99_ratio_phi_over_aws": 1.1615,
+      "phi_ok_pct": 100.0,
+      "aws_ok_pct": 100.0
+    }
+  ]
+}
