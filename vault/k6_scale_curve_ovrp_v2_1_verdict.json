@@ -1,0 +1,351 @@
+{
+  "preregistration_id": "PREREG-K6-SCALE-CURVE-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "ca036ff5666a8014ea4a0b736118ed45e35407cdf3c3bea43f3c2ebab40e99e6",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "REFUTADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "09ffa417aa3d9d34982cd30301f2ac35f82f3b4d",
+        "unix_ts": 1796677097,
+        "subject": "prereg(k6-scale-v2.1): OTS-stamped pre-registration for 6-tier k6 scaling curve [4, 12, 24, 100, 500, 2000 VUs]"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "tier_curve": [
+    {
+      "vus": 4,
+      "workers": 2,
+      "max_queue": 2,
+      "prereg_ratio_threshold": 0.9,
+      "measured_ratio_range": [
+        0.82873,
+        1.306382
+      ],
+      "mean_ratio": 1.0641,
+      "verdict": "NO CONCLUYENTE",
+      "seeds": [
+        {
+          "seed": 13001,
+          "phi_p99_ms": 56.33,
+          "aws_p99_ms": 66.29,
+          "p99_ratio": 0.8498,
+          "phi_reqs": 4,
+          "aws_reqs": 4
+        },
+        {
+          "seed": 13002,
+          "phi_p99_ms": 58.21,
+          "aws_p99_ms": 70.24,
+          "p99_ratio": 0.8287,
+          "phi_reqs": 4,
+          "aws_reqs": 4
+        },
+        {
+          "seed": 13003,
+          "phi_p99_ms": 57.52,
+          "aws_p99_ms": 44.03,
+          "p99_ratio": 1.3064,
+          "phi_reqs": 4,
+          "aws_reqs": 4
+        },
+        {
+          "seed": 13004,
+          "phi_p99_ms": 58.05,
+          "aws_p99_ms": 46.77,
+          "p99_ratio": 1.2412,
+          "phi_reqs": 4,
+          "aws_reqs": 4
+        },
+        {
+          "seed": 13005,
+          "phi_p99_ms": 57.88,
+          "aws_p99_ms": 52.88,
+          "p99_ratio": 1.0946,
+          "phi_reqs": 4,
+          "aws_reqs": 4
+        }
+      ]
+    },
+    {
+      "vus": 12,
+      "workers": 2,
+      "max_queue": 3,
+      "prereg_ratio_threshold": 0.85,
+      "measured_ratio_range": [
+        0.667331,
+        1.050912
+      ],
+      "mean_ratio": 0.8409,
+      "verdict": "NO CONCLUYENTE",
+      "seeds": [
+        {
+          "seed": 13001,
+          "phi_p99_ms": 63.46,
+          "aws_p99_ms": 85.62,
+          "p99_ratio": 0.7412,
+          "phi_reqs": 12,
+          "aws_reqs": 17
+        },
+        {
+          "seed": 13002,
+          "phi_p99_ms": 63.63,
+          "aws_p99_ms": 95.35,
+          "p99_ratio": 0.6673,
+          "phi_reqs": 12,
+          "aws_reqs": 16
+        },
+        {
+          "seed": 13003,
+          "phi_p99_ms": 63.37,
+          "aws_p99_ms": 60.3,
+          "p99_ratio": 1.0509,
+          "phi_reqs": 12,
+          "aws_reqs": 17
+        },
+        {
+          "seed": 13004,
+          "phi_p99_ms": 62.95,
+          "aws_p99_ms": 74.24,
+          "p99_ratio": 0.8479,
+          "phi_reqs": 12,
+          "aws_reqs": 16
+        },
+        {
+          "seed": 13005,
+          "phi_p99_ms": 61.03,
+          "aws_p99_ms": 68.03,
+          "p99_ratio": 0.8971,
+          "phi_reqs": 12,
+          "aws_reqs": 15
+        }
+      ]
+    },
+    {
+      "vus": 24,
+      "workers": 3,
+      "max_queue": 6,
+      "prereg_ratio_threshold": 0.8,
+      "measured_ratio_range": [
+        0.691578,
+        0.964056
+      ],
+      "mean_ratio": 0.7919,
+      "verdict": "NO CONCLUYENTE",
+      "seeds": [
+        {
+          "seed": 13001,
+          "phi_p99_ms": 63.98,
+          "aws_p99_ms": 87.53,
+          "p99_ratio": 0.7309,
+          "phi_reqs": 24,
+          "aws_reqs": 31
+        },
+        {
+          "seed": 13002,
+          "phi_p99_ms": 64.87,
+          "aws_p99_ms": 93.8,
+          "p99_ratio": 0.6916,
+          "phi_reqs": 24,
+          "aws_reqs": 32
+        },
+        {
+          "seed": 13003,
+          "phi_p99_ms": 63.03,
+          "aws_p99_ms": 65.38,
+          "p99_ratio": 0.9641,
+          "phi_reqs": 24,
+          "aws_reqs": 31
+        },
+        {
+          "seed": 13004,
+          "phi_p99_ms": 63.37,
+          "aws_p99_ms": 87.88,
+          "p99_ratio": 0.7211,
+          "phi_reqs": 24,
+          "aws_reqs": 26
+        },
+        {
+          "seed": 13005,
+          "phi_p99_ms": 63.62,
+          "aws_p99_ms": 74.68,
+          "p99_ratio": 0.8519,
+          "phi_reqs": 24,
+          "aws_reqs": 31
+        }
+      ]
+    },
+    {
+      "vus": 100,
+      "workers": 12,
+      "max_queue": 25,
+      "prereg_ratio_threshold": 0.6,
+      "measured_ratio_range": [
+        0.459468,
+        0.638546
+      ],
+      "mean_ratio": 0.5625,
+      "verdict": "NO CONCLUYENTE",
+      "seeds": [
+        {
+          "seed": 13001,
+          "phi_p99_ms": 63.86,
+          "aws_p99_ms": 120.3,
+          "p99_ratio": 0.5308,
+          "phi_reqs": 100,
+          "aws_reqs": 100
+        },
+        {
+          "seed": 13002,
+          "phi_p99_ms": 83.49,
+          "aws_p99_ms": 181.71,
+          "p99_ratio": 0.4595,
+          "phi_reqs": 100,
+          "aws_reqs": 100
+        },
+        {
+          "seed": 13003,
+          "phi_p99_ms": 64.95,
+          "aws_p99_ms": 101.8,
+          "p99_ratio": 0.638,
+          "phi_reqs": 100,
+          "aws_reqs": 100
+        },
+        {
+          "seed": 13004,
+          "phi_p99_ms": 64.14,
+          "aws_p99_ms": 117.6,
+          "p99_ratio": 0.5454,
+          "phi_reqs": 100,
+          "aws_reqs": 100
+        },
+        {
+          "seed": 13005,
+          "phi_p99_ms": 77.66,
+          "aws_p99_ms": 121.62,
+          "p99_ratio": 0.6385,
+          "phi_reqs": 100,
+          "aws_reqs": 100
+        }
+      ]
+    },
+    {
+      "vus": 500,
+      "workers": 62,
+      "max_queue": 125,
+      "prereg_ratio_threshold": 0.6,
+      "measured_ratio_range": [
+        0.844748,
+        1.667518
+      ],
+      "mean_ratio": 1.1291,
+      "verdict": "REFUTADO",
+      "seeds": [
+        {
+          "seed": 13001,
+          "phi_p99_ms": 355.98,
+          "aws_p99_ms": 365.73,
+          "p99_ratio": 0.9733,
+          "phi_reqs": 500,
+          "aws_reqs": 500
+        },
+        {
+          "seed": 13002,
+          "phi_p99_ms": 515.88,
+          "aws_p99_ms": 309.37,
+          "p99_ratio": 1.6675,
+          "phi_reqs": 500,
+          "aws_reqs": 500
+        },
+        {
+          "seed": 13003,
+          "phi_p99_ms": 334.83,
+          "aws_p99_ms": 345.82,
+          "p99_ratio": 0.9682,
+          "phi_reqs": 500,
+          "aws_reqs": 500
+        },
+        {
+          "seed": 13004,
+          "phi_p99_ms": 342.91,
+          "aws_p99_ms": 287.8,
+          "p99_ratio": 1.1915,
+          "phi_reqs": 500,
+          "aws_reqs": 500
+        },
+        {
+          "seed": 13005,
+          "phi_p99_ms": 373.48,
+          "aws_p99_ms": 442.12,
+          "p99_ratio": 0.8447,
+          "phi_reqs": 500,
+          "aws_reqs": 500
+        }
+      ]
+    },
+    {
+      "vus": 2000,
+      "workers": 250,
+      "max_queue": 500,
+      "prereg_ratio_threshold": 0.5,
+      "measured_ratio_range": [
+        0.545285,
+        1.049757
+      ],
+      "mean_ratio": 0.7517,
+      "verdict": "REFUTADO",
+      "seeds": [
+        {
+          "seed": 13001,
+          "phi_p99_ms": 765.23,
+          "aws_p99_ms": 1232.51,
+          "p99_ratio": 0.6209,
+          "phi_reqs": 2000,
+          "aws_reqs": 2000
+        },
+        {
+          "seed": 13002,
+          "phi_p99_ms": 866.72,
+          "aws_p99_ms": 1589.48,
+          "p99_ratio": 0.5453,
+          "phi_reqs": 2000,
+          "aws_reqs": 2000
+        },
+        {
+          "seed": 13003,
+          "phi_p99_ms": 1326.88,
+          "aws_p99_ms": 1343.69,
+          "p99_ratio": 0.9875,
+          "phi_reqs": 2000,
+          "aws_reqs": 2000
+        },
+        {
+          "seed": 13004,
+          "phi_p99_ms": 1055.81,
+          "aws_p99_ms": 1901.41,
+          "p99_ratio": 0.5553,
+          "phi_reqs": 2000,
+          "aws_reqs": 2000
+        },
+        {
+          "seed": 13005,
+          "phi_p99_ms": 5759.66,
+          "aws_p99_ms": 5486.66,
+          "p99_ratio": 1.0498,
+          "phi_reqs": 2000,
+          "aws_reqs": 2000
+        }
+      ]
+    }
+  ]
+}

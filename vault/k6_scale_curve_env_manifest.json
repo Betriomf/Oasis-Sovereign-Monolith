@@ -1,0 +1,18 @@
+{
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "preregistration_sha256": "ca036ff5666a8014ea4a0b736118ed45e35407cdf3c3bea43f3c2ebab40e99e6",
+  "python_version": "3.14.7",
+  "lean_version": "Lean (version 4.36.0, x86_64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "os_platform": "macOS-12.3-x86_64-i386-64bit-Mach-O",
+  "machine_arch": "x86_64",
+  "seeds": [
+    13001,
+    13002,
+    13003,
+    13004,
+    13005
+  ],
+  "reproduction_command": "python3 tools/k6_scale_curve_ovrp_v2_1.py",
+  "generator": "k6 (Go compiled load generator)"
+}
