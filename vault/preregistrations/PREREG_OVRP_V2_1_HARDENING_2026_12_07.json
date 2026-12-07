@@ -1,0 +1,21 @@
+{
+  "preregistration_id": "PREREG-OVRP-V2.1-HARDENING-2026-12-07",
+  "version": "2.1.0",
+  "timestamp_utc": "2026-12-07T18:30:00Z",
+  "question": "Does OVRP v2.1 (separate versioned verdict engine, internal control requirement, [min, max] range gating over N>=10 seeds, git commit-order verification, environment manifest, and claim-level evidence tags) correctly downgrade weak/borderline cases to NO CONCLUYENTE or REFUTADO while confirming valid multi-seed runs?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "range_crossing_threshold_verdict": "NO CONCLUYENTE",
+    "missing_internal_control_max_verdict": "NO CONCLUYENTE",
+    "non_chronological_commit_verdict": "REFUTADO",
+    "regression_broken_existing_artifacts_max": 0
+  },
+  "refutation_threshold": "Any single regression in existing v2.0 artifacts/Lean modules, or failure of the v2.1 gate to downgrade a range-crossing or control-less test case to NO CONCLUYENTE.",
+  "internal_control": "OVRP v2.0 single-scalar gatekeeper evaluated on the exact same N=10 multi-seed synthetic and real UDP/triage datasets.",
+  "datasets": [
+    "N=10 multi-seed benchmark suite (seeds 1001..1010)",
+    "Existing 124 Lean 4 modules (regression invariance check)"
+  ],
+  "seeds": [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010],
+  "reproduction_command": "python3 tools/ovrp_v2_1_verdict_engine.py --verify-regression"
+}
