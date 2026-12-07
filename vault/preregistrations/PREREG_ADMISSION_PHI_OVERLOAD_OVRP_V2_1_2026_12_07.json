@@ -1,0 +1,23 @@
+{
+  "preregistration_id": "PREREG-ADMISSION-PHI-OVERLOAD-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_inconclusive_experiment": "PREREG-EXTREME-CHAOS-CONTENTION-OVRP-V2.1-2026-12-07 (commit e8c2dc8 -> NO CONCLUYENTE [0.5958..1.9634], 393 vs 412 HTTP 429 retries)",
+  "timestamp_utc": "2026-12-07T21:10:00Z",
+  "question": "Under the exact 72-agent extreme overload topology (4 workers, queue depth 4, 24 telemetry + 24 heavy 12ms SHA-256 audits + 24 thundering-herd wave bursts) across N=10 seeds, does combining frontier Token-Bucket Admission Control with golden-ratio pacing (phi^-1) cut HTTP 429 rejections by >= 70.0%, keep worst-case P99 latency < 0.75x of unthrottled AWS Decorrelated Jitter, and preserve >= 95.0% HTTP 200 OK completion?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "heterogeneous_agents_per_round": 72,
+    "gateway_workers": 4,
+    "gateway_max_queue": 4,
+    "p99_latency_ratio_phi_admission_over_rival_max": 0.75,
+    "http_429_reduction_min_pct": 70.0,
+    "min_200_ok_delivery_pct": 95.0
+  },
+  "refutation_threshold": "Any seed where P99 latency ratio >= 0.75 (NO CONCLUYENTE if range straddles 0.75, REFUTADO if min >= 0.75), total HTTP 429 reduction < 70.0%, or HTTP 200 OK completion < 95.0% in any seed.",
+  "internal_control": "AWS Decorrelated Jitter Backoff without frontier admission pacing executed against the exact same live 72-agent workload, 4-worker/4-queue server, and N=10 seeds.",
+  "datasets": [
+    "Live extreme-stress HTTP/TCP server on 127.0.0.1 (4 workers, queue 4, 72 heterogeneous agents x 10 seeds)"
+  ],
+  "seeds": [7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008, 7009, 7010],
+  "reproduction_command": "python3 tools/admission_phi_overload_ovrp_v2_1.py"
+}
