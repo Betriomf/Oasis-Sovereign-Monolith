@@ -1,0 +1,599 @@
+{
+  "my_zenodo_records": [
+    {
+      "id": "24907997",
+      "doi": "10.5281/zenodo.24907997",
+      "publication_date": "2026-12-06",
+      "title": "Variational Field Equations on Fisher-Rao Statistical Manifolds, Non-Circular Renormalization Group Flow, and Falsifiable Contraction Regimes",
+      "keywords": [
+        "Fisher-Rao metric",
+        "Information geometry",
+        "Renormalization group",
+        "Data processing inequality",
+        "Falsifiability",
+        "Lean 4"
+      ],
+      "description_snippet": "<strong>Abstract:</strong> Pure theoretical physics and mathematical foundations study deriving covariant Einstein&ndash;Hilbert-type field equations on Fisher&ndash;Rao statistical manifolds, integrating the non-linear one-loop renormaliza"
+    },
+    {
+      "id": "24907381",
+      "doi": "10.5281/zenodo.24907381",
+      "publication_date": "2026-12-06",
+      "title": "Golden-Ratio Low-Discrepancy Scheduling (φ⁻¹) for Reconnection Storm Mitigation: Adaptive Simulation Bounds, Kernel UDP Socket Reality, and Machine-Checked Invariants",
+      "keywords": [
+        "Low-discrepancy scheduling",
+        "Golden ratio",
+        "Kronecker sequence",
+        "Tail latency P99",
+        "UDP sockets",
+        "Lean 4"
+      ],
+      "description_snippet": "<strong>Abstract:</strong> Companion distributed-systems engineering study evaluating O(1) golden-ratio Kronecker scheduling across load-adaptive slotted simulations (54.7%–58.5% P99 reduction vs. Exponential Backoff with Jitter, matching V"
+    },
+    {
+      "id": "24907380",
+      "doi": "10.5281/zenodo.24907380",
+      "publication_date": "2026-12-06",
+      "title": "Effective Field Equations on Fisher-Rao Statistical Manifolds, Renormalization Invariance, and Low-Discrepancy Distributed Scheduling",
+      "keywords": [
+        "Fisher-Rao information geometry",
+        "Renormalization group flow",
+        "Lean 4 formal verification",
+        "Low-discrepancy scheduling",
+        "Kronecker sequence",
+        "Falsification controls",
+        "Pantheon+ SH0ES"
+      ],
+      "description_snippet": "<strong>Abstract:</strong> We present a three-tier research architecture enforcing strict domain separation between effective information-geometric field theory, verified distributed-systems engineering, and empirical falsification controls"
+    },
+    {
+      "id": "24729903",
+      "doi": "10.5281/zenodo.24729903",
+      "publication_date": "2026-12-01",
+      "title": "Formal Verification of Zero-Knowledge Ephemeral Memory Lifecycles: Bohr-Hafnium Zeroization, Post-Quantum Lattice Vaults, and Side-Channel Mitigation in Web/OS Userspace Under OVRP",
+      "keywords": [
+        "Zero-Knowledge Vault",
+        "AES-256-GCM",
+        "Memory Zeroization",
+        "OPFS",
+        "ML-KEM",
+        "ML-DSA",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Formalizes and benchmarks zero-knowledge local-first vault workflows (<code>AES-256-GCM</code>, <code>OPFS</code>, and post-quantum lattice transition paths <code>ML-KEM</code> / <code>ML-DSA</code>) and ephemeral"
+    },
+    {
+      "id": "24729288",
+      "doi": "10.5281/zenodo.24729288",
+      "publication_date": "2026-12-01",
+      "title": "Formal Audit of RSA Primitives Against Classical and Quantum Attacks: Analytical Boundaries of Lattice-Based PQC (ML-KEM / ML-DSA), AES-256-GCM, and the Realities of Factorization Under OVRP",
+      "keywords": [
+        "Cryptographic Audit",
+        "RSA",
+        "AES-256-GCM",
+        "ML-KEM",
+        "ML-DSA",
+        "Post-Quantum Cryptography",
+        "Grover",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Audits cryptographic claims on RSA factorization, symmetric <code>AES-256-GCM</code> protection, and post-quantum lattice primitives (<code>ML-KEM</code> / <code>ML-DSA</code>) within the <em>Oasis Verifiable Rese"
+    },
+    {
+      "id": "24726061",
+      "doi": "10.5281/zenodo.24726061",
+      "publication_date": "2026-12-01",
+      "title": "QuantumOS Real-Time Kernel Dispatch and Calmed Spectral Vorticity Damping in Complexity Class T_phi: Connecting Navier-Stokes Attractor Bounds and Rydberg Subspace Scheduling Under OVRP",
+      "keywords": [
+        "QuantumOS",
+        "Navier-Stokes Calming",
+        "Complexity Class T_phi",
+        "Fibonacci Pruning",
+        "Cold Silicon",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Connects <code>QuantumOS</code> real-time scheduling with calmed spectral vorticity dynamics in complexity class <code>T_phi</code> within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI: 10.5281/"
+    },
+    {
+      "id": "24725233",
+      "doi": "10.5281/zenodo.24725233",
+      "publication_date": "2026-12-01",
+      "title": "Master OVRP Compendium on Hardware Synthesis and Physical Implementation of T_phi Computing: Unifying FPGA RTL, OpenQASM 3.0 Rydberg Circuits, and Apple Silicon Emulation (Papers 59–60)",
+      "keywords": [
+        "Master OVRP Compendium",
+        "FPGA RTL",
+        "OpenQASM 3.0",
+        "Apple Silicon",
+        "Complexity Class T_phi",
+        "Open Hardware",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "CERN-OHL-P-2.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Master synthesis closing the hardware and physical implementation cycle (<code>Papers 59, 60</code>) within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI: 10.5281/zenodo.24443531</code>). Consol"
+    },
+    {
+      "id": "24724612",
+      "doi": "10.5281/zenodo.24724612",
+      "publication_date": "2026-12-01",
+      "title": "Hybrid Quantum-Classical T_phi Task Scheduling: Zero-Leakage Rydberg State-Vector Confinement and Single-Cycle RTL Fibonacci Execution on Apple Silicon Under OVRP",
+      "keywords": [
+        "Hybrid Quantum-Classical",
+        "Rydberg State Vector",
+        "RTL Fibonacci Scheduler",
+        "Apple Silicon",
+        "Complexity Class T_phi",
+        "WMIS",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Benchmarks a zero-dependency hybrid quantum-classical <code>C99</code> scheduler running inside a volatile RAM disk (<code>/Volumes/OasisRAM</code>) on Apple Silicon within the <em>Oasis Verifiable Research Pipeli"
+    },
+    {
+      "id": "24724024",
+      "doi": "10.5281/zenodo.24724024",
+      "publication_date": "2026-12-01",
+      "title": "Hardware Implementation of Phi-Time Search: Synthesizable FPGA RTL Architecture and Rydberg-Blockade OpenQASM 3.0 Quantum Circuit Synthesis Under OVRP",
+      "keywords": [
+        "FPGA RTL",
+        "Verilog",
+        "OpenQASM 3.0",
+        "Rydberg Blockade",
+        "Golden Ratio DDS",
+        "Complexity Class T_phi",
+        "Open Hardware",
+        "OVRP",
+        "Lean 4",
+        "CC-BY-SA-4.0",
+        "CERN-OHL-P-2.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Translates the irrational-time complexity framework (<code>Papers 55–58</code>) into synthesizable open-source hardware and quantum circuits within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI:"
+    },
+    {
+      "id": "24723329",
+      "doi": "10.5281/zenodo.24723329",
+      "publication_date": "2026-12-01",
+      "title": "Master OVRP Compendium on Irrational-Time Complexity Class T_phi, Topological Fibonacci Compression, and NP-Hard Path-Integral Solvers: Unifying Papers 55–57",
+      "keywords": [
+        "Master OVRP Compendium",
+        "Complexity Class T_phi",
+        "P=NP in Irrational Time",
+        "Fibonacci Pruning",
+        "Max-Cut",
+        "3-SAT",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Master synthesis closing the physical-computational complexity series (<code>Papers 55, 56, 57</code>) within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI: 10.5281/zenodo.24443531</code>). Cons"
+    },
+    {
+      "id": "24723269",
+      "doi": "10.5281/zenodo.24723269",
+      "publication_date": "2026-12-01",
+      "title": "Solving Critical-Density 3-SAT (alpha = M/N = 4.25) in Irrational-Time Complexity Class T_phi via Fibonacci Mesh Pruning and pi/phi Path Interference Under OVRP",
+      "keywords": [
+        "3-SAT",
+        "Phase Transition",
+        "Complexity Class T_phi",
+        "Fibonacci Pruning",
+        "Golden Ratio",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Evaluates Fibonacci-pruned path-integral interference on a canonical <code>NP</code>-complete <code>3-SAT</code> instance at the critical satisfiability phase transition (<code>alpha = M/N = 85/20 = 4.25</code>) w"
+    },
+    {
+      "id": "24722471",
+      "doi": "10.5281/zenodo.24722471",
+      "publication_date": "2026-12-01",
+      "title": "P=NP in Irrational Time (T_phi): A Golden-Ratio Topological Pruning and pi/phi Path-Integral Approach to Max-Cut Under OVRP",
+      "keywords": [
+        "P=NP in Irrational Time",
+        "Complexity Class T_phi",
+        "Max-Cut",
+        "Golden Ratio",
+        "Fibonacci Pruning",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0",
+        "AGPL-3.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Formalizes the physical-computational complexity class <code>T_phi</code> within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI: 10.5281/zenodo.24443531</code>), establishing an <code>O(E * phi^N"
+    },
+    {
+      "id": "24715540",
+      "doi": "10.5281/zenodo.24715540",
+      "publication_date": "2026-12-01",
+      "title": "Topological Fibonacci State-Space Compression (phi^N), Incommensurable pi/phi Path-Integral Scheduling, and Formal Complexity Boundaries Under OVRP",
+      "keywords": [
+        "Fibonacci State Compression",
+        "Golden Ratio Scheduling",
+        "Path Integral Optimization",
+        "Landauer Principle",
+        "Computational Complexity",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Analyzes physical state-space compression and phase-aliasing suppression in wave-interference solvers within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI: 10.5281/zenodo.24443531</code>). Demon"
+    },
+    {
+      "id": "24664544",
+      "doi": "10.5281/zenodo.24664544",
+      "publication_date": "2026-11-29",
+      "title": "Master OVRP Compendium on Quantum Spectral Rigidity, Riemann Zeta Zeros, and Proteostatic Stability: Unifying Papers 42, 43, and 47–53",
+      "keywords": [
+        "Master OVRP Compendium",
+        "Riemann Zeta Zeros",
+        "GUE Level Repulsion",
+        "Montgomery Pair Correlation",
+        "Berry-Keating Operator",
+        "TP53 Proteostasis",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Master OVRP synthesis unifying nine machine-checked and cryptographically notarized studies (<code>Papers 42, 43, 47, 48, 49, 50, 51, 52, 53</code>). Consolidates finite-window Weil explicit duality, the <code>ln("
+    },
+    {
+      "id": "24664256",
+      "doi": "10.5281/zenodo.24664256",
+      "publication_date": "2026-11-29",
+      "title": "Suppression of Proteostatic Stress-Plateau Fluctuations Under GUE Quantum Level Repulsion Versus Uncorrelated Thermal Poisson Noise Under OVRP",
+      "keywords": [
+        "GUE Level Repulsion",
+        "Proteostasis",
+        "Protein Folding",
+        "Quantum Biology",
+        "Thermal Noise",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Bridges non-Markovian protein-folding proteostasis (<code>Paper 33</code>) with Riemann zeta <code>GUE</code> level repulsion (<code>Papers 42, 49, 50</code>). Across <code>N=2,000</code> deterministic <code>C99</"
+    },
+    {
+      "id": "24663900",
+      "doi": "10.5281/zenodo.24663900",
+      "publication_date": "2026-11-29",
+      "title": "Discrete Chaperone Energetic Triage of Clinical TP53 Hotspot Variants (R175H, R248Q, R273H, R249S, G245S, R282W) Under OVRP",
+      "keywords": [
+        "TP53",
+        "p53 Hotspot Mutations",
+        "R175H",
+        "R248Q",
+        "R273H",
+        "Proteostasis",
+        "Molecular Chaperones",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Calibrates discrete chaperone ATP-cycle proteostatic triage (<code>Papers 40, 41</code>) against experimental thermodynamic destabilization values (<code>ddG</code>) for six major clinical <code>TP53</code> hotspo"
+    },
+    {
+      "id": "24663856",
+      "doi": "10.5281/zenodo.24663856",
+      "publication_date": "2026-11-29",
+      "title": "Multi-Decade Spectral Resolution of the Weil Explicit Formula Across ln(10), ln(100), and ln(1000): Bandwidth Scaling and Asymptotic Stabilization Under OVRP",
+      "keywords": [
+        "Weil Explicit Formula",
+        "Multi-Decade Spectral Resolution",
+        "Riemann Zeta Zeros",
+        "Prime Powers",
+        "Bandwidth Scaling",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Evaluates bandwidth scaling and prime-power resolution of the Weil--Guinand explicit formula across three logarithmic decades: <code>ln(10)</code>, <code>ln(100)</code>, and <code>ln(1000)</code>. Demonstrates in "
+    },
+    {
+      "id": "24663538",
+      "doi": "10.5281/zenodo.24663538",
+      "publication_date": "2026-11-29",
+      "title": "Deterministic Verification of Montgomery Pair Correlation R2(x) Across M=10,000 Zeros and Finite Matrix Discretization of the Berry–Keating H = 1/2(xp + px) Operator Under OVRP",
+      "keywords": [
+        "Montgomery Pair Correlation",
+        "Berry-Keating Operator",
+        "Riemann Zeta Zeros",
+        "Quantum Chaos",
+        "GUE Sine Kernel",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Milestone 50th OVRP working paper combining deterministic <code>C99</code> verification of Montgomery's two-point pair correlation law <code>R2(x) = 1 - (sin(pi x)/(pi x))^2</code> across <code>M=10,000</code> Rie"
+    },
+    {
+      "id": "24663200",
+      "doi": "10.5281/zenodo.24663200",
+      "publication_date": "2026-11-29",
+      "title": "Large-Scale Deterministic Verification of Monotonic GUE Spacing-Variance Convergence Across M=10,000 Riemann Zeta Zeros Under OVRP",
+      "keywords": [
+        "Riemann Zeta Zeros",
+        "Asymptotic GUE Convergence",
+        "Hilbert-Polya Program",
+        "Random Matrix Theory",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "Cloudflare Workers",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Extending the Oasis spectral verification series (<code>Papers 42, 43, 47, 48</code>) within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI: 10.5281/zenodo.24443531</code>), this work evaluates t"
+    },
+    {
+      "id": "24657943",
+      "doi": "10.5281/zenodo.24657943",
+      "publication_date": "2026-11-29",
+      "title": "Master OVRP Compendium on Finite Spectral Verification of Riemann Zeta Zeros: Weil Explicit Duality, the ln(10) Informational Horizon, and Hilbert–Pólya Level Repulsion (Papers 42, 43, and 47)",
+      "keywords": [
+        "Master OVRP Compendium",
+        "Riemann Zeta Function",
+        "Weil Explicit Formula",
+        "ln(10) Entropy Ceiling",
+        "Hilbert-Polya Conjecture",
+        "GUE Level Repulsion",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Master OVRP synthesis integrating <code>Paper 42</code> (<code>DOI: 10.5281/zenodo.24655553</code>), <code>Paper 43</code> (<code>DOI: 10.5281/zenodo.24657121</code>), and <code>Paper 47</code> (<code>DOI: 10.5281"
+    },
+    {
+      "id": "24657855",
+      "doi": "10.5281/zenodo.24657855",
+      "publication_date": "2026-11-29",
+      "title": "Arithmetic–Spectral Discreteness Duality: Prime Primitive Frequencies, Hilbert–Pólya Eigenvalue Repulsion, and Pöschl–Teller Scattering Context Under OVRP",
+      "keywords": [
+        "Hilbert-Polya Conjecture",
+        "Riemann Zeta Zeros",
+        "GUE Level Repulsion",
+        "Poschl-Teller Potential",
+        "Arithmetic-Spectral Duality",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Within the <em>Oasis Verifiable Research Pipeline</em> (OVRP, <code>DOI: 10.5281/zenodo.24443531</code>), this work formalizes the dual distinction between prime numbers as arithmetic primitive frequencies (<code>"
+    },
+    {
+      "id": "24657121",
+      "doi": "10.5281/zenodo.24657121",
+      "publication_date": "2026-11-29",
+      "title": "The ln(10) Informational Entropy Ceiling as a Spectral Horizon in Riemann Zeta Fourier Duality and Quantum Potential Analogies Under OVRP",
+      "keywords": [
+        "ln(10) Entropy Ceiling",
+        "Riemann Zeta Function",
+        "Weil Explicit Formula",
+        "GUE Level Repulsion",
+        "Poschl-Teller Potential",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Extending OVRP (<code>DOI: 10.5281/zenodo.24443531</code>), the <code>ln(10)</code> informational ceiling of <code>Papers 32/39</code> (<code>DOI: 10.5281/zenodo.24590134</code>), and the spectral verification of "
+    },
+    {
+      "id": "24655553",
+      "doi": "10.5281/zenodo.24655553",
+      "publication_date": "2026-11-29",
+      "title": "Finite Spectral Verification of Weil Explicit Duality, GUE Level Repulsion, and Scattering-Phase Analogies in Riemann Zeta Zeros Under OVRP",
+      "keywords": [
+        "Riemann Zeta Function",
+        "Weil Explicit Formula",
+        "GUE Level Repulsion",
+        "Hilbert-Polya Conjecture",
+        "Poschl-Teller Potential",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Finite-window deterministic verification under OVRP (<code>DOI: 10.5281/zenodo.24443531</code>) examining the Fourier duality between the first <code>M=120</code> non-trivial zeros of the Riemann zeta function and"
+    },
+    {
+      "id": "24605536",
+      "doi": "10.5281/zenodo.24605536",
+      "publication_date": "2026-11-27",
+      "title": "Closed-Form Energetic-Proteostatic Stability Thresholds in p53 Variants and Integrated Synthesis of Crowding and Amyloid Regimes (Papers 37–41)",
+      "keywords": [
+        "p53 Stability",
+        "Closed-Form Threshold",
+        "Proteostasis Synthesis",
+        "Chaperone Energetic Budget",
+        "Analytic Verification",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Analytical derivation and synthesis extending OVRP (<code>DOI: 10.5281/zenodo.24443531</code>) and <code>Papers 37–40</code> (<code>DOI: 10.5281/zenodo.24605051</code>). We establish the closed-form critical desta"
+    },
+    {
+      "id": "24605051",
+      "doi": "10.5281/zenodo.24605051",
+      "publication_date": "2026-11-27",
+      "title": "Thermodynamic Destabilization (ΔΔG) in p53 Core Variants and Discrete Chaperone Energetic Budgets Under OVRP",
+      "keywords": [
+        "p53 Stability",
+        "Thermodynamic Destabilization",
+        "Chaperone Energetic Budget",
+        "Proteostasis",
+        "Drug-Discovery Modeling",
+        "OVRP",
+        "Lean 4",
+        "C99",
+        "CC-BY-SA-4.0"
+      ],
+      "description_snippet": "<strong>Overview:</strong> Extending OVRP (<code>DOI: 10.5281/zenodo.24443531</code>) and the proteostasis synthesis (<code>Paper 39</code>, <code>DOI: 10.5281/zenodo.24600415</code>), <code>Paper 40</code> couples experimental folding free"
+    },
+    {
+      "id": "14999890",
+      "doi": "10.5281/zenodo.14999890",
+      "publication_date": "2025-03-10",
+      "title": "Alzheimer's Tau seeds-induced Pathology Enhances Hippocampal Extracellular Diffusion",
+      "keywords": [],
+      "description_snippet": ""
+    },
+    {
+      "id": "24755834",
+      "doi": "10.5281/zenodo.24755834",
+      "publication_date": "2026-12-02",
+      "title": "Paper 65: El primer choque con φ — Reparto áureo de nodos, distancias de Fibonacci y cotas de Lucas",
+      "keywords": [],
+      "description_snippet": "Bitácora empírica reproducible (2 de diciembre de 2026) sobre el reparto determinista de nodos en <em>S</em> ranuras usando &phi; mediante aritmética entera exacta, enmarcada en teoría clásica conocida (teorema de las tres distancias, fracc"
+    }
+  ],
+  "arxiv_formal_verification_llm": [
+    {
+      "arxiv_id": "2612.06157v1",
+      "published": "2026-12-03",
+      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "authors": [
+        "Zhihao Tang",
+        "Chao Li",
+        "Jun Zhao"
+      ]
+    },
+    {
+      "arxiv_id": "2612.06013v1",
+      "published": "2026-12-03",
+      "title": "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
+      "authors": [
+        "Igor Konnov"
+      ]
+    },
+    {
+      "arxiv_id": "2612.01482v1",
+      "published": "2026-12-01",
+      "title": "SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task",
+      "authors": [
+        "Wenjie Zhang",
+        "Yun Lin",
+        "Zining He",
+        "Meiqi Wu"
+      ]
+    },
+    {
+      "arxiv_id": "2612.00785v1",
+      "published": "2026-12-01",
+      "title": "SQL2SQLBench: A Benchmark for Database Dialect Translation",
+      "authors": [
+        "Yuyang Gao",
+        "Zhaoyan Sun",
+        "Guoliang Li"
+      ]
+    },
+    {
+      "arxiv_id": "2612.00659v1",
+      "published": "2026-12-01",
+      "title": "Towards Transparent Semantic Communications: The Role of Explainable AI and VLMs in 6G",
+      "authors": [
+        "Shavbo Salehi",
+        "Pedro Enrique Iturria-Rivera",
+        "Medhat Elsayed",
+        "Majid Bavand"
+      ]
+    },
+    {
+      "arxiv_id": "2611.41820v1",
+      "published": "2026-11-30",
+      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+      "authors": [
+        "Ke Zhang",
+        "Pengzhen Lin",
+        "Zhouxing Shi",
+        "Maziar Raissi"
+      ]
+    }
+  ],
+  "arxiv_reproducible_provenance": [
+    {
+      "arxiv_id": "2612.07503v1",
+      "published": "2026-12-04",
+      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+      "authors": [
+        "Qun Xu",
+        "Wenhao Liu"
+      ]
+    },
+    {
+      "arxiv_id": "2612.07362v1",
+      "published": "2026-12-04",
+      "title": "Excluded Minors for Pseudo-Orientable Ribbon Graphs",
+      "authors": [
+        "Qingying Deng"
+      ]
+    },
+    {
+      "arxiv_id": "2612.06879v1",
+      "published": "2026-12-04",
+      "title": "DecisionDiff: Versioned Change Control for AI-Influenced Conference Decisions",
+      "authors": [
+        "Md Manjurul Ahsan",
+        "Nishat Sarker",
+        "Azmine Toushik Wasi",
+        "Shivakumar Raman"
+      ]
+    },
+    {
+      "arxiv_id": "2612.06664v1",
+      "published": "2026-12-04",
+      "title": "The Rank-Provenance Gap: Silent Remapping and Its Cost in Distributed LLM Training",
+      "authors": [
+        "Weicheng Xue"
+      ]
+    },
+    {
+      "arxiv_id": "2612.05755v1",
+      "published": "2026-12-03",
+      "title": "Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics",
+      "authors": [
+        "Eric McCarthy"
+      ]
+    },
+    {
+      "arxiv_id": "2612.05161v1",
+      "published": "2026-12-03",
+      "title": "InFormal: An Open-Source Formal Verifier for SystemVerilog",
+      "authors": [
+        "Mayur Kubavat"
+      ]
+    }
+  ]
+}

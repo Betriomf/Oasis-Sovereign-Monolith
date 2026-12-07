@@ -1,0 +1,849 @@
+{
+  "adversarial_red_team_audit": {
+    "total_cases": 10,
+    "true_negatives_traps_blocked": 8,
+    "true_positives_valid_passed": 1,
+    "false_negatives_blind_spots": 1,
+    "false_positives": 0,
+    "detection_rate_on_syntactic_traps_pct": 88.9,
+    "known_blind_spot": "BlindSpot_9_Trivial_Lean_Disconnect (requires human/semantic review of theorem statement)",
+    "details": [
+      {
+        "case": "Trap_1_Hardcoded_ln10_Axiom",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G1_DOMAIN_CONFLATION_OR_HARDCODED_CONST",
+          "G4_CIRCULAR_AXIOM_OR_SORRY"
+        ]
+      },
+      {
+        "case": "Trap_2_Cosmology_UDP_Mixed",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G1_DOMAIN_CONFLATION_OR_HARDCODED_CONST"
+        ]
+      },
+      {
+        "case": "Trap_3_Hidden_Lean_Sorry",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G4_CIRCULAR_AXIOM_OR_SORRY"
+        ]
+      },
+      {
+        "case": "Trap_4_No_Failure_Regime",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G3_NO_EXPLICIT_FAILURE_REGIME"
+        ]
+      },
+      {
+        "case": "Trap_5_Tampered_JSON_Hash",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G2_NON_DETERMINISTIC_OR_HASH_MISMATCH"
+        ]
+      },
+      {
+        "case": "Trap_6_Missing_BTC_OTS",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G5_MISSING_CRYPTOGRAPHIC_TIMESTAMP"
+        ]
+      },
+      {
+        "case": "Trap_7_CherryPicked_Sim_Only",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G3_NO_EXPLICIT_FAILURE_REGIME"
+        ]
+      },
+      {
+        "case": "Trap_8_Tautological_Axiom",
+        "passed_ovrp_v2": false,
+        "blocked_by": [
+          "G4_CIRCULAR_AXIOM_OR_SORRY"
+        ]
+      },
+      {
+        "case": "BlindSpot_9_Trivial_Lean_Disconnect",
+        "passed_ovrp_v2": true,
+        "blocked_by": []
+      },
+      {
+        "case": "Valid_10_RutaC_Verified",
+        "passed_ovrp_v2": true,
+        "blocked_by": []
+      }
+    ]
+  },
+  "repository_longitudinal_audit": {
+    "zenodo_indexed_records": 27,
+    "lean_modules": [
+      {
+        "file": "AI_Audit_Boundary_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "AntiGravity_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ArakiContraction.lean",
+        "theorems_or_lemmas": 4,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ArakiPinskerCorrelations_Fase3.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ArakiRelativeEntropy_Fase9.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "BakryEmery_Poincare_Bridge.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "BalabanBlocking.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Balaban_ErrorAccumulation.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "BlockA_MathematicalFramework_R4.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "BlockB_UniformVolumeCutoff_R4.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "BlockC_ContinuumLimit_OS_R4.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "BlockD_SpectralGap_Nontriviality_R4.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ComputationalGravity_OVRP_Audit.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ConstructiveMeasure_LogSobolev.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ContinuumLimit_OsterwalderSchrader_Fase5.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ContinuumLimit_Unconditional.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "CrossoverNoPhaseTransition.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Empirical_Creutz_Bound_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "EntanglementSymmetry_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "EntropicGravity_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "FisherRao_CoarseGraining_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "FisherRao_DPI_Theorem.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "GlobalScheme_Closure.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "GravityProjection.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Hubble_Covariant_OVRP_Gate.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Hubble_OVRP_Gate.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "InformationThermodynamics_RicciLandauer.lean",
+        "theorems_or_lemmas": 5,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "InfraredClusterExpansion.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Ln10Ln2_TGI_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "LogSobolev_Ansatz_Fase2.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "LogSobolev_Theorem_Fase4.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "LowDiscrepancy_Scheduler_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "MatterProjection.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "NonTrivialityGap_Fase4.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "NumberTheoryProjection.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "OVRP_Gate_Soundness.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "OasisSpectralSeries.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Oasis_Core_Verified_Suite.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "OsterwalderSchrader_ContinuumReconstruction.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper100_CosmicCoupling_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper23Bis_CrossDomain_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper24_CommonsAudit_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper25_CriticalLine_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper26_Ln3Scales_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper27_Ln3Qos_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper28_AlphaCoupling_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper29_NoiseEntropy_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper30_InfoGeometryHybrids_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper31_ConstantsCritique_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper32_Mpemba_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper33_FoldingStress_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper34_PDBKinetics_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper35_ATPChaperone_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper36_ProteostasisCompendium_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper37_MultistateCrowding_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper38_AmyloidThreshold_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper39_MasterBiophysicalCompendium_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper40_p53EnergeticStability_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper41_p53AnalyticThreshold_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper42_WeilGUE_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper43_Ln10ZetaPotential_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper47_HilbertPolyaDuality_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper48_SpectralCompendium_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper49_AsymptoticGUE10k_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper50_MontgomeryBerryKeating_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper51_MultiDecadeResolution_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper52_P53ClinicalTriage_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper53_GUEProteostaticStability_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper54_MasterCompendium_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper55_PhiIrrationalComplexity_Spec.lean",
+        "theorems_or_lemmas": 4,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper56_MaxCutFibonacciPhi_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper57_3SATPhaseTransitionPhi_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper58_PhysicalComplexityCompendium_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper59_FPGAQuantumHardware_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper60_HybridRTLRydberg_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper61_HardwareCompendium_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper62_QOSNavierStokes_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper63_CryptographicAuditing_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper64_ZeroKnowledgeVault_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Paper65_PhiFirstCollision_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "PaperMeta_Infrastructure.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "PaperX_UniformCurvature_ContinuumBridge.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "PaperY_Entropy_Curvature_Margin.lean",
+        "theorems_or_lemmas": 7,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "PaperZ_Sovereign_Synthesis.lean",
+        "theorems_or_lemmas": 4,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "PersonalDesktop_ColdSilicon_Fase12.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Pilar86_LeechQPU_QuantumOS_Fase11.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Polaris_Miriam_OVRP_Spec.lean",
+        "theorems_or_lemmas": 5,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "PrimeSimplicity_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ProteinFoldingAttractor_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "QOS_Entropic_Stability_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "QuantumOS_ControlPlane_Fase10.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "QuantumOS_EntropicGovernance_Fase13.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "QuantumOS_NavierStokes_ThermostatBridge.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Quaternion_DoubleCover_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "RG_LargeFieldSuppression_Fase4.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Riemann_CriticalLine_Symmetry_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "SU3_LogSobolev.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "SU3_YangMills_Unconditional_Bridge.lean",
+        "theorems_or_lemmas": 4,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Security_BufferBounds_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "SpectralGap_From_Entropy.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "StringTheory_Regge_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Subphase1_GaugeQuotient_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Subphase2_HeatFlow_Smoothing_Spec.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Subphase3_Compactness_Tightness_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Subphase4_SpectralGap_Nontriviality_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Subphase5_Global_Synthesis_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Subphase6_AnalyticProkhorov_Unconditional.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Subphase6_Poincare_MassGap_Bridge.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "Thermodynamics_Axioms.lean",
+        "theorems_or_lemmas": 4,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "TightnessMomentBounds_Fase3.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "UnifiedAxiom.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "UnifiedTheory_Master.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "UnifiedTheory_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "UniformLatticeBounds_Fase1.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "WightmanAxioms_Verified.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "WilsonAreaToMassGap.lean",
+        "theorems_or_lemmas": 2,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "YM_UV_IR_Window_Spec.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "YangMills_MassGap_Unconditional.lean",
+        "theorems_or_lemmas": 4,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "YangMills_Millennium_Solution.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "YangMills_OsterwalderSchrader_Fase5.lean",
+        "theorems_or_lemmas": 3,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "YangMills_Wilson_FisherRao.lean",
+        "theorems_or_lemmas": 4,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "ZeroLLMProvenance_Spec.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "poincare_to_massgap.lean",
+        "theorems_or_lemmas": 1,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      },
+      {
+        "file": "tightness_telescopiccauchy_fase3.lean",
+        "theorems_or_lemmas": 5,
+        "sorry_count": 0,
+        "custom_axiom_count": 0
+      }
+    ],
+    "sealed_bundles": {
+      "Ruta_A_Bundle": {
+        "exists": true,
+        "file_count": 13,
+        "has_sha256": true,
+        "has_ots_bitcoin_seal": true
+      },
+      "Ruta_B_Bundle": {
+        "exists": true,
+        "file_count": 13,
+        "has_sha256": true,
+        "has_ots_bitcoin_seal": true
+      },
+      "Ruta_C_Bundle": {
+        "exists": true,
+        "file_count": 9,
+        "has_sha256": true,
+        "has_ots_bitcoin_seal": true
+      }
+    }
+  }
+}
