@@ -1,0 +1,131 @@
+{
+  "preregistration_id": "PREREG-WAN-UDP-DNS-REAL-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "8f1f1a0aee1570e63882f4c192aeb13a5721757218c5a4b6db6b27ea0f13d0d6",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "NO CONCLUYENTE",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "7e1c7179897dbe22042c50bf03acf9e1e3aea749",
+        "unix_ts": 1796670173,
+        "subject": "prereg(wan-udp-dns-v2.1): OTS-stamped pre-registration for live Internet UDP DNS Anycast benchmark"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "NO CONCLUYENTE",
+    "reason": "RANGE_CROSSES_THRESHOLD",
+    "n_runs": 6,
+    "range_min": 0.694856,
+    "range_max": 1.073574,
+    "threshold": 0.95
+  },
+  "gate_udp_response": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 6,
+    "range_min": 100.0,
+    "range_max": 100.0,
+    "threshold": 95.0
+  },
+  "summary_stats": {
+    "mean_ratio": 0.8816,
+    "min_ratio": 0.6949,
+    "max_ratio": 1.0736,
+    "mean_phi_response_pct": 100.0
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "WAN_UDP_DNS_C1_P99_RATIO",
+      "statement": "Raw Internet UDP DNS Anycast (1.1.1.1:53) P99 ratio (phi^-1 / AWS Jitter) across N=6 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "NO CONCLUYENTE",
+      "range": [
+        0.694856,
+        1.073574
+      ]
+    },
+    {
+      "claim_id": "WAN_UDP_DNS_C2_RESPONSE_FLOOR",
+      "statement": "Raw WAN UDP DNS response rate >= 95.0% across all N=6 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        100.0,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 4001,
+      "phi_p50_ms": 41.19,
+      "rival_p50_ms": 46.61,
+      "phi_p99_ms": 73.98,
+      "rival_p99_ms": 75.74,
+      "p99_ratio_phi_over_rival": 0.9768,
+      "phi_response_pct": 100.0,
+      "rival_response_pct": 100.0
+    },
+    {
+      "seed": 4002,
+      "phi_p50_ms": 41.58,
+      "rival_p50_ms": 37.25,
+      "phi_p99_ms": 63.53,
+      "rival_p99_ms": 75.01,
+      "p99_ratio_phi_over_rival": 0.847,
+      "phi_response_pct": 100.0,
+      "rival_response_pct": 100.0
+    },
+    {
+      "seed": 4003,
+      "phi_p50_ms": 40.76,
+      "rival_p50_ms": 51.41,
+      "phi_p99_ms": 61.46,
+      "rival_p99_ms": 88.45,
+      "p99_ratio_phi_over_rival": 0.6949,
+      "phi_response_pct": 100.0,
+      "rival_response_pct": 100.0
+    },
+    {
+      "seed": 4004,
+      "phi_p50_ms": 37.66,
+      "rival_p50_ms": 27.46,
+      "phi_p99_ms": 78.65,
+      "rival_p99_ms": 73.26,
+      "p99_ratio_phi_over_rival": 1.0736,
+      "phi_response_pct": 100.0,
+      "rival_response_pct": 100.0
+    },
+    {
+      "seed": 4005,
+      "phi_p50_ms": 37.83,
+      "rival_p50_ms": 36.27,
+      "phi_p99_ms": 66.12,
+      "rival_p99_ms": 69.03,
+      "p99_ratio_phi_over_rival": 0.9578,
+      "phi_response_pct": 100.0,
+      "rival_response_pct": 100.0
+    },
+    {
+      "seed": 4006,
+      "phi_p50_ms": 35.14,
+      "rival_p50_ms": 39.97,
+      "phi_p99_ms": 50.45,
+      "rival_p99_ms": 68.19,
+      "p99_ratio_phi_over_rival": 0.7398,
+      "phi_response_pct": 100.0,
+      "rival_response_pct": 100.0
+    }
+  ]
+}
