@@ -1,0 +1,27 @@
+{
+  "preregistration_id": "PREREG-ZERO-LLM-PROVENANCE-2026-12-07",
+  "preregistration_sha256": "d039fed6ebb2932bedcf28060f2806f3259b38efbe28ae1e63707486cd5ca04b",
+  "verdict": "CONFIRMADO",
+  "evidence_labels": [
+    "FORMALMENTE VERIFICADO",
+    "SIMULADO",
+    "MEDIDO EN REAL"
+  ],
+  "corpus": {
+    "lean_files": 124,
+    "theorems": 309,
+    "measured_runs": 5
+  },
+  "zero_llm_triage_measured": {
+    "mean_latency_ms": 0.2286,
+    "std_latency_ms": 0.2524,
+    "tokens_used": 0,
+    "false_positive_rate_pct": 0.0
+  },
+  "strong_llm_rival_baseline": {
+    "mean_latency_ms": 500.73,
+    "std_latency_ms": 148.95,
+    "false_positive_rate_pct": 3.23
+  },
+  "speedup_factor": 2190.1
+}

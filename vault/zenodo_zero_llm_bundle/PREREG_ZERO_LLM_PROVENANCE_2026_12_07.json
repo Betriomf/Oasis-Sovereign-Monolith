@@ -1,0 +1,19 @@
+{
+  "preregistration_id": "PREREG-ZERO-LLM-PROVENANCE-2026-12-07",
+  "timestamp_utc": "2026-12-07T14:05:00Z",
+  "question": "Does deterministic Zero-LLM structural triage achieve < 5.0 ms per artifact with 0 tokens and 0.0% comment-induced false positives across 124 Lean 4 modules compared to a structured-output LLM auditor baseline?",
+  "quantitative_prediction": {
+    "zero_llm_mean_latency_ms_max": 5.0,
+    "zero_llm_token_cost": 0,
+    "zero_llm_false_positive_rate_max_pct": 0.0,
+    "speedup_vs_llm_auditor_min_x": 100.0
+  },
+  "refutation_threshold": "Mean deterministic triage latency >= 5.0 ms per file, non-zero LLM token expenditure, or false-positive rate > 0.0% on comment-annotated Lean 4 modules.",
+  "strong_rival": "Structured-JSON LLM Auditor (local/API 7B-class verifier with deterministic regex pre-filter and 450 ms/file median inference latency).",
+  "datasets": [
+    "formal_proofs/*.lean (124 modules, 309 theorems)",
+    "vault/ovrp_v2_meta_audit.json"
+  ],
+  "seed": 2026,
+  "reproduction_command": "python3 tools/zero_llm_provenance_ovrp_v2.py"
+}
