@@ -1,0 +1,25 @@
+{
+  "preregistration_id": "PREREG-WAN-INTERLEAVED-AB-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-WAN-UDP-DNS-REAL-OVRP-V2.1-2026-12-07 (commit 9d460a6 -> NO CONCLUYENTE sequential [0.6949..1.0736])",
+    "PREREG-ADMISSION-PHI-OVERLOAD-OVRP-V2.1-2026-12-07 (commit 285512e -> REFUTADO uncalibrated token-bucket)"
+  ],
+  "timestamp_utc": "2026-12-07T21:20:00Z",
+  "question": "When golden-ratio pacing (phi^-1) and AWS Decorrelated Jitter are interleaved simultaneously inside the exact same 60 ms real-Internet UDP DNS window (1.1.1.1:53, 16+16 concurrent queries) across N=20 independent seeds to cancel ISP micro-burst drift, does phi^-1 achieve a trimmed P99 ratio (10th-90th percentile across seeds) < 0.92x and worst-case full range < 1.00x with >= 98.0% UDP response rate?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 20,
+    "queries_per_arm_per_seed": 16,
+    "simultaneous_window_ms": 60.0,
+    "trimmed_p99_ratio_max": 0.92,
+    "full_range_p99_ratio_max": 1.00,
+    "min_udp_response_rate_pct": 98.0
+  },
+  "refutation_threshold": "Trimmed P99 ratio (p90 of seed ratios) >= 0.92 or full-range worst-case ratio >= 1.00 (NO CONCLUYENTE if trimmed < 0.92 but full range >= 1.00; REFUTADO if trimmed >= 0.92), or UDP response rate < 98.0%.",
+  "internal_control": "Simultaneous interleaved AWS Decorrelated Jitter arm sharing the exact same socket loop, 60 ms window, DNS Anycast target 1.1.1.1:53, and N=20 seeds.",
+  "datasets": [
+    "Simultaneous interleaved live Internet UDP DNS Anycast (1.1.1.1:53, 32 interleaved packets x 20 seeds = 640 live packets)"
+  ],
+  "seeds": [8001, 8002, 8003, 8004, 8005, 8006, 8007, 8008, 8009, 8010, 8011, 8012, 8013, 8014, 8015, 8016, 8017, 8018, 8019, 8020],
+  "reproduction_command": "python3 tools/wan_interleaved_ab_ovrp_v2_1.py"
+}
