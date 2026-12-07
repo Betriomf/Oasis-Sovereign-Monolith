@@ -1,0 +1,24 @@
+{
+  "preregistration_id": "PREREG-WAN-UDP-DNS-REAL-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-UDP-KERNEL-REAL-OVRP-V2.1-2026-12-07 (commit 1ef8250 -> REFUTADO on uncontended localhost)",
+    "PREREG-WAN-NETWORK-REAL-OVRP-V2.1-2026-12-07 (commit 86430b7 -> NO CONCLUYENTE on WAN HTTPS [0.7711..1.1069])"
+  ],
+  "timestamp_utc": "2026-12-07T20:15:00Z",
+  "question": "Over raw public Internet UDP datagrams (DNS Anycast queries to 1.1.1.1:53 from Barcelona ISP) under identical 40 ms dispatch windows and 24 concurrent clients across N=6 seeds, does golden-ratio pacing (phi^-1) achieve lower worst-case P99 completion latency than AWS Decorrelated Jitter?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 6,
+    "concurrent_clients_per_burst": 24,
+    "equalized_window_ms": 40.0,
+    "p99_latency_ratio_phi_over_rival_max": 0.95,
+    "min_udp_response_rate_pct": 95.0
+  },
+  "refutation_threshold": "Any seed where P99 latency of phi^-1 >= 0.95 * P99 latency of Decorrelated Jitter (NO CONCLUYENTE if range straddles 0.95, REFUTADO if min ratio >= 0.95) or UDP response rate < 95.0%.",
+  "internal_control": "AWS Decorrelated Jitter Backoff constrained to the exact same 40 ms dispatch window, DNS query packet, target 1.1.1.1:53, and N=6 seeds.",
+  "datasets": [
+    "Live public Internet UDP DNS Anycast (1.1.1.1:53, 24 burst queries x 6 seeds)"
+  ],
+  "seeds": [4001, 4002, 4003, 4004, 4005, 4006],
+  "reproduction_command": "python3 tools/wan_udp_dns_real_ovrp_v2_1.py"
+}

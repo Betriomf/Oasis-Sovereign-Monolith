@@ -1,0 +1,18 @@
+{
+  "preregistration_id": "PREREG-UDP-KERNEL-REAL-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "timestamp_utc": "2026-12-07T19:45:00Z",
+  "question": "In real macOS loopback UDP sockets under a 120-client reconnection storm across N=10 independent seeds, does golden-ratio low-discrepancy pacing (phi^-1) achieve lower worst-case P99 burst completion latency than AWS-style Decorrelated Jitter Backoff?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "p99_latency_ratio_phi_over_rival_max": 0.95,
+    "packet_delivery_min_pct": 95.0
+  },
+  "refutation_threshold": "Any seed where P99 latency of phi^-1 >= 0.95 * P99 latency of Decorrelated Jitter (verdict NO CONCLUYENTE if range straddles 0.95, or REFUTADO if min ratio >= 0.95), or packet delivery < 95.0%.",
+  "internal_control": "Exponential Backoff with Decorrelated Jitter (AWS architecture standard) executed on identical localhost UDP sockets, payload sizes, and N=10 seeds.",
+  "datasets": [
+    "Live macOS kernel UDP loopback sockets (127.0.0.1 ephemeral ports, 120 burst clients x 10 seeds)"
+  ],
+  "seeds": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010],
+  "reproduction_command": "python3 tools/udp_real_storm_ovrp_v2_1.py"
+}

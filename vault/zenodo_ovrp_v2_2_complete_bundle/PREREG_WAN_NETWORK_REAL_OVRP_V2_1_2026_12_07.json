@@ -1,0 +1,21 @@
+{
+  "preregistration_id": "PREREG-WAN-NETWORK-REAL-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_refuted_experiment": "PREREG-UDP-KERNEL-REAL-OVRP-V2.1-2026-12-07 (commit 1ef8250, REFUTADO on uncontended localhost loopback)",
+  "timestamp_utc": "2026-12-07T20:05:00Z",
+  "question": "Over a real public WAN link (HTTPS/TLS edge endpoint and UDP DNS Anycast from Barcelona ISP) under identical 50 ms dispatch windows and 24 concurrent clients across N=6 seeds, does golden-ratio pacing (phi^-1) reduce worst-case P99 tail latency below 0.95x of AWS Decorrelated Jitter?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 6,
+    "concurrent_clients_per_burst": 24,
+    "equalized_window_ms": 50.0,
+    "p99_latency_ratio_phi_over_rival_max": 0.95,
+    "min_success_rate_pct": 95.0
+  },
+  "refutation_threshold": "Any seed where P99 latency of phi^-1 >= 0.95 * P99 latency of Decorrelated Jitter (NO CONCLUYENTE if range straddles 0.95, REFUTADO if min ratio >= 0.95) or success rate < 95.0%.",
+  "internal_control": "AWS Decorrelated Jitter Backoff constrained to the exact same 50 ms dispatch window, endpoint, payload, and N=6 seeds.",
+  "datasets": [
+    "Live public WAN HTTPS edge trace (https://www.cloudflare.com/cdn-cgi/trace) + UDP DNS query (1.1.1.1:53)"
+  ],
+  "seeds": [3001, 3002, 3003, 3004, 3005, 3006],
+  "reproduction_command": "python3 tools/wan_real_network_ovrp_v2_1.py"
+}
