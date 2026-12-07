@@ -1,0 +1,22 @@
+{
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "preregistration_sha256": "a09759931a07f76719c503dc43415e926d47f2583208a1349e5c906238bb52b4",
+  "python_version": "3.14.7",
+  "lean_version": "Lean (version 4.36.0, x86_64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "os_platform": "macOS-12.3-x86_64-i386-64bit-Mach-O",
+  "machine_arch": "x86_64",
+  "seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010
+  ],
+  "reproduction_command": "python3 tools/udp_real_storm_ovrp_v2_1.py"
+}
