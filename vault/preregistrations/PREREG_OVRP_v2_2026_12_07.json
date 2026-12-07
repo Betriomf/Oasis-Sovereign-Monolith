@@ -1,0 +1,21 @@
+{
+  "preregistration_id": "PREREG-OVRP-V2-2026-12-07",
+  "timestamp_utc": "2026-12-07T12:10:00Z",
+  "question": "Does the 5-gate OVRP v2 protocol (preregistration, strong-rival comparison, automated decision gate, Lean 4 verification, and cryptographic timestamping) detect >= 85% of structural/adversarial flaws and eliminate false-positive regex artifacts across our 124-module Lean 4 corpus and Zenodo trilogy?",
+  "quantitative_prediction": {
+    "adversarial_trap_detection_min_pct": 85.0,
+    "executable_lean_sorry_max": 0,
+    "executable_lean_custom_axioms_max": 0,
+    "documented_falsification_regimes_min": 2
+  },
+  "refutation_threshold": "Any single executable sorry/custom axiom in Lean 4, adversarial syntactic detection < 85.0%, or absence of explicit REFUTADO regimes in the longitudinal case study.",
+  "strong_rival": "Naive LLM-assisted drafting without preregistration, automated decision gates, or comment-stripped Lean 4 verification.",
+  "datasets": [
+    "vault/ovrp_v2_meta_audit.json",
+    "vault/ovrp_v2_literature_and_self_scrape.json",
+    "vault/ruta_c_falsifiable_predictions.json",
+    "vault/udp_stress_real_ovrp.json"
+  ],
+  "seed": 2026,
+  "reproduction_command": "python3 tools/ovrp_v2_self_audit.py && python3 tools/ovrp_v2_decision_gate.py"
+}

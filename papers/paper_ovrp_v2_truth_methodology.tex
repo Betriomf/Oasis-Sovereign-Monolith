@@ -1,0 +1,71 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\title{\textbf{OVRP v2: From Cryptographic Publication Provenance to Pre-Registered Falsification and Machine-Checked Truth Gates}}
+\author{Mariano Panzano Caball\'e \\ \small Independent Research Methodology, Formal Verification \& Distributed Systems \\ \small (Methodological Extension Companion to Zenodo DOIs: 10.5281/zenodo.24907380, 10.5281/zenodo.24907381, 10.5281/zenodo.24907997)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{
+\textbf{OVRP v2 Evidence Labels (Gate JSON Bound):} \texttt{FORMALMENTE VERIFICADO} $\cdot$ \texttt{SIMULADO} $\cdot$ \texttt{MEDIDO EN REAL} \\
+\textbf{Automated Gate Verdict (Step 4.5):} \texttt{CONFIRMADO} \quad \textbf{Preregistration ID:} \texttt{PREREG-OVRP-V2-2026-12-07}
+}}
+\vspace{0.8em}
+
+\begin{abstract}
+While cryptographic provenance pipelines (OVRP~v1) guarantee that a published scientific artifact is intact, timestamped, and repeatable, they do not prevent confirmation bias, post-hoc threshold tuning, or domain conflation in LLM-assisted research. We introduce \textbf{OVRP~v2}, a pre-registered falsification architecture that upgrades v1 with three structural mechanisms: (i) an immutable, commit-hashed pre-registration file prior to execution (Step~1.5), (ii) mandatory comparison against strong domain rivals under identical workloads and physical/kernel measurements (Step~4), and (iii) an automated, human-free decision gate emitting fixed verdicts (\texttt{CONFIRMADO}, \texttt{NO CONCLUYENTE}, or \texttt{REFUTADO}) coupled to front-page evidence labels (Step~4.5). We formalize the gatekeeper invariants in Lean~4 (\texttt{OVRP\_Gate\_Soundness.lean}, \texttt{0 sorry}) and conduct a longitudinal self-audit of our own methodological corrections across $27$ Zenodo publications and $124$ Lean~4 modules ($309$ theorems, $0$ executable \texttt{sorry}, $0$ custom axioms), including an explicit adversarial red-team evaluation ($88.9\%$ syntactic/structural trap detection) and an honest analysis of its remaining semantic blind spot.
+\end{abstract}
+
+\section{From Publication Integrity (v1) to Epistemic Falsifiability (v2)}
+In LLM-assisted theoretical and computational research, fluent prose and passing unit tests frequently mask subtle circularity---such as hardcoding target scale constants into axioms or cherry-picking favorable simulation regimes. OVRP~v1 solved \emph{artifact integrity} via deterministic seeds, SHA-256 manifests, OpenTimestamps Bitcoin receipts, and Zenodo archival. OVRP~v2 enforces \emph{epistemic falsifiability} prior to inspecting experimental outputs:
+\begin{enumerate}
+\item \textbf{Step 1.5 (Immutable Pre-Registration):} A dated, version-controlled JSON specification committed before the first execution, fixing a single-sentence question, quantitative prediction, refutation threshold, strong rival, datasets, and single-command reproduction rule.
+\item \textbf{Step 4 (Reinforced Strong-Rival \& Real-Environment Testing):} Every algorithmic or physical claim is benchmarked against a competitive baseline under identical seeds and loads, supplemented by real hardware/OS kernel measurements whenever applicable.
+\item \textbf{Step 4.5 (Automated Decision Gate \& Evidence Labels):} A deterministic script evaluates the pre-registered threshold without human interpretation, writing \texttt{CONFIRMADO}, \texttt{NO CONCLUYENTE}, or \texttt{REFUTADO} alongside the pre-registration SHA-256 hash. Refuted hypotheses are sealed and published identically to confirmed ones, eliminating publication bias.
+\end{enumerate}
+
+\section{Longitudinal Self-Audit of Methodological Corrections}
+Applying OVRP~v2 retrospectively and prospectively across our research trilogy exposed four concrete failure modes and drove structural corrections documented in Table~\ref{tab:corrections}.
+
+\begin{table}[h]
+\centering
+\caption{Empirical Audit of Self-Corrections Enforced by OVRP~v2 Across Published Artifacts.}
+\label{tab:corrections}
+\begin{tabular}{llll}
+\toprule
+\textbf{Artifact / DOI} & \textbf{Initial Flaw Detected} & \textbf{OVRP~v2 Mechanism} & \textbf{Verified Outcome} \\
+\midrule
+Ruta A (\texttt{24907380}) & Cosmology + network domain mix & Step 1.5 domain isolation & Split into focused papers \\
+Ruta B (\texttt{24907381}) & Idealized slot-only simulation & Step 4 real macOS UDP socket & Exposed $6.22\%$ FIFO drop \\
+Ruta C (\texttt{24907997}) & Unbounded convergence claim & Step 4.5 failure regimes & Bounded $\sigma_c$ \& ergodicity \\
+Repo Audit (\texttt{124} \texttt{.lean}) & Regex counted \texttt{sorry} in comments & Comment-stripped AST/kernel & Confirmed $0$ exec.\ \texttt{sorry} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Notably, during the meta-audit of our own repository (\texttt{tools/ovrp\_v2\_self\_audit.py}), a naive regular-expression scan (\texttt{\textbackslash bsorry\textbackslash b}) initially flagged false positives because header comments explicitly stated ``\texttt{0 sorry}''. Stripping block (\texttt{/- ... -/}) and line (\texttt{--}) comments prior to kernel verification confirmed $0$ executable \texttt{sorry} and $0$ custom axioms across all $124$ Lean~4 files ($309$ theorems).
+
+\section{Machine-Checked Gate Soundness and Red-Team Limitations}
+In \texttt{formal\_proofs/OVRP\_Gate\_Soundness.lean} (\texttt{0 errors, 0 warnings, 0 sorry}), we prove three protocol invariants: (i) \texttt{rejects\_missing\_or\_altered\_prereg}, (ii) \texttt{refutado\_is\_valid\_publishable\_outcome} (guaranteeing that \texttt{REFUTADO} artifacts pass the publication gate when properly pre-registered), and (iii) \texttt{rejects\_inflated\_formal\_label} (blocking the \texttt{FORMALMENTE VERIFICADO} badge whenever \texttt{leanSorryCount > 0} or \texttt{leanCustomAxiomCount > 0}).
+
+\paragraph{Red-Team Benchmark \& Honest Limits:} Across $9$ adversarial trap artifacts and $1$ valid reference artifact, OVRP~v2 blocked $8/9$ traps ($88.9\%$). The single unblocked trap (\texttt{BlindSpot\_9\_Trivial\_Lean\_Disconnect}) represents a fundamental boundary of automated verification: a Lean~4 file that compiles with \texttt{0 sorry} while proving a mathematically trivial statement disconnected from the physical claim in the prose. Furthermore, because the author still selects the rival baselines and numerical thresholds in Step~1.5, independent human peer review of the pre-registration remains essential.
+
+\section*{Author Contributions, AI Assistance, and Dual Licensing}
+The OVRP~v2 specification, pre-registration protocol, longitudinal self-audit, and Lean~4 formalizations were conceived, directed, and verified by \textbf{Mariano Panzano Caball\'e} (sole human author and copyright holder). Large Language Model (LLM) assistants were used strictly for \LaTeX\ typesetting and script structuring; all code, Lean~4 proofs, and audit outputs were verified by the author.
+
+\noindent\textbf{Dual Licensing \& Commercial Rights:} Manuscript text and tables are licensed under \textbf{CC BY-SA 4.0}. All Lean~4 proofs and audit scripts are licensed under \textbf{GNU AGPL-3.0}. Full commercial exploitation rights are retained by the author.
+
+\begin{thebibliography}{9}
+\bibitem{konnov2026} I.~Konnov, \emph{Who Checks the Model Checkers: Hardened Testing of TLA+ Tools}, \texttt{arXiv:2612.06013v1} (2026).
+\bibitem{zhang2026spec} W.~Zhang et al., \emph{SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task}, \texttt{arXiv:2612.01482v1} (2026).
+\bibitem{ahsan2026} M.~M. Ahsan et al., \emph{DecisionDiff: Versioned Change Control for AI-Influenced Conference Decisions}, \texttt{arXiv:2612.06879v1} (2026).
+\bibitem{panzano_rutac} M.~Panzano Caball\'e, \emph{Variational Field Equations on Fisher--Rao Statistical Manifolds, Non-Circular Renormalization Group Flow, and Falsifiable Contraction Regimes}, Zenodo \texttt{10.5281/zenodo.24907997} (2026).
+\end{thebibliography}
+
+\end{document}
