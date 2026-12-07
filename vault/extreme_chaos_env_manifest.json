@@ -1,0 +1,27 @@
+{
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "preregistration_sha256": "ed0d6749219e4636574a710c573ef77dad838dee1e0e436e7ec277a398e99e91",
+  "python_version": "3.14.7",
+  "lean_version": "Lean (version 4.36.0, x86_64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "os_platform": "macOS-12.3-x86_64-i386-64bit-Mach-O",
+  "machine_arch": "x86_64",
+  "seeds": [
+    6001,
+    6002,
+    6003,
+    6004,
+    6005,
+    6006,
+    6007,
+    6008,
+    6009,
+    6010
+  ],
+  "reproduction_command": "python3 tools/extreme_chaos_contention_ovrp_v2_1.py",
+  "gateway_topology": {
+    "workers": 4,
+    "max_queue": 4,
+    "agents": 72
+  }
+}
