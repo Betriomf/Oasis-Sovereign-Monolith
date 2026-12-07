@@ -1,0 +1,152 @@
+{
+  "preregistration_id": "PREREG-UDP-KERNEL-REAL-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "a09759931a07f76719c503dc43415e926d47f2583208a1349e5c906238bb52b4",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "REFUTADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "e6476a02fdbe0de5c822b6dab5f645518b476ec7",
+        "unix_ts": 1796669112,
+        "subject": "prereg(udp-v2.1): OTS-stamped pre-registration for real macOS UDP kernel storm benchmark (N=10 seeds)"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "REFUTADO",
+    "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 1.310326,
+    "range_max": 2.568385,
+    "threshold": 0.95
+  },
+  "gate_packet_delivery": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 100.0,
+    "range_max": 100.0,
+    "threshold": 95.0
+  },
+  "summary_stats": {
+    "mean_ratio": 1.7036,
+    "min_ratio": 1.3103,
+    "max_ratio": 2.5684,
+    "mean_phi_delivery_pct": 100.0,
+    "min_phi_delivery_pct": 100.0
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "UDP_C1_P99_RATIO_VS_AWS_JITTER",
+      "statement": "P99 burst latency ratio (phi^-1 / AWS Decorrelated Jitter) across N=10 real macOS UDP seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "REFUTADO",
+      "range": [
+        1.310326,
+        2.568385
+      ]
+    },
+    {
+      "claim_id": "UDP_C2_KERNEL_DELIVERY_FLOOR",
+      "statement": "Loopback UDP packet delivery >= 95.0% across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        100.0,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 2001,
+      "phi_p99_ms": 19.7946,
+      "rival_p99_ms": 12.0971,
+      "p99_ratio_phi_over_rival": 1.6363,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2002,
+      "phi_p99_ms": 21.3136,
+      "rival_p99_ms": 11.5859,
+      "p99_ratio_phi_over_rival": 1.8396,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2003,
+      "phi_p99_ms": 22.0297,
+      "rival_p99_ms": 14.9127,
+      "p99_ratio_phi_over_rival": 1.4772,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2004,
+      "phi_p99_ms": 22.8242,
+      "rival_p99_ms": 14.7643,
+      "p99_ratio_phi_over_rival": 1.5459,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2005,
+      "phi_p99_ms": 24.5607,
+      "rival_p99_ms": 9.5627,
+      "p99_ratio_phi_over_rival": 2.5684,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2006,
+      "phi_p99_ms": 19.1832,
+      "rival_p99_ms": 12.4105,
+      "p99_ratio_phi_over_rival": 1.5457,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2007,
+      "phi_p99_ms": 21.3975,
+      "rival_p99_ms": 16.3299,
+      "p99_ratio_phi_over_rival": 1.3103,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2008,
+      "phi_p99_ms": 24.2475,
+      "rival_p99_ms": 15.7804,
+      "p99_ratio_phi_over_rival": 1.5366,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2009,
+      "phi_p99_ms": 23.8243,
+      "rival_p99_ms": 16.1808,
+      "p99_ratio_phi_over_rival": 1.4724,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    },
+    {
+      "seed": 2010,
+      "phi_p99_ms": 23.814,
+      "rival_p99_ms": 11.3195,
+      "p99_ratio_phi_over_rival": 2.1038,
+      "phi_delivery_pct": 100.0,
+      "rival_delivery_pct": 100.0
+    }
+  ]
+}

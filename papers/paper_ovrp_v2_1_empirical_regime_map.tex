@@ -1,0 +1,66 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx}
+\usepackage{geometry}
+\geometry{margin=2.2cm}
+
+\title{\textbf{Empirical Phase Boundaries of Golden-Ratio ($\varphi^{-1}$) Low-Discrepancy Scheduling Under OVRP~v2.1: Five Pre-Registered Real-Kernel, Public-WAN, and Multi-Agent Contention Experiments}}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Research, Barcelona \\ \small (Empirical Validation Study Under OVRP~v2.1 DOI: 10.5281/zenodo.24948470)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{
+\textbf{OVRP~v2.1 Protocol Compliance:} All $5$ Pre-Registrations OTS-Stamped \& Committed Prior to Execution \\
+\textbf{Claim-Level Evidence:} \texttt{MEDIDO EN REAL} (All $5$ Regimes) $\cdot$ \texttt{FORMALMENTE VERIFICADO} ($124$ Lean~4 Modules, $0$ Broken)
+}}
+\vspace{0.8em}
+
+\begin{abstract}
+Using the hardened \textbf{OVRP~v2.1} verification framework (\texttt{10.5281/zenodo.24948470}), we establish the empirical operating boundaries of golden-ratio ($\varphi^{-1}$) low-discrepancy dispatch pacing against AWS-style Decorrelated Jitter Backoff across five separately pre-registered, Bitcoin-timestamped real-system experiments ($42$ independent seeds in total). Rather than claiming universal superiority, our automated range-gating verdict engine (\texttt{ovrp\_v2\_1\_verdict\_engine.py}) isolates three distinct physical regimes: (1) in uncontended localhost UDP sockets ($120$ clients, $N=10$ seeds), $\varphi^{-1}$ pacing is \texttt{REFUTADO} ($P_{99}$ ratio $[1.3103, 2.5684]$ vs.\ $<0.95$ threshold) because waiting across a dispersion window adds pure delay when no queue bottleneck exists; (2) over live public Internet links (Cloudflare Edge HTTPS and \texttt{1.1.1.1:53} UDP DNS Anycast, $N=6$ seeds each), both regimes yield \texttt{NO CONCLUYENTE} ($[0.7711, 1.1069]$ and $[0.6949, 1.0736]$) as external ISP jitter straddles the $0.95$ threshold despite lower mean latency; (3) against a real bounded multi-threaded HTTP/TCP gateway ($4$ workers, queue depth $8$) under $36$-agent heterogeneous contention ($N=10$ seeds), $\varphi^{-1}$ is \texttt{CONFIRMADO}, reducing $P_{99}$ tail latency in $10/10$ seeds ($[0.3357, 0.6906]$ vs.\ $<0.85$ threshold); and (4) under extreme $72$-agent overload ($4$ workers, queue depth $4$, $N=10$ seeds), cascading HTTP~429 retries push the system back into \texttt{NO CONCLUYENTE} ($[0.5958, 1.9634]$).
+\end{abstract}
+
+\section{Pre-Registered Experimental Matrix (Strict Git + OTS Chronology)}
+Every experiment was committed and timestamped via Bitcoin OpenTimestamps (\texttt{.ots}) in a standalone Git commit prior to writing or executing its measurement script. All $42$ seed runs were evaluated by the immutable version-hashed engine \texttt{ovrp\_v2\_1\_verdict\_engine.py} (\texttt{v2.1.0}) using worst-case $[\min, \max]$ range gating.
+
+\begin{table}[h]
+\centering
+\caption{Five Pre-Registered Real-System Experiments Under OVRP~v2.1 (All Labeled \texttt{MEDIDO EN REAL}).}
+\label{tab:five_exps}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+\textbf{Experiment \& Commit} & \textbf{Physical Regime} & \textbf{Seeds ($N$)} & \textbf{$P_{99}$ Ratio $[\min, \max]$} & \textbf{OVRP~v2.1 Verdict} \\
+\midrule
+1. Loopback UDP (\texttt{1ef8250}) & Uncontended kernel FIFO ($120$ clients) & $10$ & $[1.3103, 2.5684]$ & \textbf{REFUTADO} \\
+2. WAN HTTPS (\texttt{86430b7}) & Live Cloudflare Edge (\texttt{BCN/MAD/LHR}) & $6$ & $[0.7711, 1.1069]$ & \textbf{NO CONCLUYENTE} \\
+3. WAN UDP DNS (\texttt{9d460a6}) & Live \texttt{1.1.1.1:53} Anycast queries & $6$ & $[0.6949, 1.0736]$ & \textbf{NO CONCLUYENTE} \\
+4. Multi-Agent 36 (\texttt{bc9a168}) & Bounded $4$-worker / $8$-queue HTTP & $10$ & $[0.3357, 0.6906]$ & \textbf{CONFIRMADO} \\
+5. Extreme Chaos 72 (\texttt{e8c2dc8}) & Saturated $4$-worker / $4$-queue ($805$ \texttt{429}s) & $10$ & $[0.5958, 1.9634]$ & \textbf{NO CONCLUYENTE} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Physical Interpretation and Engineering Design Rule}
+The empirical phase map resolves the apparent contradiction between idealized simulations and real infrastructure:
+\begin{itemize}
+  \item \textbf{Uncontended Regime (\texttt{REFUTADO}):} When service capacity far exceeds burst arrival rate, any intentional dispersion window increases $P_{99}$ completion time.
+  \item \textbf{Contended Finite-Queue Regime (\texttt{CONFIRMADO}):} When heterogeneous agents (light telemetry, heavy SHA-256 audits, and periodic syncs) contend for finite worker threads, low-discrepancy $\varphi^{-1}$ pacing prevents burst clustering and cuts $P_{99}$ tail latency by $30.9\%$--$66.4\%$ across every seed.
+  \item \textbf{Over-Saturated Collapse Regime (\texttt{NO CONCLUYENTE}):} Once arrival load exceeds $2\times$ queue capacity ($72$ agents on $4$ workers), repeated HTTP~429 backoffs dominate tail variance for both schedulers ($\varphi^{-1}$ triggers $393$ retries vs.\ $412$ for AWS Jitter), requiring admission control rather than pacing alone.
+\end{itemize}
+
+\section*{Author Contributions, AI Assistance, and Open-Core Dual Licensing}
+Conceived, pre-registered, executed, and verified by \textbf{Mariano Panzano Caball\'e} (sole human author and copyright holder). LLM assistance was restricted to \LaTeX\ typesetting; all five real-system benchmarks, OTS timestamps, and OVRP~v2.1 range-gate verdicts were executed and verified by the author.
+
+\noindent\textbf{Open-Core Dual Licensing \& Commercial Rights:} Scientific text and tables are licensed under \textbf{CC BY-SA 4.0}. Software engines, benchmarks, and verification scripts are licensed under \textbf{GNU AGPL-3.0}, with exclusive commercial enterprise licensing rights retained by the author.
+
+\begin{thebibliography}{9}
+\bibitem{panzano_ovrp21} M.~Panzano Caball\'e, \emph{OVRP~v2.1: Chronologically Sealed Pre-Registration, Range-Based Verdict Gating, and Claim-Level Evidence Provenance}, Zenodo \texttt{10.5281/zenodo.24948470} (2026).
+\bibitem{panzano_rutab} M.~Panzano Caball\'e, \emph{Golden-Ratio Low-Discrepancy Scheduling ($\varphi^{-1}$) for Reconnection Storm Mitigation: Adaptive Simulation Bounds, Kernel UDP Socket Reality, and Machine-Checked Invariants}, Zenodo \texttt{10.5281/zenodo.24907381} (2026).
+\bibitem{panzano_compendium} M.~Panzano Caball\'e, \emph{Master Verifiable Compendium of the Oasis Research Program (OVRP~v2)}, Zenodo \texttt{10.5281/zenodo.24936323} (2026).
+\end{thebibliography}
+
+\end{document}

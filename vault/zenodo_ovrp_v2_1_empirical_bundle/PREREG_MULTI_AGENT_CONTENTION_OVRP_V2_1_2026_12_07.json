@@ -1,0 +1,27 @@
+{
+  "preregistration_id": "PREREG-MULTI-AGENT-CONTENTION-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-UDP-KERNEL-REAL-OVRP-V2.1-2026-12-07 (commit 1ef8250 -> REFUTADO on uncontended localhost)",
+    "PREREG-WAN-NETWORK-REAL-OVRP-V2.1-2026-12-07 (commit 86430b7 -> NO CONCLUYENTE on WAN HTTPS [0.7711..1.1069])",
+    "PREREG-WAN-UDP-DNS-REAL-OVRP-V2.1-2026-12-07 (commit 9d460a6 -> NO CONCLUYENTE on WAN UDP DNS [0.6949..1.0736])"
+  ],
+  "timestamp_utc": "2026-12-07T20:25:00Z",
+  "question": "Against a real multi-threaded HTTP/TCP gateway with finite worker capacity (4 workers, max queue depth 8, HTTP 429 overload shedding) queried by 36 heterogeneous concurrent agents (light telemetry, heavy SHA-256 vault reads, and synchronized reconnection bursts) across N=10 seeds, does golden-ratio pacing (phi^-1) achieve strictly lower P99 latency (< 0.85x) and lower HTTP 429 rejection rate than AWS Decorrelated Jitter?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "heterogeneous_agents_per_round": 36,
+    "gateway_workers": 4,
+    "gateway_max_queue": 8,
+    "equalized_window_ms": 60.0,
+    "p99_latency_ratio_phi_over_rival_max": 0.85,
+    "min_200_ok_delivery_pct": 95.0
+  },
+  "refutation_threshold": "Any seed where P99 latency of phi^-1 >= 0.85 * P99 latency of AWS Decorrelated Jitter (NO CONCLUYENTE if range straddles 0.85, REFUTADO if min ratio >= 0.85) or HTTP 200 OK rate < 95.0%.",
+  "internal_control": "AWS Decorrelated Jitter Backoff executed against the exact same live HTTP/TCP server, worker pool, heterogeneous agent workload mix, and N=10 seeds.",
+  "datasets": [
+    "Live multi-threaded HTTP/TCP server on 127.0.0.1 with 36 heterogeneous agents (12 telemetry, 12 SHA-256 vault audits, 12 burst syncs) x 10 seeds"
+  ],
+  "seeds": [5001, 5002, 5003, 5004, 5005, 5006, 5007, 5008, 5009, 5010],
+  "reproduction_command": "python3 tools/multi_agent_contention_ovrp_v2_1.py"
+}

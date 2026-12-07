@@ -1,0 +1,28 @@
+{
+  "preregistration_id": "PREREG-EXTREME-CHAOS-CONTENTION-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-UDP-KERNEL-REAL-OVRP-V2.1-2026-12-07 (commit 1ef8250 -> REFUTADO on uncontended localhost)",
+    "PREREG-WAN-NETWORK-REAL-OVRP-V2.1-2026-12-07 (commit 86430b7 -> NO CONCLUYENTE on WAN HTTPS [0.7711..1.1069])",
+    "PREREG-WAN-UDP-DNS-REAL-OVRP-V2.1-2026-12-07 (commit 9d460a6 -> NO CONCLUYENTE on WAN UDP DNS [0.6949..1.0736])",
+    "PREREG-MULTI-AGENT-CONTENTION-OVRP-V2.1-2026-12-07 (commit bc9a168 -> CONFIRMADO on 36-agent contention [0.3357..0.6906])"
+  ],
+  "timestamp_utc": "2026-12-07T20:40:00Z",
+  "question": "Under extreme overload (72 heterogeneous agents with periodic thundering-herd waves, heavy 12 ms SHA-256 audit tasks, and a tight 4-worker / 4-queue HTTP gateway) across N=10 seeds, does golden-ratio pacing (phi^-1) maintain worst-case P99 latency < 0.80x of AWS Decorrelated Jitter with >= 90.0% final HTTP 200 OK completion?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "heterogeneous_agents_per_round": 72,
+    "gateway_workers": 4,
+    "gateway_max_queue": 4,
+    "equalized_window_ms": 90.0,
+    "p99_latency_ratio_phi_over_rival_max": 0.80,
+    "min_200_ok_delivery_pct": 90.0
+  },
+  "refutation_threshold": "Any seed where P99 latency of phi^-1 >= 0.80 * P99 latency of AWS Decorrelated Jitter (NO CONCLUYENTE if range straddles 0.80, REFUTADO if min ratio >= 0.80) or HTTP 200 OK completion < 90.0%.",
+  "internal_control": "AWS Decorrelated Jitter Backoff executed against the exact same live 72-agent workload, 4-worker/4-queue server, and N=10 seeds.",
+  "datasets": [
+    "Live extreme-stress HTTP/TCP server on 127.0.0.1 with 72 heterogeneous agents (24 telemetry, 24 heavy 12ms SHA-256 audits, 24 periodic wave bursts) x 10 seeds"
+  ],
+  "seeds": [6001, 6002, 6003, 6004, 6005, 6006, 6007, 6008, 6009, 6010],
+  "reproduction_command": "python3 tools/extreme_chaos_contention_ovrp_v2_1.py"
+}
