@@ -1,0 +1,162 @@
+{
+  "preregistration_id": "PREREG-MULTI-AGENT-CONTENTION-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "c736cfef5bed10ce942b01a058149c2b1f865ce2b24ec2c19cc9bce003a8934d",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "CONFIRMADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "d4f002ec0315949fc7310a33f57520825519805a",
+        "unix_ts": 1796670640,
+        "subject": "prereg(multi-agent-v2.1): OTS-stamped pre-registration for heterogeneous multi-agent gateway contention benchmark"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 0.335653,
+    "range_max": 0.690635,
+    "threshold": 0.85
+  },
+  "gate_200_ok_delivery": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 97.22,
+    "range_max": 100.0,
+    "threshold": 95.0
+  },
+  "summary_stats": {
+    "mean_ratio": 0.4688,
+    "min_ratio": 0.3357,
+    "max_ratio": 0.6906,
+    "total_phi_429_retries": 8,
+    "total_rival_429_retries": 10
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "MULTI_AGENT_C1_P99_CONTENTION_RATIO",
+      "statement": "36 heterogeneous agents against bounded 4-worker HTTP gateway P99 ratio (phi^-1 / AWS Jitter) across N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        0.335653,
+        0.690635
+      ]
+    },
+    {
+      "claim_id": "MULTI_AGENT_C2_DELIVERY_FLOOR",
+      "statement": "Final HTTP 200 OK completion >= 95.0% across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        97.22,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 5001,
+      "phi_p99_ms": 163.81,
+      "rival_p99_ms": 411.99,
+      "p99_ratio_phi_over_rival": 0.3976,
+      "phi_429_retries": 2,
+      "rival_429_retries": 0,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5002,
+      "phi_p99_ms": 77.38,
+      "rival_p99_ms": 226.78,
+      "p99_ratio_phi_over_rival": 0.3412,
+      "phi_429_retries": 0,
+      "rival_429_retries": 5,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5003,
+      "phi_p99_ms": 82.25,
+      "rival_p99_ms": 144.6,
+      "p99_ratio_phi_over_rival": 0.5688,
+      "phi_429_retries": 0,
+      "rival_429_retries": 0,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5004,
+      "phi_p99_ms": 162.61,
+      "rival_p99_ms": 235.45,
+      "p99_ratio_phi_over_rival": 0.6906,
+      "phi_429_retries": 1,
+      "rival_429_retries": 0,
+      "phi_ok_pct": 97.22
+    },
+    {
+      "seed": 5005,
+      "phi_p99_ms": 82.28,
+      "rival_p99_ms": 235.17,
+      "p99_ratio_phi_over_rival": 0.3499,
+      "phi_429_retries": 0,
+      "rival_429_retries": 3,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5006,
+      "phi_p99_ms": 77.66,
+      "rival_p99_ms": 230.49,
+      "p99_ratio_phi_over_rival": 0.3369,
+      "phi_429_retries": 0,
+      "rival_429_retries": 2,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5007,
+      "phi_p99_ms": 76.22,
+      "rival_p99_ms": 227.08,
+      "p99_ratio_phi_over_rival": 0.3357,
+      "phi_429_retries": 0,
+      "rival_429_retries": 0,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5008,
+      "phi_p99_ms": 79.73,
+      "rival_p99_ms": 141.19,
+      "p99_ratio_phi_over_rival": 0.5647,
+      "phi_429_retries": 0,
+      "rival_429_retries": 0,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5009,
+      "phi_p99_ms": 149.04,
+      "rival_p99_ms": 234.84,
+      "p99_ratio_phi_over_rival": 0.6346,
+      "phi_429_retries": 0,
+      "rival_429_retries": 0,
+      "phi_ok_pct": 100.0
+    },
+    {
+      "seed": 5010,
+      "phi_p99_ms": 112.4,
+      "rival_p99_ms": 240.2,
+      "p99_ratio_phi_over_rival": 0.4679,
+      "phi_429_retries": 5,
+      "rival_429_retries": 0,
+      "phi_ok_pct": 100.0
+    }
+  ]
+}
