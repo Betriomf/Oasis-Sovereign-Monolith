@@ -1,0 +1,25 @@
+{
+  "preregistration_id": "PREREG-OLLAMA-LOCAL-LLM-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-MULTI-AGENT-CONTENTION-OVRP-V2.1-2026-12-07 (commit bc9a168 -> CONFIRMADO [0.3357..0.6906])",
+    "PREREG-C99-NATIVE-UDP-KERNEL-OVRP-V2.1-2026-12-07 (commit 37732ff -> 64.9% vs 26.12% 16KB socket survival)"
+  ],
+  "timestamp_utc": "2026-12-07T22:00:00Z",
+  "question": "Against the real local Ollama inference server (127.0.0.1:11434) queried by 12 concurrent agents (deterministic short completions, num_predict=12, temperature=0) across N=10 seeds, does golden-ratio low-discrepancy dispatch pacing (phi^-1) reduce worst-case P99 inference completion latency (< 0.92x) compared to AWS Decorrelated Jitter while maintaining >= 99.0% HTTP 200 completion?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "concurrent_llm_agents": 12,
+    "num_predict_tokens": 12,
+    "dispatch_window_ms": 180.0,
+    "p99_latency_ratio_phi_over_aws_max": 0.92,
+    "min_200_ok_delivery_pct": 99.0
+  },
+  "refutation_threshold": "Any seed where phi^-1 P99 inference latency >= 0.92 * AWS Decorrelated Jitter (NO CONCLUYENTE if range straddles 0.92, REFUTADO if min >= 0.92) or HTTP 200 completion < 99.0%.",
+  "internal_control": "AWS Decorrelated Jitter executing against the exact same local Ollama model, prompt payload, 180 ms window, and N=10 seeds.",
+  "datasets": [
+    "Live local Ollama HTTP API (http://127.0.0.1:11434/api/generate, 12 concurrent agents x 10 seeds)"
+  ],
+  "seeds": [12001, 12002, 12003, 12004, 12005, 12006, 12007, 12008, 12009, 12010],
+  "reproduction_command": "python3 tools/ollama_local_llm_ovrp_v2_1.py"
+}
