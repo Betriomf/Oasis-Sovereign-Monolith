@@ -1,0 +1,29 @@
+{
+  "preregistration_id": "PREREG-PROPORTIONAL-CONTENTION-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-MULTI-AGENT-CONTENTION-OVRP-V2.1-2026-12-07 (commit bc9a168 -> CONFIRMADO 36 agents / 4 workers [0.3357..0.6906])",
+    "PREREG-K6-SCALE-CURVE-OVRP-V2.1-2026-12-07 (commit 220a201 -> 100 VUs mean 0.5625, 500+ VUs local CPU thrashing)",
+    "PREREG-K6-CLOUD-DISTRIBUTED-OVRP-V2.1-2026-12-07 (commit 013caed -> deferred cloud pre-registration)"
+  ],
+  "timestamp_utc": "2026-12-07T22:40:00Z",
+  "question": "Keeping contention density strictly invariant at 9 virtual users per server worker (N = 18, 36, 54, and 72 k6 VUs against 2, 4, 6, and 8 workers, queue depth = 2x workers) within native hardware thread limits across N=8 seeds, does per-client golden-ratio (phi^-1) dispatch + backoff achieve worst-case P99 latency ratio < 0.80x across all 4 population sizes with >= 98.0% HTTP 200 completion?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 8,
+    "proportional_tiers": [
+      {"vus": 18, "workers": 2, "max_queue": 4},
+      {"vus": 36, "workers": 4, "max_queue": 8},
+      {"vus": 54, "workers": 6, "max_queue": 12},
+      {"vus": 72, "workers": 8, "max_queue": 16}
+    ],
+    "p99_latency_ratio_max": 0.80,
+    "min_200_ok_delivery_pct": 98.0
+  },
+  "refutation_threshold": "Any proportional tier where worst-case P99 ratio (phi^-1 / AWS Decorrelated Jitter) >= 0.80 (NO CONCLUYENTE if range straddles 0.80, REFUTADO if min >= 0.80) or HTTP 200 OK completion < 98.0%.",
+  "internal_control": "Identical k6 JavaScript VU workload executing AWS Decorrelated Jitter dispatch + retry backoff against the exact same proportional bounded HTTP gateway and N=8 seeds.",
+  "datasets": [
+    "Compiled Go k6 load generator against proportional bounded HTTP gateway (18, 36, 54, 72 VUs x 8 seeds)"
+  ],
+  "seeds": [15001, 15002, 15003, 15004, 15005, 15006, 15007, 15008],
+  "reproduction_command": "python3 tools/proportional_contention_ovrp_v2_1.py"
+}
