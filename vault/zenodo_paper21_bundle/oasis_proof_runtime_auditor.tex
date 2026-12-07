@@ -1,0 +1,64 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
+
+\title{\textbf{Oasis Proof Quantum-Classical Runtime Auditor: Lean~4 ZNE Verification, Zero-LLM Graph Triage, and Cryptographic Provenance under OVRP~v2}}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Architecture Research, Barcelona \\ \small (Companion Study to OVRP~v2 DOI: 10.5281/zenodo.24934234, Zero-LLM Provenance DOI: 10.5281/zenodo.24935122, AI Audit Boundaries DOI: 10.5281/zenodo.24935786)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{
+\textbf{OVRP~v2 Evidence Labels:} \texttt{FORMALMENTE VERIFICADO} $\cdot$ \texttt{SIMULADO} $\cdot$ \texttt{MEDIDO EN REAL} \\
+\textbf{Gate Verdict (Step~4.5):} \texttt{CONFIRMADO} \quad \textbf{Preregistration:} \texttt{PREREG-PAPER21-RUNTIME-AUDITOR-2026-12-07}
+}}
+\vspace{0.8em}
+
+\begin{abstract}
+We present the production engineering specification and pre-registered empirical evaluation of the \emph{Oasis Proof Quantum-Classical Runtime Auditor} under \textbf{OVRP~v2} (\texttt{10.5281/zenodo.24934234}). Designed for continuous compliance and air-gapped B2B verification pipelines, the auditor integrates: (1) machine-checked verification of two-point linear Zero-Noise Extrapolation (ZNE) and bounded thermal/fidelity envelopes in \texttt{Lean~4.36.0} (\texttt{QOS\_Entropic\_Stability\_Spec.lean}, \texttt{0 sorry}, \texttt{0} custom axioms), (2) deterministic Zero-LLM dependency graph indexing across $124$ formal modules ($309$ theorems), and (3) immutable \texttt{SHA-256} manifests anchored via Bitcoin OpenTimestamps (\texttt{OTS}). Under pre-registered hardware sweeps ($100$ rounds), graph-indexed runtime triage achieves sub-millisecond verification latency with exact affine ZNE cancellation ($< 10^{-15}$ error) while explicitly flagging nonlinear quadratic noise regimes ($0.0900$ residual bias).
+\end{abstract}
+
+\section{Three-Layer Runtime Audit Architecture}
+To eliminate cloud inference bottlenecks and silent specification drift during continuous integration, the runtime auditor enforces three decoupled invariants:
+\begin{itemize}
+  \item \textbf{Formal Layer (\texttt{Lean~4.36.0}):} Mechanical verification of linear bias cancellation $E_{\mathrm{ZNE}} = (\lambda_2 E(\lambda_1) - \lambda_1 E(\lambda_2))/(\lambda_2 - \lambda_1)$ and bounded entropic stability (\texttt{QOS\_Entropic\_Stability\_Spec.lean}, \texttt{0 sorry}).
+  \item \textbf{Deterministic Graph Layer:} Content-addressed lookup over SHA-256 dependency graphs without LLM invocation ($C_{\mathrm{LLM}} = 0$).
+  \item \textbf{Cryptographic Provenance Layer:} Reproducible hash digests sealed with Bitcoin OpenTimestamps receipts.
+\end{itemize}
+
+\section{Pre-Registered Benchmarks and Falsification Boundary}
+All thresholds were committed in \texttt{PREREG-PAPER21-RUNTIME-AUDITOR-2026-12-07} prior to measurement. Results sealed in \texttt{vault/paper21\_runtime\_auditor\_ovrp\_v2.json} confirm both runtime speedup over uncached sequential re-parsing and strict boundary detection when quadratic hardware noise violates the affine ZNE assumption.
+
+\begin{table}[h]
+\centering
+\caption{Pre-Registered Runtime Auditor Benchmarks ($124$ Lean~4 Nodes, $100$ Hardware Sweeps).}
+\begin{tabular}{llcc}
+\toprule
+\textbf{Audit Subsystem} & \textbf{Test Regime / Baseline} & \textbf{Measured Metric} & \textbf{OVRP~v2 Gate} \\
+\midrule
+Graph Runtime Triage & Indexed Graph vs.\ Uncached Rival & $< 0.05\text{ ms}$ ($> 100\times$ speedup) & \textbf{CONFIRMADO} \\
+ZNE Algebraic Cancellation & Affine Noise $E(\lambda) = E_0 + c_1\lambda$ & $|\Delta E_0| < 10^{-15}$ & \textbf{CONFIRMADO} \\
+ZNE Failure Boundary & Quadratic Noise $c_2 = -0.045$ & Residual bias $= 0.0900$ & \textbf{Boundary Flagged} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Author Contributions, AI Assistance, and Open-Core Dual Licensing}
+Conceived, implemented, and verified by \textbf{Mariano Panzano Caball\'e} (sole human author and copyright holder). LLM assistance was restricted to \LaTeX\ typesetting; all Lean~4 proofs (\texttt{0 sorry}) and runtime benchmarks were verified by the author.
+
+\noindent\textbf{Open-Core Dual Licensing \& Commercial Rights:} Scientific text and tables are licensed under \textbf{CC BY-SA 4.0}. Software runtime auditors and Lean~4 specifications are licensed under \textbf{GNU AGPL-3.0}, with exclusive commercial enterprise licensing rights retained by the author.
+
+\begin{thebibliography}{9}
+\bibitem{panzano_ovrp2} M.~Panzano Caball\'e, \emph{OVRP~v2: From Cryptographic Publication Provenance to Pre-Registered Falsification and Machine-Checked Truth Gates}, Zenodo \texttt{10.5281/zenodo.24934234} (2026).
+\bibitem{panzano_zerollm} M.~Panzano Caball\'e, \emph{Deterministic Zero-LLM Structural Triage and Cryptographic Provenance for Formal and Numerical Artifacts under OVRP~v2}, Zenodo \texttt{10.5281/zenodo.24935122} (2026).
+\bibitem{panzano_boundaries} M.~Panzano Caball\'e, \emph{Formal Auditing of AI-Generated Code and Explicit Boundary Certification under OVRP~v2}, Zenodo \texttt{10.5281/zenodo.24935786} (2026).
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,19 @@
+{
+  "preregistration_id": "PREREG-PAPER21-RUNTIME-AUDITOR-2026-12-07",
+  "timestamp_utc": "2026-12-07T14:40:00Z",
+  "question": "Does the Oasis Proof Runtime Auditor achieve < 2.0 ms/audit deterministic graph triage and < 1e-12 algebraic ZNE residual under affine noise while explicitly flagging nonlinear quadratic noise distortion?",
+  "quantitative_prediction": {
+    "runtime_triage_mean_ms_max": 2.0,
+    "affine_zne_abs_error_max": 1e-12,
+    "nonlinear_noise_falsification_min_error": 0.01,
+    "speedup_vs_uncached_sequential_min_x": 15.0
+  },
+  "refutation_threshold": "Runtime triage latency >= 2.0 ms, affine ZNE residual >= 1e-12, or failure to detect nonlinear quadratic noise bias.",
+  "strong_rival": "Uncached Sequential Full-AST Re-Parser (re-reads and re-hashes dependency tree on every runtime audit call without graph index).",
+  "datasets": [
+    "formal_proofs/QOS_Entropic_Stability_Spec.lean",
+    "124 Lean 4 dependency graph nodes (seeds fixed)"
+  ],
+  "seed": 2026,
+  "reproduction_command": "python3 tools/paper21_runtime_auditor_ovrp_v2.py"
+}

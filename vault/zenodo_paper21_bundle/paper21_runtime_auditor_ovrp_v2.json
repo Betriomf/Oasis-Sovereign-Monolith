@@ -1,0 +1,27 @@
+{
+  "preregistration_id": "PREREG-PAPER21-RUNTIME-AUDITOR-2026-12-07",
+  "preregistration_sha256": "f2288f6147c3281ee3c3ba803455d6446db71a879291f18f312cde8c84d6b36d",
+  "verdict": "CONFIRMADO",
+  "evidence_labels": [
+    "FORMALMENTE VERIFICADO",
+    "SIMULADO",
+    "MEDIDO EN REAL"
+  ],
+  "runtime_triage_benchmark": {
+    "nodes_indexed": 124,
+    "rounds": 100,
+    "graph_cached_mean_ms": 0.0319,
+    "graph_cached_std_ms": 0.0221,
+    "uncached_rival_mean_ms": 4.0254,
+    "uncached_rival_std_ms": 0.9968,
+    "speedup_factor": 126.4
+  },
+  "zne_boundary_audit": {
+    "e0_true": 0.875,
+    "affine_noise_estimate": 0.875,
+    "affine_abs_error": 0.0,
+    "nonlinear_quadratic_estimate": 0.965,
+    "nonlinear_residual_bias": 0.09,
+    "nonlinear_boundary_violated": true
+  }
+}
