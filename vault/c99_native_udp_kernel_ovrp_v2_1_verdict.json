@@ -1,0 +1,152 @@
+{
+  "preregistration_id": "PREREG-C99-NATIVE-UDP-KERNEL-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "083b962ef3aa2817d7b3dbdd7ad94f7b7023a6253b7b185d1dde34b9fad0165d",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "REFUTADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "a534b21ff24379b8b40b4c0521b71a9fc10a1b77",
+        "unix_ts": 1796675611,
+        "subject": "prereg(c99-native-udp-v2.1): OTS-stamped pre-registration for pure C99 POSIX UDP kernel buffer benchmark (N=10 seeds)"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "NO CONCLUYENTE",
+    "reason": "RANGE_CROSSES_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 0.301386,
+    "range_max": 2.103026,
+    "threshold": 0.9
+  },
+  "gate_udp_delivery": {
+    "verdict": "REFUTADO",
+    "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 50.83,
+    "range_max": 75.17,
+    "threshold": 98.0
+  },
+  "summary_stats": {
+    "mean_ratio": 0.9269,
+    "min_ratio": 0.3014,
+    "max_ratio": 2.103,
+    "mean_c99_phi_delivery_pct": 64.9,
+    "mean_c99_aws_delivery_pct": 26.12
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "C99_UDP_C1_P99_RATIO",
+      "statement": "Native C99 POSIX UDP P99 RTT ratio (c99_phi / c99_aws) with 16KB SO_RCVBUF across N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "NO CONCLUYENTE",
+      "range": [
+        0.301386,
+        2.103026
+      ]
+    },
+    {
+      "claim_id": "C99_UDP_C2_DELIVERY_FLOOR",
+      "statement": "Native C99 phi^-1 UDP packet delivery >= 98.0% across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "REFUTADO",
+      "range": [
+        50.83,
+        75.17
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 11001,
+      "c99_phi_p99_ms": 2.549,
+      "c99_aws_p99_ms": 2.485,
+      "p99_ratio_c99_phi_over_aws": 1.0258,
+      "c99_phi_delivery_pct": 60.0,
+      "c99_aws_delivery_pct": 29.0
+    },
+    {
+      "seed": 11002,
+      "c99_phi_p99_ms": 2.509,
+      "c99_aws_p99_ms": 2.673,
+      "p99_ratio_c99_phi_over_aws": 0.9386,
+      "c99_phi_delivery_pct": 70.0,
+      "c99_aws_delivery_pct": 28.17
+    },
+    {
+      "seed": 11003,
+      "c99_phi_p99_ms": 2.155,
+      "c99_aws_p99_ms": 2.867,
+      "p99_ratio_c99_phi_over_aws": 0.7517,
+      "c99_phi_delivery_pct": 75.17,
+      "c99_aws_delivery_pct": 26.83
+    },
+    {
+      "seed": 11004,
+      "c99_phi_p99_ms": 2.295,
+      "c99_aws_p99_ms": 2.128,
+      "p99_ratio_c99_phi_over_aws": 1.0785,
+      "c99_phi_delivery_pct": 66.67,
+      "c99_aws_delivery_pct": 28.83
+    },
+    {
+      "seed": 11005,
+      "c99_phi_p99_ms": 2.192,
+      "c99_aws_p99_ms": 2.566,
+      "p99_ratio_c99_phi_over_aws": 0.8542,
+      "c99_phi_delivery_pct": 65.5,
+      "c99_aws_delivery_pct": 24.67
+    },
+    {
+      "seed": 11006,
+      "c99_phi_p99_ms": 2.446,
+      "c99_aws_p99_ms": 2.791,
+      "p99_ratio_c99_phi_over_aws": 0.8764,
+      "c99_phi_delivery_pct": 69.67,
+      "c99_aws_delivery_pct": 28.17
+    },
+    {
+      "seed": 11007,
+      "c99_phi_p99_ms": 2.403,
+      "c99_aws_p99_ms": 2.635,
+      "p99_ratio_c99_phi_over_aws": 0.912,
+      "c99_phi_delivery_pct": 68.67,
+      "c99_aws_delivery_pct": 28.0
+    },
+    {
+      "seed": 11008,
+      "c99_phi_p99_ms": 5.491,
+      "c99_aws_p99_ms": 2.611,
+      "p99_ratio_c99_phi_over_aws": 2.103,
+      "c99_phi_delivery_pct": 50.83,
+      "c99_aws_delivery_pct": 25.67
+    },
+    {
+      "seed": 11009,
+      "c99_phi_p99_ms": 3.937,
+      "c99_aws_p99_ms": 13.063,
+      "p99_ratio_c99_phi_over_aws": 0.3014,
+      "c99_phi_delivery_pct": 53.67,
+      "c99_aws_delivery_pct": 17.5
+    },
+    {
+      "seed": 11010,
+      "c99_phi_p99_ms": 2.278,
+      "c99_aws_p99_ms": 5.324,
+      "p99_ratio_c99_phi_over_aws": 0.4279,
+      "c99_phi_delivery_pct": 68.83,
+      "c99_aws_delivery_pct": 24.33
+    }
+  ]
+}
