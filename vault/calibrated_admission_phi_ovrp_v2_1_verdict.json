@@ -1,0 +1,181 @@
+{
+  "preregistration_id": "PREREG-CALIBRATED-ADMISSION-PHI-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "21b74f6afcd965ff2c087af82ac5377e8ccd07e48e22a0a9148adbd8333d3bb5",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "NO CONCLUYENTE",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "61119a1809d92d9d53056e37d70e5841f138ad8a",
+        "unix_ts": 1796675212,
+        "subject": "prereg(calibrated-admission-v2.1): OTS-stamped pre-registration for service-calibrated (181.8 req/s) Token-Bucket + phi^-1 benchmark"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "NO CONCLUYENTE",
+    "reason": "RANGE_CROSSES_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 0.590098,
+    "range_max": 1.807267,
+    "threshold": 0.9
+  },
+  "gate_200_ok_delivery": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 100.0,
+    "range_max": 100.0,
+    "threshold": 98.0
+  },
+  "summary_stats": {
+    "mean_ratio": 1.3655,
+    "min_ratio": 0.5901,
+    "max_ratio": 1.8073,
+    "total_cal_phi_429_retries": 0,
+    "total_rival_429_retries": 520,
+    "http_429_reduction_pct": 100.0,
+    "min_cal_phi_ok_pct": 100.0
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "CAL_ADMISSION_C1_P99_RATIO",
+      "statement": "Service-calibrated Token-Bucket (181.8 req/s) + phi^-1 P99 ratio over AWS Jitter across N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "NO CONCLUYENTE",
+      "range": [
+        0.590098,
+        1.807267
+      ]
+    },
+    {
+      "claim_id": "CAL_ADMISSION_C2_429_COLLAPSE",
+      "statement": "HTTP 429 overload rejection reduction >= 80.0% across 720 requests.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "measured_reduction_pct": 100.0
+    },
+    {
+      "claim_id": "CAL_ADMISSION_C3_DELIVERY_FLOOR",
+      "statement": "HTTP 200 OK completion >= 98.0% across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        100.0,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 10001,
+      "cal_phi_p99_ms": 390.94,
+      "rival_p99_ms": 662.5,
+      "p99_ratio_cal_phi_over_rival": 0.5901,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 48,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 94.44
+    },
+    {
+      "seed": 10002,
+      "cal_phi_p99_ms": 387.75,
+      "rival_p99_ms": 271.14,
+      "p99_ratio_cal_phi_over_rival": 1.4301,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 48,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 97.22
+    },
+    {
+      "seed": 10003,
+      "cal_phi_p99_ms": 464.86,
+      "rival_p99_ms": 331.36,
+      "p99_ratio_cal_phi_over_rival": 1.4029,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 66,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 94.44
+    },
+    {
+      "seed": 10004,
+      "cal_phi_p99_ms": 387.39,
+      "rival_p99_ms": 271.74,
+      "p99_ratio_cal_phi_over_rival": 1.4256,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 39,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 80.56
+    },
+    {
+      "seed": 10005,
+      "cal_phi_p99_ms": 400.4,
+      "rival_p99_ms": 221.55,
+      "p99_ratio_cal_phi_over_rival": 1.8073,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 41,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 86.11
+    },
+    {
+      "seed": 10006,
+      "cal_phi_p99_ms": 392.31,
+      "rival_p99_ms": 292.86,
+      "p99_ratio_cal_phi_over_rival": 1.3396,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 54,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 93.06
+    },
+    {
+      "seed": 10007,
+      "cal_phi_p99_ms": 388.33,
+      "rival_p99_ms": 296.34,
+      "p99_ratio_cal_phi_over_rival": 1.3104,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 69,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 91.67
+    },
+    {
+      "seed": 10008,
+      "cal_phi_p99_ms": 400.05,
+      "rival_p99_ms": 258.43,
+      "p99_ratio_cal_phi_over_rival": 1.548,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 33,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 95.83
+    },
+    {
+      "seed": 10009,
+      "cal_phi_p99_ms": 387.86,
+      "rival_p99_ms": 268.53,
+      "p99_ratio_cal_phi_over_rival": 1.4444,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 47,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 93.06
+    },
+    {
+      "seed": 10010,
+      "cal_phi_p99_ms": 394.97,
+      "rival_p99_ms": 291.14,
+      "p99_ratio_cal_phi_over_rival": 1.3566,
+      "cal_phi_429_retries": 0,
+      "rival_429_retries": 75,
+      "cal_phi_ok_pct": 100.0,
+      "rival_ok_pct": 88.89
+    }
+  ]
+}

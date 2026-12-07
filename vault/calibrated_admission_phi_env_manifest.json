@@ -1,0 +1,27 @@
+{
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "preregistration_sha256": "21b74f6afcd965ff2c087af82ac5377e8ccd07e48e22a0a9148adbd8333d3bb5",
+  "python_version": "3.14.7",
+  "lean_version": "Lean (version 4.36.0, x86_64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "os_platform": "macOS-12.3-x86_64-i386-64bit-Mach-O",
+  "machine_arch": "x86_64",
+  "seeds": [
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010
+  ],
+  "reproduction_command": "python3 tools/calibrated_admission_phi_ovrp_v2_1.py",
+  "calibrated_admission": {
+    "capacity": 4,
+    "refill_ms": 5.5,
+    "rate_req_s": 181.8
+  }
+}
