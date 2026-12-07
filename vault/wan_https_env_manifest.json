@@ -1,0 +1,19 @@
+{
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "preregistration_sha256": "74cf828ebdccafe0d96b58740794a1ced35fe3f1b7642e0a5248bc87e5501cbf",
+  "python_version": "3.14.7",
+  "lean_version": "Lean (version 4.36.0, x86_64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "os_platform": "macOS-12.3-x86_64-i386-64bit-Mach-O",
+  "machine_arch": "x86_64",
+  "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006
+  ],
+  "reproduction_command": "python3 tools/wan_real_network_ovrp_v2_1.py",
+  "target_wan_endpoint": "https://www.cloudflare.com/cdn-cgi/trace"
+}
