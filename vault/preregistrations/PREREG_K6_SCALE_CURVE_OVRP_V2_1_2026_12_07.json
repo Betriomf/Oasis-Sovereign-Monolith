@@ -1,0 +1,31 @@
+{
+  "preregistration_id": "PREREG-K6-SCALE-CURVE-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-MULTI-AGENT-CONTENTION-OVRP-V2.1-2026-12-07 (commit bc9a168 -> CONFIRMADO 36 agents [0.3357..0.6906])",
+    "PREREG-OLLAMA-LOCAL-LLM-OVRP-V2.1-2026-12-07 (commit 3fee39a -> NO CONCLUYENTE 180ms window vs 42s LLM service time)"
+  ],
+  "timestamp_utc": "2026-12-07T22:15:00Z",
+  "question": "Using compiled Go k6 virtual users executing real per-client golden-ratio (phi^-1) dispatch + backoff versus AWS Decorrelated Jitter across 6 concurrency tiers (4, 12, 24, 100, 500, and 2000 VUs) against a bounded multi-worker HTTP gateway on macOS, does the P99 tail latency advantage scale monotonically with concurrency (ratio < 0.85 at 4-24 VUs, < 0.60 at 100-500 VUs, and < 0.50 at 2000 VUs)?",
+  "quantitative_prediction": {
+    "scale_tiers_vus": [4, 12, 24, 100, 500, 2000],
+    "seeds_per_tier": 5,
+    "p99_ratio_max_by_tier": {
+      "4": 0.90,
+      "12": 0.85,
+      "24": 0.80,
+      "100": 0.60,
+      "500": 0.60,
+      "2000": 0.50
+    },
+    "min_200_ok_delivery_pct": 95.0,
+    "hardware_boundary_disclaimer": "Local MacBook Air loopback simulation measures algorithmic scaling trend; does not replace multi-node datacenter WAN physics."
+  },
+  "refutation_threshold": "Any tier where worst-case P99 ratio (phi^-1 / AWS Decorrelated Jitter) meets or exceeds its tier threshold (NO CONCLUYENTE if some tiers pass and high-scale tiers invert/plateau; REFUTADO if high-scale tiers 100/500/2000 fail), or HTTP 200 OK completion < 95.0%.",
+  "internal_control": "Identical k6 JavaScript VU workload executing AWS Decorrelated Jitter dispatch + retry backoff against the exact same bounded HTTP gateway and concurrency tiers (4, 12, 24, 100, 500, 2000 VUs).",
+  "datasets": [
+    "Compiled Go k6 load generator against local bounded HTTP gateway across [4, 12, 24, 100, 500, 2000] VUs x 5 seeds"
+  ],
+  "seeds": [13001, 13002, 13003, 13004, 13005],
+  "reproduction_command": "python3 tools/k6_scale_curve_ovrp_v2_1.py"
+}
