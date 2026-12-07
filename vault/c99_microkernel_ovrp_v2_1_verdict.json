@@ -1,0 +1,173 @@
+{
+  "preregistration_id": "PREREG-C99-MICROKERNEL-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "9cc55bb37b6ecac82b93b5f0a66459e30f32bc3f59cdf0b5aba0ffa9089d6ce1",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "REFUTADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "6679c43ac7b5c185abba65d07c177435a9a93052",
+        "unix_ts": 1796674475,
+        "subject": "prereg(c99-microkernel-v2.1): OTS-stamped pre-registration for native C99 vs Python O(1) phi^-1 scheduler benchmark"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_c99_latency_ns": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 0.357,
+    "range_max": 0.701,
+    "threshold": 25.0
+  },
+  "gate_speedup_x": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 1013.82992,
+    "range_max": 1806.38168,
+    "threshold": 40.0
+  },
+  "gate_bit_exact_checksum": {
+    "verdict": "REFUTADO",
+    "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 100.0,
+    "range_max": 100.0,
+    "threshold": 100.0
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "C99_C1_SUB_25NS_LATENCY",
+      "statement": "Native C99 -O3 phi^-1 Weyl step + BitMaskOS 0x8800 executes in < 25.0 ns/op across N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        0.357,
+        0.701
+      ]
+    },
+    {
+      "claim_id": "C99_C2_40X_SPEEDUP",
+      "statement": "Native C99 -O3 achieves > 40.0x speedup over pure Python 3 across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        1013.82992,
+        1806.38168
+      ]
+    },
+    {
+      "claim_id": "C99_C3_BIT_EXACT_EQUIVALENCE",
+      "statement": "100% bit-identical 64-bit state checksums between C99 and Python 3 across 10^7 operations.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "REFUTADO",
+      "range": [
+        100.0,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 9001,
+      "c99_ns_per_op": 0.357,
+      "python_ns_per_op": 600.93,
+      "speedup_x": 1683.27,
+      "checksum_c99": "99a84a8cebc2e175",
+      "checksum_python": "99a84a8cebc2e175",
+      "bit_exact": true
+    },
+    {
+      "seed": 9002,
+      "c99_ns_per_op": 0.446,
+      "python_ns_per_op": 651.64,
+      "speedup_x": 1461.08,
+      "checksum_c99": "f25e0309d9bae0d1",
+      "checksum_python": "f25e0309d9bae0d1",
+      "bit_exact": true
+    },
+    {
+      "seed": 9003,
+      "c99_ns_per_op": 0.403,
+      "python_ns_per_op": 726.89,
+      "speedup_x": 1803.69,
+      "checksum_c99": "db2c4a8ccbd2e10d",
+      "checksum_python": "db2c4a8ccbd2e10d",
+      "bit_exact": true
+    },
+    {
+      "seed": 9004,
+      "c99_ns_per_op": 0.701,
+      "python_ns_per_op": 710.69,
+      "speedup_x": 1013.83,
+      "checksum_c99": "0dff800739bae161",
+      "checksum_python": "0dff800739bae161",
+      "bit_exact": true
+    },
+    {
+      "seed": 9005,
+      "c99_ns_per_op": 0.533,
+      "python_ns_per_op": 758.99,
+      "speedup_x": 1423.99,
+      "checksum_c99": "faadcaba2fd2e19d",
+      "checksum_python": "faadcaba2fd2e19d",
+      "bit_exact": true
+    },
+    {
+      "seed": 9006,
+      "c99_ns_per_op": 0.415,
+      "python_ns_per_op": 662.67,
+      "speedup_x": 1596.8,
+      "checksum_c99": "2393003719cae1f1",
+      "checksum_python": "2393003719cae1f1",
+      "bit_exact": true
+    },
+    {
+      "seed": 9007,
+      "c99_ns_per_op": 0.43,
+      "python_ns_per_op": 740.63,
+      "speedup_x": 1722.39,
+      "checksum_c99": "18bdcaac0fd2e615",
+      "checksum_python": "18bdcaac0fd2e615",
+      "bit_exact": true
+    },
+    {
+      "seed": 9008,
+      "c99_ns_per_op": 0.39,
+      "python_ns_per_op": 703.83,
+      "speedup_x": 1804.7,
+      "checksum_c99": "41ef802979cae9b1",
+      "checksum_python": "41ef802979cae9b1",
+      "bit_exact": true
+    },
+    {
+      "seed": 9009,
+      "c99_ns_per_op": 0.416,
+      "python_ns_per_op": 751.45,
+      "speedup_x": 1806.38,
+      "checksum_c99": "3f1c4aac6be2e915",
+      "checksum_python": "3f1c4aac6be2e915",
+      "bit_exact": true
+    },
+    {
+      "seed": 9010,
+      "c99_ns_per_op": 0.426,
+      "python_ns_per_op": 667.79,
+      "speedup_x": 1567.57,
+      "checksum_c99": "606e013759cae9b1",
+      "checksum_python": "606e013759cae9b1",
+      "bit_exact": true
+    }
+  ]
+}
