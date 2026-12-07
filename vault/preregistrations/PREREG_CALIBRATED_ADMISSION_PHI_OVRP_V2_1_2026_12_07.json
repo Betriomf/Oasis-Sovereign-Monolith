@@ -1,0 +1,28 @@
+{
+  "preregistration_id": "PREREG-CALIBRATED-ADMISSION-PHI-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-EXTREME-CHAOS-CONTENTION-OVRP-V2.1-2026-12-07 (commit e8c2dc8 -> NO CONCLUYENTE [0.5958..1.9634])",
+    "PREREG-ADMISSION-PHI-OVERLOAD-OVRP-V2.1-2026-12-07 (commit 285512e -> REFUTADO uncalibrated 571 req/s bucket)"
+  ],
+  "timestamp_utc": "2026-12-07T21:35:00Z",
+  "question": "Under the exact 72-agent extreme overload topology (4 workers, queue depth 4, ~210 req/s true service capacity) across N=10 seeds, does calibrating the frontier Token-Bucket refill rate strictly below service capacity (capacity=4 tokens matching worker count, refill=1 token / 5.5 ms = 181.8 req/s) combined with golden-ratio (phi^-1) arrival pacing reduce HTTP 429 rejections by >= 80.0%, preserve >= 98.0% HTTP 200 OK completion, and maintain P99 tail latency ratio < 0.90x of unthrottled AWS Decorrelated Jitter?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "heterogeneous_agents_per_round": 72,
+    "gateway_workers": 4,
+    "gateway_max_queue": 4,
+    "calibrated_bucket_capacity": 4,
+    "calibrated_refill_ms": 5.5,
+    "http_429_reduction_min_pct": 80.0,
+    "min_200_ok_delivery_pct": 98.0,
+    "p99_latency_ratio_max": 0.90
+  },
+  "refutation_threshold": "Any seed where HTTP 200 OK completion < 98.0%, P99 latency ratio >= 0.90 (NO CONCLUYENTE if range straddles 0.90, REFUTADO if min >= 0.90), or aggregate HTTP 429 rejection reduction < 80.0%.",
+  "internal_control": "Unthrottled AWS Decorrelated Jitter Backoff executed against the exact same live 72-agent workload, 4-worker/4-queue server, and N=10 seeds.",
+  "datasets": [
+    "Live extreme-stress HTTP/TCP server on 127.0.0.1 (4 workers, queue 4, 72 heterogeneous agents x 10 seeds)"
+  ],
+  "seeds": [10001, 10002, 10003, 10004, 10005, 10006, 10007, 10008, 10009, 10010],
+  "reproduction_command": "python3 tools/calibrated_admission_phi_ovrp_v2_1.py"
+}
