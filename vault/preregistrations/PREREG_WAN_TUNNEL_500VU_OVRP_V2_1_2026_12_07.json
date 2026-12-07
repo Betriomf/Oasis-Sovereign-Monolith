@@ -1,0 +1,25 @@
+{
+  "preregistration_id": "PREREG-WAN-TUNNEL-500VU-OVRP-V2.1-2026-12-07",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-K6-SCALE-CURVE-OVRP-V2.1-2026-12-07 (commit 220a201 -> loopback 500 VUs)",
+    "PREREG-C99-CPU-ENERGY-EFFICIENCY-OVRP-V2.1-2026-12-07 (commit 3cc87cc -> CONFIRMADO 99.94% CPU savings)"
+  ],
+  "timestamp_utc": "2026-12-07T23:35:00Z",
+  "question": "Routing 500 concurrent k6 virtual users through a live external Internet HTTPS reverse-proxy edge (localhost.run LHR edge) back into a bounded 62-worker / 125-queue gateway across N=5 paired runs (eliminating localhost loopback memory shortcuts), does per-client golden-ratio (phi^-1) dispatch + backoff achieve lower P99 tail latency (< 0.85x) than AWS Decorrelated Jitter with >= 95.0% HTTP 200 completion?",
+  "quantitative_prediction": {
+    "min_independent_runs_N": 5,
+    "concurrent_vus": 500,
+    "gateway_workers": 62,
+    "gateway_max_queue": 125,
+    "p99_latency_ratio_phi_over_aws_max": 0.85,
+    "min_200_ok_delivery_pct": 95.0
+  },
+  "refutation_threshold": "Any paired WAN-tunnel run where phi^-1 P99 latency >= 0.85 * AWS Decorrelated Jitter (NO CONCLUYENTE if range straddles 0.85, REFUTADO if min >= 0.85) or HTTP 200 completion < 95.0%.",
+  "internal_control": "Identical 500-VU k6 workload executing AWS Decorrelated Jitter dispatch + retry backoff through the exact same external HTTPS edge tunnel and N=5 paired runs.",
+  "datasets": [
+    "Live external HTTPS reverse-proxy tunnel (localhost.run) -> bounded HTTP gateway (500 VUs x 5 paired runs)"
+  ],
+  "seeds": [17001, 17002, 17003, 17004, 17005],
+  "reproduction_command": "python3 tools/wan_tunnel_500vu_ovrp_v2_1.py"
+}
