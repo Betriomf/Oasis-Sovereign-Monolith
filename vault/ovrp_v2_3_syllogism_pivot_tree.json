@@ -1,0 +1,100 @@
+{
+  "edition": "v2.3.0",
+  "ovrp_engine_version": "2.1.0",
+  "zero_regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "total_preregistered_experiments": 16,
+  "epistemological_pipeline": [
+    "1. Socratic Elenchus (falsifiable pre-registration & refutation)",
+    "2. Platonic Form (irrational Weyl sequence phi^-1 + BitMaskOS 0x8800)",
+    "3. Aristotelian Syllogism (physical bottleneck diagnosis)",
+    "4. Keplerian Boundary Correction (accepting empirical deviation without post-hoc threshold tuning)",
+    "5. Galilean Controlled Instrumentation (paired A/B internal controls & kernel CPU clocks)"
+  ],
+  "five_empirical_laws": [
+    {
+      "law_id": "LAW_1_FINITE_CONTENTION",
+      "statement": "Deterministic phi^-1 pacing reduces P99 tail latency (~30-39% mean reduction, up to 66.4%) specifically in finite-queue contended bottlenecks with heterogeneous workloads; in uncontended links it adds pure wait overhead.",
+      "supporting_experiments": [
+        "Exp 1 (REFUTADO)",
+        "Exp 4 (CONFIRMADO)",
+        "Exp 14 (9:1 invariant)"
+      ]
+    },
+    {
+      "law_id": "LAW_2_SCALE_INVARIANT_DENSITY",
+      "statement": "When arrival-to-worker contention density is held invariant (9 VUs/worker across 18..72 VUs within hardware thread bounds), mean P99 improvement remains scale-invariant (~0.61x-0.70x of AWS Decorrelated Jitter).",
+      "supporting_experiments": [
+        "Exp 12 (local CPU saturation curve)",
+        "Exp 14 (proportional 9:1 scaling)"
+      ]
+    },
+    {
+      "law_id": "LAW_3_TEMPORAL_COUPLING",
+      "statement": "Dispatch window W must match service burst duration (W ~ N * tau_service). When W << N * tau_service (e.g., 180 ms window vs 42,000 ms local LLM inference), downstream FIFO serialization dominates.",
+      "supporting_experiments": [
+        "Exp 11 (NO CONCLUYENTE Ollama local LLM)"
+      ]
+    },
+    {
+      "law_id": "LAW_4_CALIBRATED_ADMISSION_CONSERVATION",
+      "statement": "Under extreme overload (>2x capacity), phase spacing alone cannot prevent HTTP 429 collapse; pairing phi^-1 with a token bucket calibrated strictly below service capacity (181.8 req/s < 210 req/s) eliminates 429 rejections (520 -> 0) and achieves 100% HTTP 200 completion.",
+      "supporting_experiments": [
+        "Exp 5 (72-agent chaos)",
+        "Exp 6 (uncalibrated bucket REFUTADO)",
+        "Exp 9 (calibrated admission: 0 rejections)"
+      ]
+    },
+    {
+      "law_id": "LAW_5_SUBNANOSECOND_SILICON_REALIZATION",
+      "statement": "Compiling the 64-bit Weyl phi^-1 + BitMaskOS 0x8800 gate in pure C99 (-O3) executes in 0.3618-0.684 ns/decision (99.89%-99.94% kernel CPU time reduction vs Python across 5e8 decisions, 100% bit-exact) and increases bounded 16 KB kernel UDP buffer packet survival 2.48x (64.9% vs 26.12%).",
+      "supporting_experiments": [
+        "Exp 8 (C99 wall-clock)",
+        "Exp 10 (POSIX 16KB UDP socket)",
+        "Exp 15 (CONFIRMADO 5e8-op kernel CPU efficiency)"
+      ]
+    }
+  ],
+  "syllogism_pivot_chain": [
+    {
+      "pivot_id": "PIVOT_1_UNCONTENDED_TO_CONTENDED",
+      "from_exp": "Exp 1 (Loopback UDP, REFUTADO)",
+      "syllogism": {
+        "major_premise": "Spacing arrivals only reduces queueing delay when a finite queue exists.",
+        "minor_premise": "Localhost loopback UDP without queue limits processes packets immediately.",
+        "conclusion": "Pacing in uncontended channels adds pure artificial wait; pivot to a finite-queue contended gateway (Exp 4 -> CONFIRMADO)."
+      }
+    },
+    {
+      "pivot_id": "PIVOT_2_OVERLOAD_TO_CALIBRATED_ADMISSION",
+      "from_exp": "Exp 5 (72-agent chaos) & Exp 6 (Uncalibrated Token Bucket, REFUTADO)",
+      "syllogism": {
+        "major_premise": "By Little's Law, if arrival refill rate exceeds service rate (571 req/s > 210 req/s), queue overflow is inevitable.",
+        "minor_premise": "An uncalibrated bucket releases bursts above server capacity.",
+        "conclusion": "Calibrate admission strictly below service capacity (181.8 req/s < 210 req/s) before phi^-1 pacing (Exp 9 -> 0 HTTP 429 rejections, 100% 200 OK)."
+      }
+    },
+    {
+      "pivot_id": "PIVOT_3_PYTHON_COALESCING_TO_C99_KERNEL",
+      "from_exp": "Exp 1 (Python timer coalescing) & Exp 8 (C99 microkernel)",
+      "syllogism": {
+        "major_premise": "Microsecond pacing fails if user-space runtime jitter exceeds inter-packet spacing.",
+        "minor_premise": "Pure C99 (-O3) executes scheduling in 0.36-0.68 ns/decision with 99.94% CPU savings (Exp 15 -> CONFIRMADO).",
+        "conclusion": "C99 native pacing saves 2.48x more packets in 16 KB kernel UDP buffers than C99 AWS Jitter (Exp 10: 64.9% vs 26.12%)."
+      }
+    },
+    {
+      "pivot_id": "PIVOT_4_HARDWARE_BOUNDARIES_AND_PROXY_LIMITS",
+      "from_exp": "Exp 11 (Ollama), Exp 12 (k6 500-2000 VUs), Exp 16 (Free WAN tunnel)",
+      "syllogism": {
+        "major_premise": "External serial bottlenecks or third-party proxy rate limits mask client-side dispatch algorithms.",
+        "minor_premise": "42s LLM inference (Exp 11), local CPU thrashing at 500+ VUs (Exp 12), and free tunnel rate-limiting (Exp 16: 0% 200 OK) dominate end-to-end latency.",
+        "conclusion": "Bound concurrency to native worker density 9:1 (Exp 14: invariant ~0.61-0.70x ratio) and deploy dedicated multi-node infrastructure (Exp 13 pre-registered) for datacenter-scale WAN tests."
+      }
+    }
+  ]
+}
