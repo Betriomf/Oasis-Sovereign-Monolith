@@ -1,0 +1,89 @@
+{
+  "preregistration_id": "PREREG-WAN-TUNNEL-500VU-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "ce0b53cffad0d6d9f72db15e6d0ee6ac23f356a9811528c0a76976ca8a412c38",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "REFUTADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "bdd2deb913c7ad294a98b51d83246c32b74f6215",
+        "unix_ts": 1796683840,
+        "subject": "prereg(wan-tunnel-500vu-v2.1): OTS-stamped pre-registration for external Internet edge 500-VU k6 benchmark"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_p99_ratio": {
+    "verdict": "REFUTADO",
+    "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+    "n_runs": 5,
+    "range_min": 0.956222,
+    "range_max": 1.010014,
+    "threshold": 0.85
+  },
+  "gate_200_ok_delivery": {
+    "verdict": "REFUTADO",
+    "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+    "n_runs": 5,
+    "range_min": 0.0,
+    "range_max": 0.0,
+    "threshold": 95.0
+  },
+  "summary_stats": {
+    "mean_ratio": 0.9917,
+    "min_ratio": 0.9562,
+    "max_ratio": 1.01,
+    "mean_phi_ok_pct": 0.0
+  },
+  "per_seed_measurements": [
+    {
+      "seed": 17001,
+      "phi_p99_ms": 5350.53,
+      "aws_p99_ms": 5297.48,
+      "p99_ratio_phi_over_aws": 1.01,
+      "phi_ok_pct": 0.0,
+      "aws_ok_pct": 0.0
+    },
+    {
+      "seed": 17002,
+      "phi_p99_ms": 5350.43,
+      "aws_p99_ms": 5360.33,
+      "p99_ratio_phi_over_aws": 0.9982,
+      "phi_ok_pct": 0.0,
+      "aws_ok_pct": 0.0
+    },
+    {
+      "seed": 17003,
+      "phi_p99_ms": 5350.47,
+      "aws_p99_ms": 5365.59,
+      "p99_ratio_phi_over_aws": 0.9972,
+      "phi_ok_pct": 0.0,
+      "aws_ok_pct": 0.0
+    },
+    {
+      "seed": 17004,
+      "phi_p99_ms": 5350.09,
+      "aws_p99_ms": 5365.3,
+      "p99_ratio_phi_over_aws": 0.9972,
+      "phi_ok_pct": 0.0,
+      "aws_ok_pct": 0.0
+    },
+    {
+      "seed": 17005,
+      "phi_p99_ms": 5106.32,
+      "aws_p99_ms": 5340.1,
+      "p99_ratio_phi_over_aws": 0.9562,
+      "phi_ok_pct": 0.0,
+      "aws_ok_pct": 0.0
+    }
+  ]
+}
