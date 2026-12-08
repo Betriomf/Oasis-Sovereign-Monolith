@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oasis-golden-pace"
+version = "0.1.0"
+description = "Sub-nanosecond C99 golden-ratio (phi^-1) Weyl low-discrepancy pacer for macOS and Linux"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "AGPL-3.0-or-later"}
+authors = [{name = "Mariano Panzano Caballé"}]
+
+[project.urls]
+Homepage = "https://github.com/Betriomf/Oasis-Sovereign-Monolith"
+Documentation = "https://doi.org/10.5281/zenodo.24974430"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+oasis_golden_pace = ["*.c", "*.dylib", "*.so"]

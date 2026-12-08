@@ -1,0 +1,2 @@
+a71e7612dacd8d7466ffc33078e027fb7547a19497f50176666f709d86d0e006  oasis_golden_pace-0.1.0-py3-none-any.whl
+a94bb9df99e3f8b9fc6fca0b7f5fa46fbee811f1179d08bc0720476c48727a80  oasis_golden_pace-0.1.0.tar.gz
