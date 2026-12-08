@@ -5,7 +5,7 @@
 ID FACTURA: OASIS-20260317-001
 FECHA: 17/03/2026
 EMISOR: Mariano Panzano Caballé (Barcelona, España)
-IBAN: ES36 0182 1756 1802 0152 9233
+IBAN: [REDACTED_IBAN_CONFIGURE_VIA_ENV]
 ------------------------------------------------------------
 CLIENTE: CORPORATE_CLIENT_001
 CONCEPTO: Licencia Comercial ODSC v1.0

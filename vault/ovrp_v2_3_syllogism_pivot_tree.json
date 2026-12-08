@@ -15,50 +15,6 @@
     "4. Keplerian Boundary Correction (accepting empirical deviation without post-hoc threshold tuning)",
     "5. Galilean Controlled Instrumentation (paired A/B internal controls & kernel CPU clocks)"
   ],
-  "five_empirical_laws": [
-    {
-      "law_id": "LAW_1_FINITE_CONTENTION",
-      "statement": "Deterministic phi^-1 pacing reduces P99 tail latency (~30-39% mean reduction, up to 66.4%) specifically in finite-queue contended bottlenecks with heterogeneous workloads; in uncontended links it adds pure wait overhead.",
-      "supporting_experiments": [
-        "Exp 1 (REFUTADO)",
-        "Exp 4 (CONFIRMADO)",
-        "Exp 14 (9:1 invariant)"
-      ]
-    },
-    {
-      "law_id": "LAW_2_SCALE_INVARIANT_DENSITY",
-      "statement": "When arrival-to-worker contention density is held invariant (9 VUs/worker across 18..72 VUs within hardware thread bounds), mean P99 improvement remains scale-invariant (~0.61x-0.70x of AWS Decorrelated Jitter).",
-      "supporting_experiments": [
-        "Exp 12 (local CPU saturation curve)",
-        "Exp 14 (proportional 9:1 scaling)"
-      ]
-    },
-    {
-      "law_id": "LAW_3_TEMPORAL_COUPLING",
-      "statement": "Dispatch window W must match service burst duration (W ~ N * tau_service). When W << N * tau_service (e.g., 180 ms window vs 42,000 ms local LLM inference), downstream FIFO serialization dominates.",
-      "supporting_experiments": [
-        "Exp 11 (NO CONCLUYENTE Ollama local LLM)"
-      ]
-    },
-    {
-      "law_id": "LAW_4_CALIBRATED_ADMISSION_CONSERVATION",
-      "statement": "Under extreme overload (>2x capacity), phase spacing alone cannot prevent HTTP 429 collapse; pairing phi^-1 with a token bucket calibrated strictly below service capacity (181.8 req/s < 210 req/s) eliminates 429 rejections (520 -> 0) and achieves 100% HTTP 200 completion.",
-      "supporting_experiments": [
-        "Exp 5 (72-agent chaos)",
-        "Exp 6 (uncalibrated bucket REFUTADO)",
-        "Exp 9 (calibrated admission: 0 rejections)"
-      ]
-    },
-    {
-      "law_id": "LAW_5_SUBNANOSECOND_SILICON_REALIZATION",
-      "statement": "Compiling the 64-bit Weyl phi^-1 + BitMaskOS 0x8800 gate in pure C99 (-O3) executes in 0.3618-0.684 ns/decision (99.89%-99.94% kernel CPU time reduction vs Python across 5e8 decisions, 100% bit-exact) and increases bounded 16 KB kernel UDP buffer packet survival 2.48x (64.9% vs 26.12%).",
-      "supporting_experiments": [
-        "Exp 8 (C99 wall-clock)",
-        "Exp 10 (POSIX 16KB UDP socket)",
-        "Exp 15 (CONFIRMADO 5e8-op kernel CPU efficiency)"
-      ]
-    }
-  ],
   "syllogism_pivot_chain": [
     {
       "pivot_id": "PIVOT_1_UNCONTENDED_TO_CONTENDED",
@@ -95,6 +51,40 @@
         "minor_premise": "42s LLM inference (Exp 11), local CPU thrashing at 500+ VUs (Exp 12), and free tunnel rate-limiting (Exp 16: 0% 200 OK) dominate end-to-end latency.",
         "conclusion": "Bound concurrency to native worker density 9:1 (Exp 14: invariant ~0.61-0.70x ratio) and deploy dedicated multi-node infrastructure (Exp 13 pre-registered) for datacenter-scale WAN tests."
       }
+    }
+  ],
+  "zenodo_v2_3_doi": "10.5281/zenodo.24974430",
+  "zenodo_v2_3_url": "https://zenodo.org/record/24974430",
+  "confirmed_findings": [
+    {
+      "finding_id": "CONFIRMED_1_CONTENDED_QUEUEING_REGIME",
+      "experiment": "Exp 4 (36 heterogeneous agents, 4 workers, queue 8, N=10 seeds)",
+      "verdict": "CONFIRMADO",
+      "measured_range": "[0.3357 .. 0.6906] P99 ratio (-30.9% to -66.4% tail reduction)"
+    },
+    {
+      "finding_id": "CONFIRMED_2_SUBNANOSECOND_C99_CPU_EFFICIENCY",
+      "experiment": "Exp 15 (5e8 scheduling decisions, CLOCK_PROCESS_CPUTIME_ID, N=10 seeds)",
+      "verdict": "CONFIRMADO",
+      "measured_range": "0.3618-0.684 ns/decision, 99.89%-99.94% kernel CPU time saved, 100% bit-exact"
+    }
+  ],
+  "working_hypotheses_for_future_validation": [
+    {
+      "hypothesis_id": "HYPOTHESIS_A_SCALE_INVARIANT_9_TO_1_DENSITY",
+      "source_experiment": "Exp 14 (NO CONCLUYENTE: mean ratios 0.6074..0.7023 across 18..72 VUs, single-seed outlier 0.8502)"
+    },
+    {
+      "hypothesis_id": "HYPOTHESIS_B_CALIBRATED_INGRESS_ADMISSION",
+      "source_experiment": "Exp 9 (NO CONCLUYENTE on P99: 0 HTTP 429 rejections observed at 181.8 req/s < 210 req/s, 100% HTTP 200 OK)"
+    },
+    {
+      "hypothesis_id": "HYPOTHESIS_C_DYNAMIC_TEMPORAL_COUPLING",
+      "source_experiment": "Exp 11 (NO CONCLUYENTE: 180 ms dispatch window decoupled from 42,000 ms local LLM inference)"
+    },
+    {
+      "hypothesis_id": "HYPOTHESIS_D_KERNEL_SPACE_EBPF_XDP_PORTABILITY",
+      "source_experiment": "Exp 10 (REFUTADO on 98% floor, 64.9% vs 26.12% 16KB socket survival) & Exp 15 (user-space C99 shared library)"
     }
   ]
 }

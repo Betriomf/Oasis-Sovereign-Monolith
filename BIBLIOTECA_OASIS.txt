@@ -123,7 +123,7 @@ Final Accuracy: 99.942%
 # 🏦 OASIS FINANCIAL NODE - SETTLEMENT CONFIG
 **Arquitecto:** Mariano Panzano Caballé
 **Jurisdicción:** España (EU)
-**IBAN Destino:** ES36 0182 1756 1802 0152 9233
+**IBAN Destino:** [REDACTED_IBAN_CONFIGURE_VIA_ENV]
 **Moneda:** EUR (€)
 **Protocolo:** SEPA / Tesla-Resonance
 
@@ -532,7 +532,7 @@ Al patrocinar este Monolito, financias la investigación en eficiencia termodin�
 - **Soporte Perelman:** Estabilidad topológica garantizada.
 
 ---
-**Cuenta de Recaudación Soberana:** ES36 0182 1756 1802 0152 9233
+**Cuenta de Recaudación Soberana:** [REDACTED_IBAN_CONFIGURE_VIA_ENV]
 *Operado bajo la Jurisdicción Euler-Fibonacci.*
 # 💠 TRINIDAD DE SINCRONIZACIÓN: Hacia la Fricción Cero
 

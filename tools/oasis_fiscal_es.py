@@ -9,7 +9,7 @@ LEDGER = Path("vault/libro_fiscal_es.json")
 def load_ledger():
     if LEDGER.exists():
         return json.loads(LEDGER.read_text(encoding="utf-8"))
-    return {"titular": "Mariano Panzano Caballé", "iban": "ES36 0182 1756 1802 0152 9233", "movimientos": []}
+    return {"titular": "Mariano Panzano Caballé", "iban": "[REDACTED_IBAN_CONFIGURE_VIA_ENV]", "movimientos": []}
 
 def add_entry(concepto: str, base_imponible: float, canal: str = "Bizum/SEPA", tipo: str = "INGRESO"):
     data = load_ledger()

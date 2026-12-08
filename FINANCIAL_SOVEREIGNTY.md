@@ -1,7 +1,7 @@
 # 🏦 OASIS FINANCIAL NODE - SETTLEMENT CONFIG
 **Arquitecto:** Mariano Panzano Caballé
 **Jurisdicción:** España (EU)
-**IBAN Destino:** ES36 0182 1756 1802 0152 9233
+**IBAN Destino:** [REDACTED_IBAN_CONFIGURE_VIA_ENV]
 **Moneda:** EUR (€)
 **Protocolo:** SEPA / Tesla-Resonance
 

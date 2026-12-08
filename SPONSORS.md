@@ -9,5 +9,5 @@ Al patrocinar este Monolito, financias la investigaci처n en eficiencia termodin�
 - **Soporte Perelman:** Estabilidad topol처gica garantizada.
 
 ---
-**Cuenta de Recaudaci처n Soberana:** ES36 0182 1756 1802 0152 9233
+**Cuenta de Recaudaci처n Soberana:** [REDACTED_IBAN_CONFIGURE_VIA_ENV]
 *Operado bajo la Jurisdicci처n Euler-Fibonacci.*
