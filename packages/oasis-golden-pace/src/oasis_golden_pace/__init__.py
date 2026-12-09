@@ -5,7 +5,7 @@ import subprocess
 import time
 from pathlib import Path
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["GoldenPacer", "golden_pace"]
 _PKG_DIR = Path(__file__).resolve().parent
 

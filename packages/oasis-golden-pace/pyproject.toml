@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oasis-golden-pace"
-version = "0.1.0"
+version = "0.1.1"
 description = "Sub-nanosecond C99 golden-ratio (phi^-1) Weyl low-discrepancy pacer for macOS and Linux"
 readme = "README.md"
 requires-python = ">=3.9"
