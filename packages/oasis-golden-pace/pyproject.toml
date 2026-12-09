@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Sub-nanosecond C99 golden-ratio (phi^-1) Weyl low-discrepancy pacer for macOS and Linux"
 readme = "README.md"
 requires-python = ">=3.9"
-license = {text = "AGPL-3.0-or-later"}
+license = "AGPL-3.0-or-later"
 authors = [{name = "Mariano Panzano Caballé"}]
 
 [project.urls]
@@ -19,4 +19,4 @@ Documentation = "https://doi.org/10.5281/zenodo.24974430"
 package-dir = {"" = "src"}
 
 [tool.setuptools.package-data]
-oasis_golden_pace = ["*.c", "*.dylib", "*.so"]
+oasis_golden_pace = ["*.c"]
