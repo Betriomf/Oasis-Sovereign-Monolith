@@ -1,0 +1,121 @@
+{
+  "preregistration_id": "PREREG-QUATERNION-SLERP-C99-OVRP-V2.1-2026-12-09",
+  "preregistration_sha256": "834b950988d39b7381c58f6531c31fb37c779199f738c29a5bb86d63e1d834c4",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "REFUTADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "613c59b38173bbb2e53d2c289fb0ba1177cf97dd",
+        "unix_ts": 1796829123,
+        "subject": "prereg(quaternion-slerp-v2.1): OTS-stamped pre-registration for C99 S^3 SLERP adaptive scheduler"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_ns_per_decision": {
+    "verdict": "REFUTADO",
+    "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+    "n_runs": 10,
+    "range_min": 93.3239,
+    "range_max": 103.192,
+    "threshold": 15.0
+  },
+  "gate_unit_norm_drift": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 0.0,
+    "range_max": 0.0,
+    "threshold": 1e-05
+  },
+  "gate_jerk_reduction_pct": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 86.9194,
+    "range_max": 86.9194,
+    "threshold": 20.0
+  },
+  "per_seed_measurements": [
+    {
+      "ns_per_op": 96.495,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.934001,
+      "seed": 19001
+    },
+    {
+      "ns_per_op": 94.1046,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.997921,
+      "seed": 19002
+    },
+    {
+      "ns_per_op": 94.9941,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.970728,
+      "seed": 19003
+    },
+    {
+      "ns_per_op": 93.3239,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.937855,
+      "seed": 19004
+    },
+    {
+      "ns_per_op": 94.5426,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.969391,
+      "seed": 19005
+    },
+    {
+      "ns_per_op": 100.8986,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.974592,
+      "seed": 19006
+    },
+    {
+      "ns_per_op": 103.192,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.899596,
+      "seed": 19007
+    },
+    {
+      "ns_per_op": 102.3284,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.971529,
+      "seed": 19008
+    },
+    {
+      "ns_per_op": 102.8166,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.951476,
+      "seed": 19009
+    },
+    {
+      "ns_per_op": 102.5803,
+      "max_drift": 0.0,
+      "jerk_reduction_pct": 86.9194,
+      "final_w": 0.971735,
+      "seed": 19010
+    }
+  ]
+}
