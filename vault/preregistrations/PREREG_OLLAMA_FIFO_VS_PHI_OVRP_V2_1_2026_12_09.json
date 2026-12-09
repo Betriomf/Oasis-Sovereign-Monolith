@@ -1,0 +1,27 @@
+{
+  "preregistration_id": "PREREG-OLLAMA-FIFO-VS-PHI-OVRP-V2.1-2026-12-09",
+  "ovrp_engine_version": "2.1.0",
+  "prior_experiments_in_series": [
+    "PREREG-OLLAMA-LOCAL-LLM-OVRP-V2.1-2026-12-07 (commit 3fee39a -> NO CONCLUYENTE uncoupled 180ms window)",
+    "PREREG-C99-CPU-ENERGY-EFFICIENCY-OVRP-V2.1-2026-12-07 (commit 3cc87cc -> CONFIRMADO 0.36-0.68 ns/op)"
+  ],
+  "timestamp_utc": "2026-12-09T13:30:00Z",
+  "hardware_target": "MacBookAir8,2 Intel Core i5-8210Y (2 physical cores / 4 threads, 8.0 GB RAM) + oasis-flash:0.5b (397 MB in RAM)",
+  "question": "On an Intel Core i5-8210Y (8 GB RAM) running oasis-flash:0.5b in RAM under 12-agent concurrent bursts with strict train/test seed separation, does pairing a physical-core-bounded queue (max_concurrent=2) with oasis-golden-pace C99 admission and service-coupled phi^-1 pacing (W = alpha * N * tau_train) achieve higher throughput (completions/min >= 1.10x unthrottled) and lower worst-case P99 latency (< 0.90x FIFO-only) across N=5 held-out test seeds?",
+  "quantitative_prediction": {
+    "calibration_train_seeds": [18001, 18002, 18003],
+    "evaluation_test_seeds_N": 5,
+    "concurrent_agents": 12,
+    "max_concurrent_workers": 2,
+    "p99_ratio_hybrid_over_fifo_max": 0.90,
+    "throughput_ratio_hybrid_over_raw_min": 1.10,
+    "min_200_ok_delivery_pct": 100.0
+  },
+  "refutation_threshold": "Any held-out test seed where hybrid P99 >= 0.90 * FIFO-only P99 (NO CONCLUYENTE if range straddles 0.90, REFUTADO if min >= 0.90), throughput ratio < 1.10x, or HTTP 200 completion < 100.0%.",
+  "internal_control": "Two paired baselines on identical prompts and held-out seeds: (1) Unthrottled 12-agent burst, and (2) Strict FIFO semaphore (max_concurrent=2) without phi^-1 pacing.",
+  "datasets": [
+    "Live local Ollama API (http://127.0.0.1:11434/api/generate, model=oasis-flash:0.5b, num_predict=16, temperature=0)"
+  ],
+  "seeds": [18101, 18102, 18103, 18104, 18105],
+  "reproduction_command": "python3 tools/ollama_fifo_vs_phi_ovrp_v2_1.py"
+}
