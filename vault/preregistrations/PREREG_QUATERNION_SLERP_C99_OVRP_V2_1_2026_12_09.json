@@ -1,0 +1,20 @@
+{
+  "preregistration_id": "PREREG-QUATERNION-SLERP-C99-OVRP-V2.1-2026-12-09",
+  "ovrp_engine_version": "2.1.0",
+  "timestamp_utc": "2026-12-09T15:10:00Z",
+  "question": "In native C99 (-O3) across 10^7 adaptive regime transitions (idle -> burst -> recovery) over N=10 independent seeds, does unit-quaternion S^3 SLERP scheduling maintain unit-norm invariant (|norm^2 - 1.0| < 1e-5) while executing in < 15 ns/decision and reducing regime-switch jerk (max step delta) by >= 20% compared to unsmoothed step switching?",
+  "quantitative_prediction": {
+    "min_independent_seeds_N": 10,
+    "decisions_per_seed": 10000000,
+    "max_ns_per_decision": 15.0,
+    "max_norm_drift": 1e-5,
+    "min_jerk_reduction_vs_step_pct": 20.0
+  },
+  "refutation_threshold": "Any seed where mean latency >= 15.0 ns/op, unit-norm drift >= 1e-5, or max regime-transition jerk reduction < 20.0% vs step switching.",
+  "internal_control": "Unfiltered step-function threshold switching and linear Euclidean interpolation (LERP) over identical 10^7 workload trajectories.",
+  "datasets": [
+    "Synthetic 3-axis telemetry trajectories (CPU load, RAM pressure, queue depth) across N=10 seeds"
+  ],
+  "seeds": [19001, 19002, 19003, 19004, 19005, 19006, 19007, 19008, 19009, 19010],
+  "reproduction_command": "python3 tools/quaternion_slerp_c99_ovrp_v2_1.py"
+}
