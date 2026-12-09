@@ -64,14 +64,20 @@ class OasisWebOSKernel:
         self.lock = threading.Lock()
         self.burst_cap = burst_cap
         self.next_pid = 100
+        self.boot_wall_ns = time.monotonic_ns()
+        self.slerp_updates_total = 0
+        self.slerp_cpu_ns_total = 0
         self.proc_table: list[dict] = []
         self.lib.oasis_kernel_init(ctypes.byref(self.state), seed, rate_per_sec, burst_cap, time.monotonic_ns())
 
     def _update_slerp_regime(self) -> float:
+        t_cpu0 = time.process_time_ns()
         avail = self.state.tokens_fp32 / (1 << 32)
         load_ratio = max(0.0, min(1.0, 1.0 - (avail / max(self.burst_cap, 1))))
         target = self.q_burst if load_ratio > 0.35 else self.q_idle
         self.q_regime = self.qlib.oasis_quat_slerp(self.q_regime, target, 0.125)
+        self.slerp_updates_total += 1
+        self.slerp_cpu_ns_total += (time.process_time_ns() - t_cpu0)
         norm2 = self.q_regime.w**2 + self.q_regime.x**2 + self.q_regime.y**2 + self.q_regime.z**2
         return round(norm2, 9)
 
@@ -164,6 +170,9 @@ class OasisWebOSKernel:
                 "throttled_total": int(self.state.throttled_count),
                 "quat_state": [round(self.q_regime.w, 4), round(self.q_regime.x, 4), round(self.q_regime.y, 4), round(self.q_regime.z, 4)],
                 "quat_norm2": round(norm2, 9),
+                "slerp_updates_total": self.slerp_updates_total,
+                "slerp_updates_per_sec": round(self.slerp_updates_total / max((time.monotonic_ns() - self.boot_wall_ns) / 1e9, 1e-6), 2),
+                "slerp_avg_cpu_ns": round(self.slerp_cpu_ns_total / max(self.slerp_updates_total, 1), 1),
             }
 
 

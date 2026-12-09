@@ -62,3 +62,8 @@ auditor_modelfile.txt
 *private_key*
 vault/libro_fiscal_es.json
 vault/e2ee_vault_mirror.json
+
+# Local compiled binaries, backups & large cosmology datasets
+core-engine/*.dylib
+backups_seguridad/
+vault/data/Pantheon+SH0ES*
