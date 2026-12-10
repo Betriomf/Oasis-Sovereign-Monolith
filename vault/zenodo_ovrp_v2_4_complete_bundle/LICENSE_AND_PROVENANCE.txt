@@ -1,0 +1,12 @@
+OASIS SOVEREIGN RESEARCH — OPEN-CORE DUAL LICENSING & PROVENANCE (v2.4.0)
+Author & Copyright Holder: Mariano Panzano Caballé (Barcelona, Spain)
+Supersedes Zenodo DOI: 10.5281/zenodo.24974430 (v2.3.0)
+PyPI Package: oasis-golden-pace v0.1.1
+
+1. Scientific Paper, Tables, Figures & Experimental Verdicts (*.md, *.pdf, *.json):
+   Licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+   You are free to share and adapt this research for academic or divulgative purposes with attribution.
+
+2. C99 Microkernel Sources & Software Tools (*.c, *.py):
+   Licensed under GNU Affero General Public License v3.0 (GNU AGPL-3.0).
+   The author may offer separate commercial licenses for code they own.

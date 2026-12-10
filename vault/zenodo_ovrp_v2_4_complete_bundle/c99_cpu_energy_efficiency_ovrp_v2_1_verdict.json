@@ -1,0 +1,189 @@
+{
+  "preregistration_id": "PREREG-C99-CPU-ENERGY-EFFICIENCY-OVRP-V2.1-2026-12-07",
+  "preregistration_sha256": "4b897b2ae0b1714ebab79db7f869232ba3c4a7c269e45133fb18bffe84682ff5",
+  "engine_version": "2.1.0",
+  "engine_sha256": "6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb",
+  "overall_verdict": "CONFIRMADO",
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "4ff5a459d2a6881175247c90ba4afa6c85535905",
+        "unix_ts": 1796679460,
+        "subject": "prereg(c99-cpu-efficiency-v2.1): OTS-stamped pre-registration for 5e8-op kernel CPU time efficiency benchmark"
+      }
+    ]
+  },
+  "regression_guard": {
+    "lean_modules_checked": 124,
+    "theorems_intact": 309,
+    "broken_modules": [],
+    "zero_regressions_ok": true
+  },
+  "gate_c99_cpu_ns": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 0.3618,
+    "range_max": 0.684,
+    "threshold": 2.0
+  },
+  "gate_cpu_reduction_pct": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 99.89051,
+    "range_max": 99.944618,
+    "threshold": 99.0
+  },
+  "gate_bit_exact_checksum": {
+    "verdict": "CONFIRMADO",
+    "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+    "n_runs": 10,
+    "range_min": 100.0,
+    "range_max": 100.0,
+    "threshold": 99.9
+  },
+  "summary_stats": {
+    "total_decisions": 500000000,
+    "mean_c99_cpu_ms_per_50M": 22.263,
+    "mean_python_cpu_ms_per_50M": 32446.34,
+    "mean_efficiency_x": 1499.44
+  },
+  "claim_level_evidence": [
+    {
+      "claim_id": "CPU_EFF_C1_SUB_2NS_CPU",
+      "statement": "Native C99 -O3 process CPU time < 2.0 ns/decision across 5e8 decisions (N=10 seeds).",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        0.3618,
+        0.684
+      ]
+    },
+    {
+      "claim_id": "CPU_EFF_C2_99PCT_REDUCTION",
+      "statement": "Native C99 -O3 reduces kernel process CPU time by > 99.0% over Python 3 across all N=10 seeds.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        99.89051,
+        99.944618
+      ]
+    },
+    {
+      "claim_id": "CPU_EFF_C3_BIT_EXACT_EQUIVALENCE",
+      "statement": "100% bit-identical 64-bit state checksums (> 99.9% gate floor) across 5e8 decisions.",
+      "evidence_label": "MEDIDO EN REAL",
+      "verdict": "CONFIRMADO",
+      "range": [
+        100.0,
+        100.0
+      ]
+    }
+  ],
+  "per_seed_measurements": [
+    {
+      "seed": 16001,
+      "c99_cpu_ms": 34.2,
+      "python_cpu_ms": 31235.83,
+      "c99_cpu_ns_per_decision": 0.684,
+      "cpu_reduction_pct": 99.8905,
+      "cpu_efficiency_x": 913.33,
+      "checksum_c99": "8c874d8abfabc183",
+      "bit_exact": true
+    },
+    {
+      "seed": 16002,
+      "c99_cpu_ms": 19.702,
+      "python_cpu_ms": 31419.93,
+      "c99_cpu_ns_per_decision": 0.394,
+      "cpu_reduction_pct": 99.9373,
+      "cpu_efficiency_x": 1594.76,
+      "checksum_c99": "97bdb788c6dbdf83",
+      "bit_exact": true
+    },
+    {
+      "seed": 16003,
+      "c99_cpu_ms": 18.089,
+      "python_cpu_ms": 31836.6,
+      "c99_cpu_ns_per_decision": 0.3618,
+      "cpu_reduction_pct": 99.9432,
+      "cpu_efficiency_x": 1760.0,
+      "checksum_c99": "eab4ed8a5dabc983",
+      "bit_exact": true
+    },
+    {
+      "seed": 16004,
+      "c99_cpu_ms": 18.132,
+      "python_cpu_ms": 32739.72,
+      "c99_cpu_ns_per_decision": 0.3626,
+      "cpu_reduction_pct": 99.9446,
+      "cpu_efficiency_x": 1805.63,
+      "checksum_c99": "f7b35795e6dbc783",
+      "bit_exact": true
+    },
+    {
+      "seed": 16005,
+      "c99_cpu_ms": 21.732,
+      "python_cpu_ms": 34118.86,
+      "c99_cpu_ns_per_decision": 0.4346,
+      "cpu_reduction_pct": 99.9363,
+      "cpu_efficiency_x": 1569.98,
+      "checksum_c99": "c8ca8d987fabd183",
+      "bit_exact": true
+    },
+    {
+      "seed": 16006,
+      "c99_cpu_ms": 24.989,
+      "python_cpu_ms": 39133.0,
+      "c99_cpu_ns_per_decision": 0.4998,
+      "cpu_reduction_pct": 99.9361,
+      "cpu_efficiency_x": 1566.01,
+      "checksum_c99": "d5c1f79a86dbcf83",
+      "bit_exact": true
+    },
+    {
+      "seed": 16007,
+      "c99_cpu_ms": 22.081,
+      "python_cpu_ms": 35296.02,
+      "c99_cpu_ns_per_decision": 0.4416,
+      "cpu_reduction_pct": 99.9374,
+      "cpu_efficiency_x": 1598.48,
+      "checksum_c99": "2edb2d9d118bdd83",
+      "bit_exact": true
+    },
+    {
+      "seed": 16008,
+      "c99_cpu_ms": 19.959,
+      "python_cpu_ms": 28388.4,
+      "c99_cpu_ns_per_decision": 0.3992,
+      "cpu_reduction_pct": 99.9297,
+      "cpu_efficiency_x": 1422.34,
+      "checksum_c99": "3bd59798a6dbcf83",
+      "bit_exact": true
+    },
+    {
+      "seed": 16009,
+      "c99_cpu_ms": 22.864,
+      "python_cpu_ms": 29835.98,
+      "c99_cpu_ns_per_decision": 0.4573,
+      "cpu_reduction_pct": 99.9234,
+      "cpu_efficiency_x": 1304.93,
+      "checksum_c99": "0eeacd9a2f8bdd83",
+      "bit_exact": true
+    },
+    {
+      "seed": 16010,
+      "c99_cpu_ms": 20.878,
+      "python_cpu_ms": 30459.03,
+      "c99_cpu_ns_per_decision": 0.4176,
+      "cpu_reduction_pct": 99.9315,
+      "cpu_efficiency_x": 1458.91,
+      "checksum_c99": "19e33794a6dbcf83",
+      "bit_exact": true
+    }
+  ]
+}
