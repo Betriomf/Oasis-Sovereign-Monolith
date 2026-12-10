@@ -290,3 +290,15 @@ Navegación estructurada de los **129 DOIs** publicados bajo licencias abiertas 
 - **Paper 62: QuantumOS Real-Time Kernel Dispatch and Calmed Spectral Vorticity Damping in T_phi (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24726061
 - **Paper 63: Formal Audit of RSA Primitives, AES-256-GCM, and Post-Quantum Lattice Cryptography (ML-KEM / ML-DSA) (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24729288
 - **Paper 64: Formal Verification of Zero-Knowledge Ephemeral Memory Lifecycles and Post-Quantum Vaults (CC-BY-SA-4.0 / AGPL-3.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24729903
+
+## Empirical Study v2.4.0 (Zenodo & PyPI)
+
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889)
+[![PyPI](https://img.shields.io/badge/PyPI-oasis--golden--pace%20v0.1.1-green)](https://pypi.org/project/oasis-golden-pace/)
+[![Hugging Face Space](https://img.shields.io/badge/HF%20Space-oasis--sovereign--terminal-yellow)](https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/Paper-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![License: AGPL v3](https://img.shields.io/badge/Kernel-GNU%20AGPL--3.0-orange)](https://www.gnu.org/licenses/agpl-3.0)
+
+* **Full 18-Experiment Study & OpenTimestamps Bundle (v2.4.0):** [https://doi.org/10.5281/zenodo.25070889](https://doi.org/10.5281/zenodo.25070889)
+* **Install Native C99 / Python Pacer:** `pip install oasis-golden-pace`
+* **Interactive Web Terminal Space:** [https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal](https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal)
