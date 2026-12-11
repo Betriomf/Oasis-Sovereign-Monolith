@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: ovrp-audit
+Version: 0.1.0
+Summary: Falsifiable benchmark & experiment verdict auditor with delivery gates and three-state classification (OVRP v2.1).
+Author: Mariano Panzano Caballé
+License-Expression: AGPL-3.0-only
+Project-URL: Homepage, https://github.com/Betriomf/Oasis-Sovereign-Monolith
+Project-URL: Documentation, https://doi.org/10.5281/zenodo.25070889
+Project-URL: Repository, https://github.com/Betriomf/Oasis-Sovereign-Monolith
+Keywords: benchmark,reproducibility,p99,audit,ovrp
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# ovrp-audit — Falsifiable Benchmark & Experiment Auditor (OVRP v2.1)
+
+Evaluates per-seed benchmark measurements against pre-registered thresholds and minimum delivery gates (`> 95%`), producing a three-state verdict (`CONFIRMADO`, `REFUTADO`, or `NO CONCLUYENTE`) with zero external runtime dependencies.
+
+* **Zenodo Study (v2.4.0):** [https://doi.org/10.5281/zenodo.25070889](https://doi.org/10.5281/zenodo.25070889)
+* **Usage:** `pip install ovrp-audit` then `ovrp-audit verify results.json`
+* **License:** `AGPL-3.0-only` (Author: Mariano Panzano Caballé)

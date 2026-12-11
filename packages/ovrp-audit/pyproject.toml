@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovrp-audit"
+version = "0.1.0"
+description = "Falsifiable benchmark & experiment verdict auditor with delivery gates and three-state classification (OVRP v2.1)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "AGPL-3.0-only"
+authors = [{name = "Mariano Panzano Caballé"}]
+keywords = ["benchmark", "reproducibility", "p99", "audit", "ovrp"]
+
+[project.scripts]
+ovrp-audit = "ovrp_audit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Betriomf/Oasis-Sovereign-Monolith"
+Documentation = "https://doi.org/10.5281/zenodo.25070889"
+Repository = "https://github.com/Betriomf/Oasis-Sovereign-Monolith"
+
+[tool.setuptools.packages.find]
+where = ["src"]
