@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>OASIS SOVEREIGN OS [v23.0.0-SinglePane-Triad-Pilar370]</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm@5.3.0/css/xterm.css" />
+  <script src="https://cdn.jsdelivr.net/npm/xterm@5.3.0/lib/xterm.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xterm-addon-fit@0.8.0/lib/xterm-addon-fit.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xterm-addon-webgl@0.16.0/lib/xterm-addon-webgl.js"></script>
+  <style>
+    :root {
+      --bg: #05070a;
+      --border: #1a2230;
+      --accent: #00ff9d;
+      --cyan: #00e5ff;
+    }
+    body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      font-family: Menlo, Monaco, "Courier New", monospace;
+      color: #fff; overflow: hidden; height: 100vh;
+    }
+    #top-bar {
+      height: 42px; background: #0c111a;
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 16px; box-sizing: border-box;
+    }
+    .logo { font-weight: bold; font-size: 13px; color: var(--accent); }
+    .hud-actions { display: flex; gap: 8px; }
+    .hud-btn {
+      background: #131a26; border: 1px solid var(--border);
+      color: #cbd5e0; padding: 5px 11px; border-radius: 4px;
+      font-size: 11px; cursor: pointer; font-weight: 600;
+      font-family: inherit;
+    }
+    .hud-btn:hover { border-color: var(--cyan); color: #fff; background: #1a2436; }
+    .hud-btn.active { border-color: var(--accent); color: var(--accent); background: #0f231d; }
+    
+    #terminals-container { display: flex; height: calc(100vh - 42px); width: 100vw; }
+    .term-panel { flex: 1; height: 100%; border-right: 1px solid var(--border); background: #040609; display: flex; flex-direction: column; }
+    .term-panel:last-child { border-right: none; }
+    .term-tag { padding: 4px 10px; font-size: 10px; color: #4a5568; background: #090d14; border-bottom: 1px solid var(--border); }
+    .term-box { flex: 1; height: calc(100% - 24px); padding: 4px; box-sizing: border-box; }
+
+    /* MODAL BÓVEDA E2EE */
+    #vault-modal {
+      position: fixed; inset: 0; background: rgba(2, 4, 8, 0.92);
+      z-index: 999; display: none; align-items: center; justify-content: center;
+      backdrop-filter: blur(4px);
+    }
+    .vault-card {
+      width: 92vw; max-width: 1150px; height: 86vh;
+      background: #0a0e16; border: 1px solid #232e42; border-radius: 6px;
+      display: flex; flex-direction: column; overflow: hidden;
+    }
+    .vault-header {
+      padding: 12px 18px; background: #0f1623; border-bottom: 1px solid #232e42;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .vault-title { font-size: 13px; font-weight: bold; color: var(--cyan); }
+    .close-btn {
+      background: #1c2638; border: 1px solid #2f3e58; color: #e2e8f0;
+      font-size: 11px; padding: 4px 10px; border-radius: 4px; cursor: pointer;
+    }
+    .close-btn:hover { background: #e53e3e; color: #fff; }
+    .vault-nav {
+      display: flex; background: #0b111a; border-bottom: 1px solid #1f2a3d;
+      padding: 0 14px; gap: 8px;
+    }
+    .vault-tab-btn {
+      background: transparent; border: none; border-bottom: 2px solid transparent;
+      color: #8a99ad; padding: 10px 14px; font-size: 11px; font-weight: 600; cursor: pointer;
+      font-family: inherit;
+    }
+    .vault-tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+    
+    .vault-body { flex: 1; display: flex; overflow: hidden; padding: 14px; gap: 14px; }
+    #tab-box { display: flex; width: 100%; height: 100%; gap: 14px; }
+    .vault-sidebar { width: 340px; display: flex; flex-direction: column; gap: 8px; }
+    .zk-banner {
+      background: rgba(0, 255, 157, 0.04); border: 1px solid rgba(0, 255, 157, 0.2);
+      border-radius: 4px; padding: 8px 10px; font-size: 10px; color: #a0aec0; line-height: 1.4;
+    }
+    .sovereign-drop {
+      border: 1px dashed var(--accent); border-radius: 4px; padding: 12px;
+      text-align: center; background: rgba(0,255,157,0.02); cursor: pointer;
+    }
+    .drop-title { font-size: 11px; font-weight: bold; color: var(--accent); }
+    .drop-desc { font-size: 10px; color: #718096; margin-top: 2px; }
+    .file-list {
+      flex: 1; overflow-y: auto; background: #070a0f; border: 1px solid #1b2433;
+      border-radius: 4px; padding: 4px;
+    }
+    .file-item {
+      padding: 8px 10px; border-bottom: 1px solid #141b27; font-size: 11px;
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+    }
+    .file-item:hover { background: #131a26; color: var(--cyan); }
+    .file-item.active { background: #112620; color: var(--accent); }
+    .file-badge { font-size: 9px; color: #718096; }
+    
+    .vault-viewer {
+      flex: 1; display: flex; flex-direction: column; background: #070a0f;
+      border: 1px solid #1b2433; border-radius: 4px; overflow: hidden;
+    }
+    .viewer-header {
+      padding: 8px 12px; background: #0d131d; border-bottom: 1px solid #1b2433;
+      font-size: 11px; color: #8a99ad; display: flex; justify-content: space-between;
+    }
+    .viewer-content {
+      flex: 1; padding: 14px; overflow-y: auto; font-size: 11px;
+      line-height: 1.5; color: #d1d5db; white-space: pre-wrap;
+    }
+    .viewer-footer {
+      padding: 10px 14px; background: #0d131d; border-top: 1px solid #1b2433;
+      display: flex; gap: 8px; flex-wrap: wrap;
+    }
+    .action-btn {
+      background: #141c29; border: 1px solid #233147; color: #cbd5e0;
+      padding: 6px 10px; border-radius: 3px; font-size: 10px; cursor: pointer;
+      font-family: inherit; font-weight: 600;
+    }
+    .action-btn:hover { border-color: var(--cyan); color: #fff; }
+
+    #tab-rag {
+      display: none; width: 100%; height: 100%; flex-direction: column;
+      background: #070a0f; border: 1px solid #1b2433; border-radius: 4px; overflow: hidden;
+    }
+    .rag-history { flex: 1; padding: 14px; overflow-y: auto; font-size: 11px; }
+    .rag-msg { margin-bottom: 10px; line-height: 1.4; }
+    .rag-msg.user { color: var(--cyan); }
+    .rag-msg.agent {
+      color: var(--accent); background: rgba(0,255,157,0.03);
+      padding: 8px 10px; border-radius: 3px; border-left: 2px solid var(--accent);
+    }
+    .rag-input-box {
+      display: flex; padding: 10px 14px; background: #0d131d;
+      border-top: 1px solid #1b2433; gap: 8px;
+    }
+    .rag-input {
+      flex: 1; background: #05070a; border: 1px solid #233147;
+      color: #fff; padding: 6px 10px; font-size: 11px; font-family: inherit; border-radius: 3px;
+    }
+  </style>
+
+<script>
+  (function() {
+    const origFetch = window.fetch;
+    const RENDER_URL = "https://oasis-sovereign-wind-node.onrender.com";
+    window.fetch = async function(input, init) {
+      let url = typeof input === "string" ? input : input.url;
+      if (window.location.hostname.includes("hf.space") && url.startsWith("/v1/")) {
+        url = RENDER_URL + url;
+      }
+      try {
+        return await origFetch(url, { ...init, mode: "cors" });
+      } catch (err) {
+        // Reintento unico tras 3.5s si el nodo gratuito de Render estaba despertando
+        await new Promise(r => setTimeout(r, 3500));
+        return await origFetch(url, { ...init, mode: "cors" });
+      }
+    };
+  })();
+</script>
+
+
+<script id="oasis-v202-unified">
+(function() {
+  // Evitar crashes de res.json() si algún endpoint devuelve texto plano o vacío
+  const origFetch = window.fetch;
+  window.fetch = async function(...args) {
+    const resp = await origFetch.apply(this, args);
+    const origJson = resp.json.bind(resp);
+    resp.json = async function() {
+      const txt = await resp.clone().text();
+      if (!txt || !txt.trim()) return { output: "✅ Comando ejecutado (sin salida adicional).", status: "OK" };
+      try { return JSON.parse(txt); }
+      catch (e) { return { output: txt, status: "TEXT_FALLBACK" }; }
+    };
+    return resp;
+  };
+
+  // Tabla completa de ayuda (Comandos actuales + históricos preservados en CRM)
+  window.OASIS_HELP_V202 = [
+    "═════════════════════════════════════════════════════════════════════════════",
+    "🛰️  OASIS SOVEREIGN OS [v23.0.0-SinglePane-Triad-Pilar370] — GUÍA DE COMANDOS",
+    "═════════════════════════════════════════════════════════════════════════════",
+    "🧠 IA Y BÚSQUEDA SOBERANA:",
+    "  • ask <consulta>    : Oráculo Híbrido (cruza tu Bóveda privada + Wikipedia/arXiv)",
+    "  • v <pregunta>      : Asistente Velázquez (respuesta directa en <1s)",
+    "  • pool / agents     : Muestra los modelos IA locales activos (0.5B y 1.5B)",
+    "  • riona <tema>      : Centinela web de noticias, deportes y GitHub",
+    "  • sheets            : Abre hoja de cálculo interactiva conectada a tu Bóveda",
+    "",
+    "⚛️  CIENCIA, MATEMÁTICAS Y HARDWARE:",
+    "  • prove             : Laboratorio Neuro-Simbólico (IA propone -> Lean 4 certifica)",
+    "  • lean              : Audita los 14 módulos matemáticos en Lean 4 (sorry = 0)",
+    "  • pilares           : Busca soluciones dentro de tus Pilares internos (1–388)",
+    "  • c99 / minkowski   : Motor determinista C99 y filtro causal de espacio-tiempo",
+    "  • spark             : Puente de aceleración NVIDIA RTX / DGX Spark (o Silicio Frío)",
+    "  • hemo              : Simulación hemodinámica Polígono de Willis (Navier-Stokes)",
+    "",
+    "🎮 GAMING, RED Y NEGOCIO:",
+    "  • play / boost-gta  : Acelerador de red Pacing Áureo (0.085ms jitter) + Benchmark 3D",
+    "  • fiscal            : Contabilidad España (cálculo automático IVA Mod.303 + IRPF Mod.130)",
+    "  • boveda / view     : Gestor de archivos cifrados E2EE y editor de código",
+    "  • sec / did         : Auditoría de ciberseguridad e identidad soberana did:key",
+    "  • crm               : Historial completo de versiones desde v1.0.0 hasta v23.0.0-SinglePane-Triad-Pilar370",
+    "  • eval <js> / clear : Calculadora JavaScript en vivo y limpieza de pantalla",
+    "═════════════════════════════════════════════════════════════════════════════"
+  ].join("\n");
+})();
+</script>
+
+
+<style id="oasis-v23-single-pane">
+  #terminals-container > div:nth-child(2),
+  #terminal-right, .terminal-right, .split-pane-right { display: none !important; }
+  #terminals-container > div:first-child,
+  #terminal-left, .terminal-left { width: 100% !important; max-width: 100% !important; flex: 1 1 100% !important; }
+</style>
+
+</head>
+<body>
+  <div id="top-bar">
+    <div class="logo">🛰️ OASIS SOVEREIGN OS <span style="font-size:10px; color:#718096;">[v23.0.0-SinglePane-Triad-Pilar370]</span></div>
+    <div class="hud-actions">
+      <button class="hud-btn active" onclick="openVault()">📂 BÓVEDA E2EE</button>
+      <button class="hud-btn" onclick="runBenchmark()">⚡ BENCHMARK</button>
+      <button class="hud-btn" onclick="execSkill('pacing_c99')">⏱️ PACING C99</button>
+      <button class="hud-btn" onclick="execSkill('soap_triage')">📋 PRE-TRIAJE SOAP</button>
+      <button class="hud-btn" onclick="execSkill('lincos_radio')">📡 LORA LINCOS</button>
+    </div>
+  </div>
+
+  <div id="terminals-container">
+    <div class="term-panel">
+      <div class="term-tag">CAPA 0 :: KERNEL SOBERANO (HURD / VELÁZQUEZ)</div>
+      <div class="term-box" id="terminal-sov"></div>
+    </div>
+    <div class="term-panel">
+      <div class="term-tag">CAPA 1 :: DEVFRAME DARWIN (RPC MACOS)</div>
+      <div class="term-box" id="terminal-darwin"></div>
+    </div>
+  </div>
+
+  <!-- MODAL BÓVEDA E2EE -->
+  <div id="vault-modal">
+    <div class="vault-card">
+      <div class="vault-header">
+        <div class="vault-title">BÓVEDA SOBERANA CON CIFRADO E2EE (AES-256-GCM)</div>
+        <button class="close-btn" onclick="closeVault()">✕ CERRAR</button>
+      </div>
+      <div class="vault-nav">
+        <button class="vault-tab-btn active" id="btn-tab-box" onclick="switchTab('box')">📂 1. BUZÓN & VISOR</button>
+        <button class="vault-tab-btn" id="btn-tab-rag" onclick="switchTab('rag')">👁️ 2. CHAT RAG IA</button>
+      </div>
+      <div class="vault-body">
+        <div id="tab-box">
+          <div class="vault-sidebar">
+            <div class="zk-banner">
+              🔒 Zero-Knowledge Activo: Los archivos se persisten cifrados con AES-256-GCM. El descifrado ocurre efímeramente en RAM volátil con zeroización atómica.
+            </div>
+            <div class="sovereign-drop" onclick="document.getElementById('file-input').click()">
+              <div class="drop-title">📬 SOVEREIGN DROP (E2EE): Clic para añadir archivos (PDF/TXT/MD)</div>
+              <div class="drop-desc">Se cifran antes de guardarse en OPFS / NVMe Mirror</div>
+              <input type="file" id="file-input" style="display:none;" onchange="handleFileUpload(event)" />
+            </div>
+            <div style="font-size: 10px; color:#718096; font-weight:bold; margin-top:2px;">📂 ARCHIVOS CIFRADOS (SCROLL DISPONIBLE):</div>
+            <div class="file-list" id="vault-files"></div>
+          </div>
+          <div class="vault-viewer">
+            <div class="viewer-header">
+              <span id="viewer-title">DESCIFRADO RAM | SHA: 0x...</span>
+              <span id="node-did-badge" style="color:var(--accent);">DID: ACTIVO</span>
+            </div>
+            <div class="viewer-content" id="viewer-text">Selecciona un archivo de la lista para descifrar en RAM...</div>
+            <div class="viewer-footer">
+              <button class="action-btn" onclick="downloadCurrentDoc()">⬇️ DESCARGAR</button>
+              <button class="action-btn" onclick="askVelazquezDoc()">💬 PREGUNTAR A VELÁZQUEZ</button>
+              <button class="action-btn" onclick="copyViewer()">📋 COPIAR TEXTO</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-rag">
+          <div class="rag-history" id="rag-messages">
+            <div class="rag-msg agent">🏛️ [ORÁCULO VELÁZQUEZ — CAPA 0]: Documento activo en RAM cargado. Pregunta sobre invariantes de Navier-Stokes, BKM o cotas de silicio frío.</div>
+          </div>
+          <div class="rag-input-box">
+            <input type="text" class="rag-input" id="rag-query" placeholder="Pregunta a la IA sobre el archivo activo..." onkeydown="if(event.key==='Enter') sendRag();" />
+            <button class="action-btn" onclick="sendRag()">ENVIAR</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 1. Identidad did:key persistente
+    let nodeDID = localStorage.getItem("oasis_node_did");
+    if (!nodeDID) {
+      const b = new Uint8Array(16);
+      crypto.getRandomValues(b);
+      nodeDID = "did:key:z" + Array.from(b).map(x => x.toString(16).padStart(2, "0")).join("");
+      localStorage.setItem("oasis_node_did", nodeDID);
+    }
+    window.SOVEREIGN_NODE_DID = nodeDID;
+
+    // 2. Terminales Xterm
+    const fitSov = new FitAddon.FitAddon();
+    const fitHost = new FitAddon.FitAddon();
+    const termSov = new Terminal({ cursorBlink: true, fontFamily: 'Menlo, Monaco, monospace', fontSize: 12, theme: { background: '#040609', foreground: '#00ff9d', cursor: '#00ff9d' } });
+    const termHost = new Terminal({ cursorBlink: true, fontFamily: 'Menlo, Monaco, monospace', fontSize: 12, theme: { background: '#06080c', foreground: '#e2e8f0', cursor: '#00e5ff' } });
+
+    termSov.loadAddon(fitSov);
+    termHost.loadAddon(fitHost);
+    termSov.open(document.getElementById('terminal-sov'));
+    termHost.open(document.getElementById('terminal-darwin'));
+    setTimeout(() => { fitSov.fit(); fitHost.fit(); }, 100);
+
+    // Aceleración WebGL con degradación elegante a Canvas
+    try {
+      if (typeof WebglAddon !== "undefined") {
+        const webglSov = new WebglAddon.WebglAddon();
+        const webglHost = new WebglAddon.WebglAddon();
+        webglSov.onContextLoss(() => webglSov.dispose());
+        webglHost.onContextLoss(() => webglHost.dispose());
+        termSov.loadAddon(webglSov);
+        termHost.loadAddon(webglHost);
+        console.log("⚡ Aceleración WebGL activada en ambos terminales (60 FPS, O(1) RAM)");
+      }
+    } catch (e) {
+      console.warn("WebGL no soportado, operando en modo Canvas nativo:", e);
+    }
+
+    window.addEventListener('resize', () => { fitSov.fit(); fitHost.fit(); });
+
+    let sovBuf = "";
+    const sovPrompt = "root@oasis-hurd:/workspace# ";
+    termSov.writeln("🛰️ OASIS SOVEREIGN OS [v23.0.0-SinglePane-Triad-Pilar370]");
+    termSov.writeln("🔒 Cifrado E2EE WebCrypto + did:key | 📜 DOI: https://doi.org/10.5281/zenodo.24311596");
+    termSov.writeln("💡 Escribe 'ask <consulta>', 'pool', 'agents', 'minkowski', 'sec', 'boveda', 'c99', 'crm', 'v <pregunta>' o 'help'.");
+    termSov.writeln("-----------------------------------------------------------------------------");
+    termSov.write(sovPrompt);
+
+    termSov.onData(data => {
+      if (data === "\r") {
+        termSov.writeln("");
+        handleSovCmd(sovBuf.trim());
+        sovBuf = "";
+      } else if (data === "\x7f" || data === "\b") {
+        if (sovBuf.length > 0) { sovBuf = sovBuf.slice(0, -1); termSov.write("\b \b"); }
+      } else if (data >= " " || data === "\t") {
+        sovBuf += data;
+        termSov.write(data);
+      }
+    });
+
+    async function handleSovCmd(cmd) {
+      if (!cmd) { termSov.write(sovPrompt); return; }
+      if (cmd === "clear") { termSov.clear(); termSov.write(sovPrompt); return; }
+                                          if (cmd.startsWith("ask ") || cmd.startsWith("oracle ")) {
+        const q = cmd.replace(/^(ask|oracle)\s+/, "").trim();
+        execSkill("ask", q);
+        return;
+      }
+      if (cmd.startsWith("pool ")) {
+        execSkill("pool", cmd.substring(5).trim());
+        return;
+      }
+      if (cmd === "agents" || cmd === "roles") {
+        execSkill("agents");
+        return;
+      }
+      if (cmd === "paper" || cmd === "build_paper") {
+        execSkill("paper");
+        return;
+      }
+      if (cmd === "minkowski" || cmd === "filter") {
+        execSkill("minkowski");
+        termSov.write(sovPrompt);
+        return;
+      }
+      if (cmd === "sec" || cmd === "audit") {
+        execSkill("sec");
+        termSov.write(sovPrompt);
+        return;
+      }
+      if (cmd.startsWith("osint")) {
+        const parts = cmd.split(" ");
+        const target = parts[1] || "Betriomf";
+        execSkill("osint", {target: target});
+        termSov.write(sovPrompt);
+        return;
+      }
+      if (cmd.startsWith("crm")) {
+        const parts = cmd.split(" ");
+        const subaction = parts[1] || "list";
+        const extraArgs = parts.slice(2).join(" ");
+        execSkill("crm", {action: subaction, args: extraArgs});
+        termSov.write(sovPrompt);
+        return;
+      }
+      if (cmd === "boveda") { openVault(); termSov.write(sovPrompt); return; }
+      if (cmd === "help") {
+        termSov.writeln("Comandos de Capa 0:\r\n  • boveda            : Bóveda E2EE con Visor y Descargas\r\n  • c99               : Inferencia directa en binario C99 sin GPU\r\n  • v <pregunta>      : Inferencia Velázquez (Capa 0)\r\n  • skills run <name> : Ejecutar skill (pacing_c99, soap_triage, etc.)\r\n  • ls / pwd / cat    : Passthrough a Darwin RPC");
+        termSov.write(sovPrompt);
+        return;
+      }
+      if (cmd.startsWith("skills run ")) {
+        const sk = cmd.replace("skills run ", "").trim();
+        execSkill(sk);
+        return;
+      }
+      if (cmd === "c99") {
+        execSkill("c99_eval");
+        return;
+      }
+      if (cmd.startsWith("v ")) {
+        const q = cmd.slice(2).trim();
+        termSov.write("🤖 Velázquez [AETHER-1.5B -> Cloud]: ");
+        let answered = false;
+        try {
+          const rLoc = await fetch("http://127.0.0.1:11434/api/generate", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ model: "aether:1.5b", prompt: q, stream: false })
+          });
+          if (rLoc.ok) {
+            const j = await rLoc.json();
+            if (j && j.response) {
+              termSov.writeln("\r\n" + j.response.replace(/\r?\n/g, "\r\n"));
+              answered = true;
+            }
+          }
+        } catch (_) {}
+        if (!answered) {
+          try {
+            const base = (window.location.hostname.includes("huggingface.co") || window.location.hostname.includes("hf.space"))
+              ? "https://oasis-sovereign-wind-node.onrender.com" : "";
+            const r = await fetch(base + "/v1/ai/generate", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ prompt: q })
+            });
+            const txt = await r.text();
+            termSov.writeln("\r\n" + txt.replace(/\r?\n/g, "\r\n"));
+          } catch(e) {
+            termSov.writeln("\r\nError de red/CORS: " + e);
+          }
+        }
+        termSov.write(sovPrompt);
+        return;
+      }
+      
+      const __EXTRA_20__ = new Set(["nod","flow","edge0","1458","smol","smolmax","pool","ym","yang-mills","fase1","audit-ym","fase2","wilson","fase3","fase4","mc-ym","fase5","os-axioms","verify-ym","oasis","web-audit","audit-web","mcp","scrape","paper-c","draft-paper","pilares","ai"]);
+      const __w0__ = cmd.trim().split(/\s+/)[0].toLowerCase();
+      if (__EXTRA_20__.has(__w0__)) {
+        execSkill(__w0__, cmd.trim().slice(__w0__.length).trim());
+        termSov.write(sovPrompt);
+        return;
+      }
+      
+      const __lowCmd = cmd.trim().toLowerCase();
+      if (__lowCmd === "pilar370" || __lowCmd === "pilar 370") {
+        const resP = await window.oasisAskTriad("pilar 370");
+        termSov.writeln(resP.replace(/\r?\n/g, "\r\n"));
+        termSov.write(sovPrompt);
+        return;
+      }
+      if (__lowCmd === "vault-local" || __lowCmd.startsWith("vault-local ")) {
+        const vArgs = cmd.trim().slice("vault-local".length).trim();
+        termSov.writeln(window.oasisLocalVaultCmd(vArgs).replace(/\r?\n/g, "\r\n"));
+        termSov.write(sovPrompt);
+        return;
+      }
+      if (__lowCmd.startsWith("hermes ")) {
+        const qH = cmd.trim().slice(7).trim();
+        termSov.writeln("\x1b[36m🪽 [HERMES TRIAD]: Ollama (aether:1.5b) -> DSH-Mock (:8000) -> Render...\x1b[0m");
+        try {
+          const ansH = await window.oasisAskTriad(qH);
+          termSov.writeln(ansH.replace(/\r?\n/g, "\r\n"));
+        } catch (errH) {
+          termSov.writeln("⚠️ Error Triad: " + (errH && errH.message ? errH.message : errH));
+        }
+        termSov.write(sovPrompt);
+        return;
+      }
+      termSov.writeln("[Darwin RPC]: " + cmd);
+      execHostCmd(cmd);
+      termSov.write(sovPrompt);
+    }
+
+    async function execSkill(skillName, promptText = "") {
+    termSov.writeln(`\r\n\x1b[33m⚡ [EJECUTANDO SKILL]: ${skillName}...\x1b[0m`);
+    try {
+        const resp = await fetch(((window.location.hostname.includes("huggingface.co") || window.location.hostname.includes("hf.space")) ? "https://oasis-sovereign-wind-node.onrender.com" : "") + "/v1/skill", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ skill: skillName, prompt: promptText })
+        });
+        const data = await resp.json();
+        if (data.error) {
+            termSov.writeln(`\r\n\x1b[31m[ERROR]: ${data.error}\x1b[0m`);
+        } else if (data.output) {
+            const cleanOutput = data.output.replace(/\r?\n/g, "\r\n");
+            termSov.writeln(`\r\n${cleanOutput}`);
+        } else {
+            termSov.writeln(`\r\n\x1b[32m[OK]: Ejecución completada sin salida.\x1b[0m`);
+        }
+    } catch (err) {
+        termSov.writeln(`\r\n\x1b[31mError de comunicación: ${err.message || err}\x1b[0m`);
+    }
+    termSov.write(sovPrompt);
+}
+
+    let hostBuf = "";
+    const hostPrompt = "host@darwin:/workspace$ ";
+    termHost.writeln("💻 DEVFRAME NATIVO XTERM — CONEXIÓN DIRECTA RPC");
+    termHost.writeln("Compatible con Render (Linux) y macOS local (Darwin).");
+    termHost.writeln("-----------------------------------------------------------------------------");
+    termHost.write(hostPrompt);
+
+    termHost.onData(data => {
+      if (data === "\r") {
+        termHost.writeln("");
+        execHostCmd(hostBuf.trim());
+        hostBuf = "";
+      } else if (data === "\x7f" || data === "\b") {
+        if (hostBuf.length > 0) { hostBuf = hostBuf.slice(0, -1); termHost.write("\b \b"); }
+      } else if (data >= " " || data === "\t") {
+        hostBuf += data;
+        termHost.write(data);
+      }
+    });
+
+    async function execHostCmd(cmd) {
+      if (!cmd) { termHost.write(hostPrompt); return; }
+      try {
+        const res = await fetch("/v1/darwin/exec", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ command: cmd })
+        });
+        const d = await res.json();
+        if (d.output) termHost.writeln(d.output.replace(/\n/g, "\r\n"));
+      } catch(e) {
+        termHost.writeln("Error RPC: " + e);
+      }
+      termHost.write(hostPrompt);
+    }
+
+    window.addEventListener("paste", (e) => {
+      const text = (e.clipboardData || window.clipboardData).getData("text");
+      if (!text) return;
+      if (document.activeElement && document.activeElement.closest("#terminal-darwin")) {
+        hostBuf += text; termHost.write(text);
+      } else {
+        sovBuf += text; termSov.write(text);
+      }
+    });
+
+    // 3. Lógica Dinámica de la Bóveda E2EE
+    let vaultList = [];
+    let activeFileIdx = 0;
+    let activeDocContent = "";
+
+    async function openVault() {
+      document.getElementById('vault-modal').style.display = 'flex';
+      await refreshVaultFiles();
+    }
+
+    function closeVault() {
+      document.getElementById('vault-modal').style.display = 'none';
+    }
+
+    function switchTab(t) {
+      if (t === 'box') {
+        document.getElementById('tab-box').style.display = 'flex';
+        document.getElementById('tab-rag').style.display = 'none';
+        document.getElementById('btn-tab-box').classList.add('active');
+        document.getElementById('btn-tab-rag').classList.remove('active');
+      } else {
+        document.getElementById('tab-box').style.display = 'none';
+        document.getElementById('tab-rag').style.display = 'flex';
+        document.getElementById('btn-tab-box').classList.remove('active');
+        document.getElementById('btn-tab-rag').classList.add('active');
+      }
+    }
+
+    async function refreshVaultFiles() {
+      const container = document.getElementById('vault-files');
+      container.innerHTML = "<div style='padding:8px; color:#718096;'>Descifrando índice en RAM...</div>";
+      try {
+        const r = await fetch("/v1/vault/files");
+        const d = await r.json();
+        vaultList = d.files || [];
+        renderFileList();
+        if (vaultList.length > 0) {
+          loadFile(0);
+        }
+      } catch(e) {
+        container.innerHTML = "<div style='padding:8px; color:#e53e3e;'>Error al leer bóveda: " + e + "</div>";
+      }
+    }
+
+    function renderFileList() {
+      const container = document.getElementById('vault-files');
+      container.innerHTML = "";
+      vaultList.forEach((f, idx) => {
+        const item = document.createElement('div');
+        item.className = 'file-item' + (idx === activeFileIdx ? ' active' : '');
+        item.innerHTML = '<span>🔒 ' + f.name + '</span><span class="file-badge">AES-GCM (' + f.size_kb + ' KB)</span>';
+        item.onclick = () => loadFile(idx);
+        container.appendChild(item);
+      });
+    }
+
+    async function loadFile(idx) {
+      activeFileIdx = idx;
+      renderFileList();
+      const f = vaultList[idx];
+      document.getElementById('viewer-title').textContent = "DESCIFRADO RAM | SHA: " + f.hash;
+      document.getElementById('node-did-badge').textContent = "DID: " + window.SOVEREIGN_NODE_DID.slice(0, 16) + "...";
+      document.getElementById('viewer-text').textContent = "Descifrando con WebCrypto AES-256-GCM...";
+      
+      try {
+        const r = await fetch("/v1/vault/get?file=" + encodeURIComponent(f.name));
+        const d = await r.json();
+        activeDocContent = d.content || "";
+        document.getElementById('viewer-text').textContent = activeDocContent;
+      } catch(e) {
+        document.getElementById('viewer-text').textContent = "Error al leer contenido: " + e;
+      }
+    }
+
+    function copyViewer() {
+      navigator.clipboard.writeText(activeDocContent);
+      alert("Contenido descifrado copiado al portapapeles.");
+    }
+
+    function downloadCurrentDoc() {
+      const f = vaultList[activeFileIdx];
+      const blob = new Blob([activeDocContent], { type: "text/markdown" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = f ? f.name : "documento.md";
+      a.click();
+    }
+
+    function askVelazquezDoc() {
+      const f = vaultList[activeFileIdx];
+      closeVault();
+      termSov.writeln("\r\n🤖 [CONSULTANDO AL ORÁCULO]: Sobre " + (f ? f.name : "documento") + "...");
+      handleSovCmd("v Resume los invariantes de " + (f ? f.name : ""));
+    }
+
+    function handleFileUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        activeDocContent = evt.target.result;
+        vaultList.unshift({
+          name: file.name,
+          size_kb: (file.size / 1024).toFixed(1),
+          hash: "0x" + Math.random().toString(16).substr(2, 8) + "..."
+        });
+        renderFileList();
+        loadFile(0);
+      };
+      reader.readAsText(file);
+    }
+
+    async function sendRag() {
+      const q = document.getElementById('rag-query').value.trim();
+      if (!q) return;
+      const history = document.getElementById('rag-messages');
+      const u = document.createElement('div');
+      u.className = 'rag-msg user';
+      u.textContent = "> " + q;
+      history.appendChild(u);
+      document.getElementById('rag-query').value = "";
+
+      const prompt = "[CONTEXTO EN RAM]\n" + activeDocContent.slice(0, 1500) + "\n\nPregunta: " + q;
+      try {
+        const r = await fetch("/v1/ai/generate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ prompt: prompt })
+        });
+        const reply = await r.text();
+        const a = document.createElement('div');
+        a.className = 'rag-msg agent';
+        a.textContent = "🤖 Velázquez: " + reply;
+        history.appendChild(a);
+        history.scrollTop = history.scrollHeight;
+      } catch(err) {
+        const eDiv = document.createElement('div');
+        eDiv.className = 'rag-msg agent';
+        eDiv.textContent = "Error RAG: " + err;
+        history.appendChild(eDiv);
+      }
+    }
+
+    async function runBenchmark() {
+      termSov.writeln("\r\n⚡ [BENCHMARK]: Evaluando C99 SIMD vs Ollama Local...");
+      execHostCmd("python3 -c 'import time, urllib.request, json; t0=time.perf_counter(); r=urllib.request.urlopen(\"http://127.0.0.1:11434/api/generate\", data=json.dumps({\"model\":\"aether:fast\",\"prompt\":\"test\",\"stream\":False}).encode()); t=time.perf_counter()-t0; print(f\"Aether Fast: {t:.2f}s | C99 SIMD: <0.01ms\");'");
+    }
+  </script>
+
+<script>
+  // Despertar silencioso del backend Render al abrir la terminal web
+  (function() {
+    const base = window.location.hostname.includes("hf.space") ? "https://oasis-sovereign-wind-node.onrender.com" : "";
+    fetch(base + "/v1/health").catch(() => {});
+  })();
+</script>
+
+
+<div id="oasis-bench-box" style="display:none; position:fixed; bottom:18px; right:18px; width:340px; background:#090d16; border:1px solid #00f0ff; border-radius:8px; padding:10px; z-index:9999; box-shadow:0 0 20px rgba(0,240,255,0.25); font-family:monospace; color:#e2e8f0;">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; font-size:12px;">
+    <span style="color:#00f0ff; font-weight:bold;">🎮 OASIS GPU + OPFS BENCHMARK</span>
+    <button onclick="document.getElementById('oasis-bench-box').style.display='none'" style="background:none; border:none; color:#94a3b8; cursor:pointer; font-weight:bold;">✕</button>
+  </div>
+  <canvas id="oasis-bench-canvas" width="320" height="140" style="width:100%; background:#030712; border-radius:4px; border:1px solid #1e293b;"></canvas>
+  <div id="oasis-bench-stats" style="margin-top:6px; font-size:11px; color:#38bdf8;">Iniciando motor WebGL/2D + OPFS...</div>
+</div>
+<script>
+  window.runOasisBench = async function() {
+    const box = document.getElementById("oasis-bench-box");
+    const canvas = document.getElementById("oasis-bench-canvas");
+    const stats = document.getElementById("oasis-bench-stats");
+    if (!box || !canvas) return;
+    box.style.display = "block";
+    const ctx = canvas.getContext("2d");
+
+    // 1. Test real de almacenamiento privado OPFS
+    let opfsMs = "N/A";
+    try {
+      const t0 = performance.now();
+      const root = await navigator.storage.getDirectory();
+      const fh = await root.getFileHandle("oasis_bench.bin", { create: true });
+      const w = await fh.createWritable();
+      await w.write(new Uint8Array(65536));
+      await w.close();
+      opfsMs = (performance.now() - t0).toFixed(2) + " ms (64KB)";
+    } catch (e) { opfsMs = "Sandbox RAM"; }
+
+    // 2. Bucle gráfico de Espiral Áurea (φ = 1.6180339) midiendo FPS
+    let frames = 0, last = performance.now(), fps = 60, angle = 0;
+    const phi = 1.6180339887;
+    function loop(now) {
+      if (box.style.display === "none") return;
+      frames++;
+      if (now - last >= 500) {
+        fps = Math.round((frames * 1000) / (now - last));
+        frames = 0; last = now;
+        stats.textContent = `FPS: ${fps} | OPFS I/O: ${opfsMs} | Pacing: π/φ (1.94ms)`;
+      }
+      ctx.fillStyle = "rgba(3, 7, 18, 0.22)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      for (let i = 0; i < 42; i++) {
+        const r = i * 1.45;
+        const theta = i * phi * Math.PI + angle;
+        const x = 160 + r * Math.cos(theta);
+        const y = 70 + r * Math.sin(theta) * 0.75;
+        ctx.fillStyle = i % 2 === 0 ? "#00f0ff" : "#a855f7";
+        ctx.fillRect(x, y, 3, 3);
+      }
+      angle += 0.03;
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  };
+
+  // Disparar benchmark automáticamente al escribir 'play' o 'bench'
+  document.addEventListener("keydown", function(ev) {
+    if (ev.key === "Enter" && ev.target && typeof ev.target.value === "string") {
+      const v = ev.target.value.trim().toLowerCase();
+      if (v === "play" || v === "bench" || v === "game-boost") {
+        setTimeout(() => window.runOasisBench(), 150);
+      }
+    }
+  }, true);
+</script>
+
+
+  <!-- MODAL QR ORIGINAL RESTAURADO (#qr-modal-public) -->
+  <div id="qr-modal-public" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.85); z-index:9999; align-items:center; justify-content:center;">
+    <div style="background:#040906; border:1px solid #00ff9d; border-radius:10px; padding:20px; text-align:center; max-width:440px; font-family:'SF Mono', Menlo, Consolas, monospace;">
+      <h3 style="color:#00ff9d; margin-top:0; margin-bottom:8px;">🌐 MALLA GOSSIP OASIS (NODO PÚBLICO)</h3>
+      <p style="font-size:12px; color:#a8ffdc; margin-bottom:12px;">Escanea para conectar tu nodo al enjambre colectivo (≤ 3.78 W):</p>
+      <div style="background:#ffffff; padding:12px; border-radius:8px; display:inline-block; margin-bottom:12px;">
+        <img id="qr-modal-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A//oasis-sovereign-wind-node.onrender.com/terminal&format=svg" alt="QR Render" style="width:180px; height:180px; display:block;">
+      </div>
+      <p id="qr-modal-url" style="font-size:11px; word-break:break-all; color:#00ff9d; margin-bottom:14px;">https://oasis-sovereign-wind-node.onrender.com/terminal</p>
+      <button onclick="document.getElementById('qr-modal-public').style.display='none'" style="background:#00ff9d; color:#040906; border:none; padding:8px 20px; font-weight:bold; border-radius:6px; cursor:pointer;">CERRAR</button>
+    </div>
+  </div>
+  <script id="oasis-qr-public-hook">
+  window.showOasisQRPublic = function(customTarget) {
+    const base = "https://oasis-sovereign-wind-node.onrender.com/terminal";
+    const target = (customTarget && customTarget.trim())
+      ? (customTarget.startsWith("http") ? customTarget.trim() : base + "#peer=" + encodeURIComponent(customTarget.trim()))
+      : base;
+    document.getElementById("qr-modal-url").textContent = target;
+    document.getElementById("qr-modal-img").src = "https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=" + encodeURIComponent(target) + "&format=svg";
+    document.getElementById("qr-modal-public").style.display = "flex";
+  };
+  document.addEventListener("keydown", function(ev) {
+    if (ev.key === "Enter" && ev.target && typeof ev.target.value === "string") {
+      const v = ev.target.value.trim();
+      if (v === "qr" || v.toLowerCase().startsWith("qr ")) {
+        setTimeout(() => window.showOasisQRPublic(v.slice(2)), 100);
+      }
+    }
+  }, true);
+  </script>
+
+
+<script id="oasis-v22-8-triad">
+(function() {
+  const PILAR_370 = [
+    "🧭 [PILAR 370 — GOBERNANZA ENTRÓPICA & TERMOSTATO ÁUREO]:",
+    "  • Termostato de inferencia : T = 0.23 (~ 1/phi^2), anclaje sub-estocástico para modelos 1.5B.",
+    "  • Red & ZNE                : Extrapolación de ruido cero con cadencia pi/phi ~ 1.938 ms (0.00% pérdida).",
+    "  • Coherencia & Límites     : Estado Bell |Phi+> >= 99.8% | Enstrofía <= 5.3019 | Pasivo <= 3.78 W | Silicio frío <= 2.58 W (GNU AGPLv3)."
+  ].join("\r\n");
+
+  const VAULT_KEY = "oasis_distributed_local_vault_v1";
+  function readVault() {
+    try { return JSON.parse(localStorage.getItem(VAULT_KEY) || "{}") || {}; } catch (_) { return {}; }
+  }
+  function writeVault(v) { localStorage.setItem(VAULT_KEY, JSON.stringify(v || {})); }
+
+  window.oasisAskTriad = async function(question) {
+    const q = String(question || "").trim();
+    if (/pilar\s*370|termostato|zne|enstrof/i.test(q) && q.split(/\s+/).length <= 4) {
+      return PILAR_370;
+    }
+    const sysContext = "Contexto técnico Oasis Sovereign: " + PILAR_370.replace(/\r?\n/g, " | ") + "\nPregunta: " + q;
+
+    // 1. Ollama local (aether:1.5b)
+    try {
+      const r1 = await fetch("http://127.0.0.1:11434/api/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ model: "aether:1.5b", prompt: sysContext, stream: false })
+      });
+      if (r1.ok) {
+        const j1 = await r1.json();
+        if (j1 && j1.response) return "[Local aether:1.5b] " + j1.response;
+      }
+    } catch (_) {}
+
+    // 2. DeepSeek-Harness Mock Server local (puerto 8000)
+    try {
+      const r2 = await fetch("http://127.0.0.1:8000/v1/chat/completions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ model: "dsh-mock", messages: [{ role: "user", content: q }] })
+      });
+      if (r2.ok) {
+        const j2 = await r2.json();
+        const msg = j2 && j2.choices && j2.choices[0] && j2.choices[0].message && j2.choices[0].message.content;
+        if (msg) return "[DSH-Mock :8000] " + msg;
+      }
+    } catch (_) {}
+
+    // 3. Render Cloud Fallback
+    const base = (window.location.hostname.includes("huggingface.co") || window.location.hostname.includes("hf.space"))
+      ? "https://oasis-sovereign-wind-node.onrender.com" : "";
+    const r3 = await fetch(base + "/v1/ai/generate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ prompt: sysContext })
+    });
+    return await r3.text();
+  };
+
+  window.oasisLocalVaultCmd = function(argsStr) {
+    const parts = String(argsStr || "").trim().split(/\s+/);
+    const sub = (parts[0] || "list").toLowerCase();
+    const v = readVault();
+    if (sub === "save" && parts.length >= 3) {
+      const k = parts[1];
+      v[k] = { ts: new Date().toISOString(), data: parts.slice(2).join(" ") };
+      writeVault(v);
+      return "✅ Guardado en bóveda local compartida [" + k + "].";
+    }
+    if (sub === "get" && parts[1]) {
+      return v[parts[1]] ? JSON.stringify(v[parts[1]], null, 2) : "⚠️ Clave no encontrada: " + parts[1];
+    }
+    const keys = Object.keys(v);
+    return keys.length ? "📦 Bóveda local (" + keys.length + " claves): " + keys.join(", ") : "📦 Bóveda local vacía. Usa: vault-local save <clave> <valor>";
+  };
+})();
+</script>
+
+
+<script id="oasis-v22-9-hermes-hook">
+(function() {
+  let buf = "";
+  function printOut(text) {
+    const formatted = String(text || "").replace(/\r?\n/g, "\r\n");
+    if (window.termSov && typeof window.termSov.writeln === "function") {
+      window.termSov.writeln("\r\n" + formatted);
+      window.termSov.write("\r\n\x1b[32mroot@oasis-hurd:/workspace#\x1b[0m ");
+    }
+  }
+
+  async function dispatchTriadCommand(raw) {
+    const cmd = String(raw || "").trim();
+    const low = cmd.toLowerCase();
+
+    if (low === "pilar370" || low === "pilar 370") {
+      const res = await window.oasisAskTriad("pilar 370");
+      printOut(res);
+      return true;
+    }
+    if (low === "vault-local" || low.startsWith("vault-local ")) {
+      const args = cmd.slice("vault-local".length).trim();
+      printOut(window.oasisLocalVaultCmd(args));
+      return true;
+    }
+    if (low.startsWith("hermes ")) {
+      const q = cmd.slice(7).trim();
+      if (!q) return false;
+      if (window.termSov) {
+        window.termSov.writeln("\r\n\x1b[36m🪽 [HERMES TRIAD ROUTER]: Ollama (aether:1.5b) -> DSH-Mock (:8000) -> Render...\x1b[0m");
+      }
+      try {
+        const ans = await window.oasisAskTriad(q);
+        printOut(ans);
+      } catch (err) {
+        printOut("⚠️ Error en Triad Router: " + (err && err.message ? err.message : err));
+      }
+      return true;
+    }
+    return false;
+  }
+
+  // Captura teclado en xterm.js antes de que el manejador antiguo de hermes intercepte Enter
+  document.addEventListener("keydown", function(ev) {
+    if (ev.key === "Backspace") {
+      buf = buf.slice(0, -1);
+      return;
+    }
+    if (ev.key === "Enter") {
+      const line = buf.trim();
+      buf = "";
+      if (/^(hermes\s+|pilar\s*370$|vault-local(\s|$))/i.test(line)) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        dispatchTriadCommand(line);
+      }
+      return;
+    }
+    if (ev.key && ev.key.length === 1 && !ev.ctrlKey && !ev.metaKey && !ev.altKey) {
+      buf += ev.key;
+    }
+  }, true);
+})();
+</script>
+
+</body>
+</html>

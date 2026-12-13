@@ -1,0 +1,31 @@
+{
+  "experiment": "EXP_V2_5_PHI_VS_FIXED_INTERVAL",
+  "values": [
+    0.22822,
+    1.40154,
+    1.275103,
+    1.36825,
+    1.547426,
+    1.314233,
+    1.763129,
+    1.447859,
+    1.457559,
+    1.344194
+  ],
+  "threshold": 0.95,
+  "direction": "less_than",
+  "has_internal_control": true,
+  "delivery_pcts": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "min_delivery_pct": 95.0
+}

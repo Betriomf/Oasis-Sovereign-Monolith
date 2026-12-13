@@ -1,0 +1,26 @@
+{
+  "verdict": "REFUTADO",
+  "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+  "n_runs": 10,
+  "range_min": 1.0,
+  "range_max": 1.0,
+  "threshold": 0.5,
+  "gate_delivery": {
+    "min_required_pct": 95.0,
+    "min_observed_pct": 100.0,
+    "passed": true
+  },
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "21c688e59385b7965fa535c81aea3e7f69a7a74d",
+        "unix_ts": 1797195917,
+        "subject": "prereg(ovrp): pre-register Pilar 370 thermostat T=0.236 benchmark"
+      }
+    ]
+  },
+  "auditor_version": "2.1.0"
+}
