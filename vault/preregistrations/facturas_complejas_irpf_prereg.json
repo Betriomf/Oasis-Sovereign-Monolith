@@ -1,0 +1,9 @@
+{
+  "experiment_id": "FACTURAS_ES_COMPLEJAS_IRPF_OVRP_V2_1",
+  "hypothesis": "En 20 facturas complejas en español (multi-línea, descuento y retención IRPF) agrupadas en 10 bloques disjuntos de 2 facturas, oasis-crm:1.5b reduce la tasa de error por debajo de 0.50 frente a oasis-flash:0.5b usando format=json y T=0.236.",
+  "threshold": 0.5,
+  "direction": "less_than",
+  "min_delivery_pct": 95.0,
+  "n_blocks": 10,
+  "invoices_per_block": 2
+}
