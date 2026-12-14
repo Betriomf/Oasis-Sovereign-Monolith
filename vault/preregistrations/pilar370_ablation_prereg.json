@@ -1,0 +1,8 @@
+{
+  "experiment_id": "PILAR_370_ABLATION_T0236_VS_T070_WITH_JSON",
+  "hypothesis": "Con format='json' activo en ambos brazos, el termostato T = 0.236 (~1/phi^3) en aether:1.5b reduce la tasa de error semántico/estructural frente a T = 0.70 + format='json' (cociente < 0.50 con entrega >= 95%).",
+  "threshold": 0.50,
+  "direction": "less_than",
+  "min_delivery_pct": 95.0,
+  "seeds": 10
+}
