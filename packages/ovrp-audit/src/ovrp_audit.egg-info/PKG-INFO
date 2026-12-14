@@ -1,13 +1,13 @@
 Metadata-Version: 2.4
 Name: ovrp-audit
-Version: 0.1.0
-Summary: Falsifiable benchmark & experiment verdict auditor with delivery gates and three-state classification (OVRP v2.1).
+Version: 0.2.1
+Summary: Falsifiable benchmark & experiment verdict auditor with delivery gates, bootstrap 95% CI, Markdown reports, and OTS chronology (OVRP v2.1).
 Author: Mariano Panzano Caballé
 License-Expression: AGPL-3.0-only
 Project-URL: Homepage, https://github.com/Betriomf/Oasis-Sovereign-Monolith
 Project-URL: Documentation, https://doi.org/10.5281/zenodo.25070889
 Project-URL: Repository, https://github.com/Betriomf/Oasis-Sovereign-Monolith
-Keywords: benchmark,reproducibility,p99,audit,ovrp
+Keywords: benchmark,reproducibility,bootstrap,p99,audit,ovrp
 Requires-Python: >=3.9
 Description-Content-Type: text/markdown
 
