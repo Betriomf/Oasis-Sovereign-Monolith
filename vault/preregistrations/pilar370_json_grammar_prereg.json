@@ -1,0 +1,8 @@
+{
+  "experiment_id": "PILAR_370_THERMOSTAT_0236_JSON_GRAMMAR",
+  "hypothesis": "Combinar termostato T = 0.236 (~1/phi^3) con restricción gramatical format='json' en aether:1.5b reduce la tasa de error estructural en salidas JSON frente a salida sin restricción a T = 0.70 (cociente de error < 0.50 con entrega >= 95%).",
+  "threshold": 0.50,
+  "direction": "less_than",
+  "min_delivery_pct": 95.0,
+  "seeds": 10
+}
