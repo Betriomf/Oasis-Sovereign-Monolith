@@ -1,0 +1,8 @@
+{
+  "experiment_id": "FACTURAS_ES_6MODELS_OVRP_V2_1",
+  "hypothesis": "Con format='json' y T=0.236, los modelos locales de 1.5B (aether:1.5b, oasis-sovereign:1.5b, oasis-crm:1.5b) superan el 80% de exactitud simultánea en base_imponible, iva_eur y total_eur sobre 20 facturas sintéticas en español, reduciendo la tasa de error a menos de 0.50 frente al baseline de 0.5B.",
+  "threshold": 0.50,
+  "direction": "less_than",
+  "min_delivery_pct": 95.0,
+  "n_invoices": 20
+}
