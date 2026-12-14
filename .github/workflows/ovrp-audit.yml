@@ -1,0 +1,21 @@
+name: OVRP v2.1 Audit Gate
+on:
+  push:
+    branches: [main]
+    paths: ["vault/**", "packages/ovrp-audit/**"]
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --upgrade "ovrp-audit>=0.2.1"
+      - name: Run OVRP v2.1 Markdown Summary
+        run: |
+          ovrp-audit verify vault/pilar370_json_grammar_result.json \
+            --prereg vault/preregistrations/pilar370_json_grammar_prereg.json \
+            --markdown >> "$GITHUB_STEP_SUMMARY"
