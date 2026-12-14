@@ -1,0 +1,26 @@
+{
+  "verdict": "CONFIRMADO",
+  "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+  "n_runs": 10,
+  "range_min": 0.009901,
+  "range_max": 0.009901,
+  "threshold": 0.5,
+  "gate_delivery": {
+    "min_required_pct": 95.0,
+    "min_observed_pct": 100.0,
+    "passed": true
+  },
+  "chronology_audit": {
+    "chronological_ok": true,
+    "commit_count_for_prereg": 1,
+    "has_ots_receipt": true,
+    "commits": [
+      {
+        "hash": "234e24ae0db00ddb9c20fde85c33a5a82b36f384",
+        "unix_ts": 1797238184,
+        "subject": "prereg(ovrp): pre-register Pilar 370 T=0.236 + JSON grammar constraint"
+      }
+    ]
+  },
+  "auditor_version": "2.1.0"
+}
