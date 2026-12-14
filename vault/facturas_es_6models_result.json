@@ -1,0 +1,95 @@
+{
+  "experiment": "FACTURAS_ES_6MODELS_OVRP_V2_1",
+  "best_model": "oasis-crm:1.5b",
+  "baseline_model": "oasis-flash:0.5b",
+  "ranking": [
+    {
+      "model": "oasis-crm:1.5b",
+      "exact_invoices": 20,
+      "accuracy_pct": 100.0,
+      "err_base": 0,
+      "err_iva": 0,
+      "err_total": 0,
+      "delivery_pct": 100.0,
+      "avg_latency_ms": 3525.9
+    },
+    {
+      "model": "aether:1.5b",
+      "exact_invoices": 19,
+      "accuracy_pct": 95.0,
+      "err_base": 1,
+      "err_iva": 1,
+      "err_total": 1,
+      "delivery_pct": 100.0,
+      "avg_latency_ms": 3341.1
+    },
+    {
+      "model": "oasis-sovereign:1.5b",
+      "exact_invoices": 19,
+      "accuracy_pct": 95.0,
+      "err_base": 0,
+      "err_iva": 1,
+      "err_total": 1,
+      "delivery_pct": 100.0,
+      "avg_latency_ms": 3703.2
+    },
+    {
+      "model": "aether:fast",
+      "exact_invoices": 17,
+      "accuracy_pct": 85.0,
+      "err_base": 0,
+      "err_iva": 3,
+      "err_total": 3,
+      "delivery_pct": 100.0,
+      "avg_latency_ms": 4241.1
+    },
+    {
+      "model": "oasis-flash:0.5b",
+      "exact_invoices": 16,
+      "accuracy_pct": 80.0,
+      "err_base": 0,
+      "err_iva": 4,
+      "err_total": 2,
+      "delivery_pct": 100.0,
+      "avg_latency_ms": 4444.0
+    },
+    {
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "exact_invoices": 0,
+      "accuracy_pct": 0.0,
+      "err_base": 20,
+      "err_iva": 10,
+      "err_total": 20,
+      "delivery_pct": 100.0,
+      "avg_latency_ms": 2639.3
+    }
+  ],
+  "values": [
+    0.047619,
+    0.047619,
+    0.047619,
+    0.047619,
+    0.047619,
+    0.047619,
+    0.047619,
+    0.047619,
+    0.047619,
+    0.047619
+  ],
+  "threshold": 0.5,
+  "direction": "less_than",
+  "has_internal_control": true,
+  "delivery_pcts": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "min_delivery_pct": 95.0
+}
