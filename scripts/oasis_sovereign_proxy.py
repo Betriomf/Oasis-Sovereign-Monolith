@@ -83,7 +83,7 @@ class OasisSovereignHandler(BaseHTTPRequestHandler):
             if hits:
                 ctx = "\n".join(f"- [{h['fuente']}]: {h['contenido']}" for h in hits)
                 memory_block = (
-                    "Contexto verificado de Oasis Vault (reglas: "threshold" es el umbral de decisión del test OVRP, NO la temperatura; cita exactamente el modelo ganador y la fuente entre paréntesis):\n"
+                    "Contexto verificado de Oasis Vault (úsalo si es relevante y cita la fuente entre paréntesis):\n"
                     f"{ctx}\n\n"
                 )
                 if self.path == "/api/generate":

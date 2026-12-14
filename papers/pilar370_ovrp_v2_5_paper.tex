@@ -14,13 +14,13 @@
 \maketitle
 
 \begin{abstract}
-Small Language Models (SLMs, $\le 1.5\text{B}$ parameters) deployed on consumer edge hardware (8\,GB RAM) frequently fail when emitting structured JSON payloads due to conversational preambles or Markdown code-fence wrapping. Using the Open Verification Reproducibility Protocol (\textbf{OVRP v2.1}), we pre-registered, Bitcoin-timestamped via OpenTimestamps (\texttt{.ots}), and executed a complete $2 \times 2$ factorial ablation ($N = 120$ inference runs across 10 seeds) on \texttt{aether:1.5b} contrasting \textbf{JSON grammar enforcement} (\texttt{format="json"}) against \textbf{sub-stochastic sampling temperature} ($T = 0.236 \approx \varphi^{-3}$ vs.\ $T = 0.70$). Grammar enforcement drives syntactic validity from $0\%$ to $100\%$ (\texttt{CONFIRMADO}, error ratio $0.009901$, 95\% bootstrap CI $[0.009901, 0.009901]$), whereas temperature reduction alone without grammar constraints yields $0\%$ valid JSON (\texttt{REFUTADO}, CI $[1.0, 1.0]$). We integrate these results into a zero-dependency local proxy (\texttt{127.0.0.1:11435}) combining deterministic regex defense (\textit{Shannon-Guard}), 432-chunk local RAG retrieval, and post-generation numeric verification.
+Small Language Models (SLMs, $\le 1.5\text{B}$ parameters) deployed on consumer edge hardware (8\,GB RAM) frequently fail when emitting structured JSON payloads due to conversational preambles or Markdown code-fence wrapping. Using the Open Verification Reproducibility Protocol (\textbf{OVRP v2.1}), we pre-registered, Bitcoin-timestamped via OpenTimestamps (\texttt{.ots}), and executed a complete $2 \times 2$ factorial ablation ($N = 120$ inference runs across 10 seeds) on \texttt{aether:1.5b} contrasting \textbf{JSON grammar enforcement} (\texttt{format="json"}) against \textbf{sub-stochastic sampling temperature} ($T = 0.236 \approx \varphi^{-3}$ vs.\ $T = 0.70$). Grammar enforcement drives syntactic validity from $0\%$ to $100\%$ (\texttt{CONFIRMADO}, error ratio $0.009901$, 95\% bootstrap CI $[0.009901, 0.009901]$), whereas temperature reduction alone without grammar constraints yields $0\%$ valid JSON (\texttt{REFUTADO}, CI $[1.0, 1.0]$). We further evaluate 6 local models on a 20-invoice Spanish fiscal extraction benchmark and integrate these findings into a zero-dependency local proxy (\texttt{127.0.0.1:11435}) combining deterministic regex defense (\textit{Shannon-Guard}), 434-chunk local RAG retrieval, and dual arithmetic/ground-truth verification.
 \end{abstract}
 
 \section{Introduction and Pre-Registered Methodology (OVRP v2.1)}
 Evaluating inference stability on resource-constrained local nodes requires separating syntactic constraints from stochastic decoding parameters. Under OVRP v2.1, every experimental arm followed three falsifiable steps prior to execution:
 \begin{enumerate}
-    \item \textbf{Git Pre-Registration:} Hypotheses, success thresholds ($< 0.50$), and delivery gates ($\ge 95.0\%$) were committed (\texttt{234e24a}, \texttt{3567b13}, \texttt{48c2e89}) prior to model execution.
+    \item \textbf{Git Pre-Registration:} Hypotheses, success thresholds ($< 0.50$), and delivery gates ($\ge 95.0\%$) were committed (\texttt{234e24a}, \texttt{3567b13}, \texttt{48c2e89}, \texttt{d2db343}) prior to model execution.
     \item \textbf{OpenTimestamps Anchoring:} Pre-registration files were stamped onto Bitcoin calendar servers (\texttt{.ots}).
     \item \textbf{Deterministic Auditing:} Outputs were verified via \texttt{ovrp-audit v0.2.1} (\url{https://pypi.org/project/ovrp-audit/}) using 1,000-resample bootstrap 95\% confidence intervals.
 \end{enumerate}
@@ -45,14 +45,36 @@ Free Output (no \texttt{json} in either) & 30/30 err & 30/30 err & 1.000000 & $[
 
 In all 60 runs without \texttt{format="json"}, $100\%$ of failures were caused by Markdown code-fence wrapping (\texttt{json\_invalido}) rather than timeouts or semantic key errors.
 
+\section{Applied Benchmark: 6-Model Spanish Invoice Extraction}
+Table~\ref{tab:facturas} reports exact field extraction accuracy (\texttt{base\_imponible}, \texttt{iva\_eur}, \texttt{total\_eur}) across 20 synthetic Spanish invoices with 21\%, 10\%, and 4\% VAT rates and European decimal commas (\texttt{format="json"}, $T=0.236$).
+
+\begin{table}[h]
+\centering
+\caption{Spanish invoice field extraction benchmark across 6 local Ollama models ($N=20$ invoices).}
+\label{tab:facturas}
+\begin{tabular}{clccccc}
+\toprule
+\textbf{Rank} & \textbf{Local Model} & \textbf{Exact} & \textbf{Accuracy} & \textbf{Base/VAT/Tot Err} & \textbf{Latency (ms)} \\
+\midrule
+1 & \texttt{oasis-crm:1.5b} & 20/20 & \textbf{100.0\%} & 0 / 0 / 0 & 3525.9 \\
+2 & \texttt{aether:1.5b} & 19/20 & \textbf{95.0\%} & 1 / 1 / 1 & 3341.1 \\
+3 & \texttt{oasis-sovereign:1.5b} & 19/20 & \textbf{95.0\%} & 0 / 1 / 1 & 3703.2 \\
+4 & \texttt{aether:fast} & 17/20 & \textbf{85.0\%} & 0 / 3 / 3 & 4241.1 \\
+5 & \texttt{oasis-flash:0.5b} & 16/20 & \textbf{80.0\%} & 0 / 4 / 2 & 4444.0 \\
+6 & \texttt{Qwen2.5-0.5B-Instruct} & 0/20 & \textbf{0.0\%} & 20 / 10 / 20 & 2639.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Partitioning the 20 invoices into 10 disjoint blocks of 2 invoices comparing \texttt{oasis-crm:1.5b} against \texttt{oasis-flash:0.5b} concentrates the 4 baseline errors within 3 blocks while 7 blocks tie at zero error (\texttt{ratio = 1.0}). Under OVRP v2.1, uniform block-level error reduction below $0.50$ is therefore \texttt{REFUTADO} (95\% bootstrap CI $[0.3137, 0.9020]$, delivery gate $100.0\%$). Production extraction enforces two independent checks: internal arithmetic consistency ($|\text{Base} + \text{VAT} - \text{Total}| \le 0.01$) and exact source-value match.
+
 \section{Edge RAG Proxy and Deterministic Guardrails}
 To operationalize these findings across all local models on 8\,GB hardware, we deployed \texttt{oasis\_sovereign\_proxy.py} on \texttt{127.0.0.1:11435}:
 \begin{itemize}
     \item \textbf{Shannon-Guard Pre-Filter:} Blocks path-traversal and prompt-injection payloads via compiled regex in $< 0.05$\,ms (HTTP 403) before inference, preventing credential hallucination.
-    \item \textbf{Lexical Knowledge Index:} Serves 432 indexed fragments (234\,KB) from verified vault verdicts and repository documentation without vector-database RAM overhead.
-    \item \textbf{Post-Generation Schema Gate:} Validates extracted numeric fields against source notes prior to CSV persistence.
+    \item \textbf{Lexical Knowledge Index:} Serves 434 indexed fragments (236\,KB) from verified vault verdicts and repository documentation without vector-database RAM overhead.
 \end{itemize}
 
 \section{Data Availability}
-All pre-registrations, OpenTimestamps receipts, raw JSON metrics, and SHA-256 manifests are archived on Zenodo (\url{https://doi.org/10.5281/zenodo.25185651} and \url{https://doi.org/10.5281/zenodo.25070889}).
+All pre-registrations, OpenTimestamps receipts, raw JSON metrics, invoice-by-invoice tables, and SHA-256 manifests are archived on GitHub and Zenodo (\url{https://doi.org/10.5281/zenodo.25185651} and \url{https://doi.org/10.5281/zenodo.25070889}).
 \end{document}

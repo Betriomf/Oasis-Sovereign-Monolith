@@ -13,8 +13,8 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Verdict** | `CONFIRMADO` |
-| **Reason** | `ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL` |
-| **Bootstrap 95% CI** | `[0.047619, 0.047619]` |
+| **Verdict** | `REFUTADO` |
+| **Reason** | `ALL_SEEDS_FAILED_THRESHOLD` |
+| **Bootstrap 95% CI** | `[0.313726, 0.901961]` |
 | **Delivery Gate** | `100.0%` (min `95.0%)` |
 | **Auditor Version** | `2.2.1` |
