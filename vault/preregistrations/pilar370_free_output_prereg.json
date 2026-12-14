@@ -1,0 +1,8 @@
+{
+  "experiment_id": "PILAR_370_FREE_OUTPUT_T0236_VS_T070",
+  "hypothesis": "Sin format='json', fijar T = 0.236 (~1/phi^3) en aether:1.5b reduce la tasa de error total frente a T = 0.70 (cociente < 0.50 con entrega >= 95%), desglosando sin_respuesta, json_invalido y json_valido_datos_incorrectos.",
+  "threshold": 0.50,
+  "direction": "less_than",
+  "min_delivery_pct": 95.0,
+  "seeds": 10
+}
