@@ -1,0 +1,18 @@
+{
+  "verdict": "REFUTADO",
+  "reason": "ALL_SEEDS_FAILED_THRESHOLD",
+  "n_runs": 10,
+  "range_min": 1.0,
+  "range_max": 1.0,
+  "bootstrap_ci95": [
+    1.0,
+    1.0
+  ],
+  "threshold": 0.5,
+  "gate_delivery": {
+    "min_required_pct": 95.0,
+    "min_observed_pct": 100.0,
+    "passed": true
+  },
+  "auditor_version": "2.2.1"
+}
