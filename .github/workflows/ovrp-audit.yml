@@ -14,8 +14,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --upgrade "ovrp-audit>=0.2.1"
-      - name: Run OVRP v2.1 Markdown Summary
+      - name: Render OVRP v2.1 Audit Suite Summary
         run: |
-          ovrp-audit verify vault/pilar370_json_grammar_result.json \
-            --prereg vault/preregistrations/pilar370_json_grammar_prereg.json \
-            --markdown >> "$GITHUB_STEP_SUMMARY"
+          {
+            ovrp-audit verify vault/pilar370_json_grammar_result.json \
+              --prereg vault/preregistrations/pilar370_json_grammar_prereg.json \
+              --markdown
+            echo ""
+            ovrp-audit verify vault/pilar370_ablation_result.json \
+              --prereg vault/preregistrations/pilar370_ablation_prereg.json \
+              --markdown
+            echo ""
+            ovrp-audit verify vault/exp_v2_5_phi_vs_fixed_result.json \
+              --markdown
+          } >> "$GITHUB_STEP_SUMMARY"
