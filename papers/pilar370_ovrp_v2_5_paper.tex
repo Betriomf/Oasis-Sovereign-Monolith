@@ -1,0 +1,58 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage[margin=2.5cm]{geometry}
+
+\title{\textbf{Separating Structural Grammar Constraints from Sampling Temperature in Sub-2B Local Language Models: A Pre-Registered, Bitcoin-Timestamped Ablation Study (OVRP v2.1)}}
+\author{Mariano Panzano Caball\'e \\ \small Oasis Sovereign Node, Barcelona, Spain \\ \small \url{https://github.com/Betriomf/Oasis-Sovereign-Monolith}}
+\date{December 14, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Small Language Models (SLMs, $\le 1.5\text{B}$ parameters) deployed on consumer edge hardware (8\,GB RAM) frequently fail when emitting structured JSON payloads due to conversational preambles or Markdown code-fence wrapping. Using the Open Verification Reproducibility Protocol (\textbf{OVRP v2.1}), we pre-registered, Bitcoin-timestamped via OpenTimestamps (\texttt{.ots}), and executed a complete $2 \times 2$ factorial ablation ($N = 120$ inference runs across 10 seeds) on \texttt{aether:1.5b} contrasting \textbf{JSON grammar enforcement} (\texttt{format="json"}) against \textbf{sub-stochastic sampling temperature} ($T = 0.236 \approx \varphi^{-3}$ vs.\ $T = 0.70$). Grammar enforcement drives syntactic validity from $0\%$ to $100\%$ (\texttt{CONFIRMADO}, error ratio $0.009901$, 95\% bootstrap CI $[0.009901, 0.009901]$), whereas temperature reduction alone without grammar constraints yields $0\%$ valid JSON (\texttt{REFUTADO}, CI $[1.0, 1.0]$). We integrate these results into a zero-dependency local proxy (\texttt{127.0.0.1:11435}) combining deterministic regex defense (\textit{Shannon-Guard}), 432-chunk local RAG retrieval, and post-generation numeric verification.
+\end{abstract}
+
+\section{Introduction and Pre-Registered Methodology (OVRP v2.1)}
+Evaluating inference stability on resource-constrained local nodes requires separating syntactic constraints from stochastic decoding parameters. Under OVRP v2.1, every experimental arm followed three falsifiable steps prior to execution:
+\begin{enumerate}
+    \item \textbf{Git Pre-Registration:} Hypotheses, success thresholds ($< 0.50$), and delivery gates ($\ge 95.0\%$) were committed (\texttt{234e24a}, \texttt{3567b13}, \texttt{48c2e89}) prior to model execution.
+    \item \textbf{OpenTimestamps Anchoring:} Pre-registration files were stamped onto Bitcoin calendar servers (\texttt{.ots}).
+    \item \textbf{Deterministic Auditing:} Outputs were verified via \texttt{ovrp-audit v0.2.1} (\url{https://pypi.org/project/ovrp-audit/}) using 1,000-resample bootstrap 95\% confidence intervals.
+\end{enumerate}
+
+\section{Complete $2 \times 2$ Factorial Results}
+Table~\ref{tab:pilar370} summarizes all 120 inference runs on \texttt{aether:1.5b} (\texttt{num\_predict=40..45}).
+
+\begin{table}[h]
+\centering
+\caption{OVRP v2.1 $2 \times 2$ ablation results on \texttt{aether:1.5b} across 10 seeds (30 runs per arm).}
+\label{tab:pilar370}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Experimental Arm} & \textbf{Control ($T=0.70$)} & \textbf{Treat ($T=0.236$)} & \textbf{Error Ratio} & \textbf{95\% CI} & \textbf{Verdict} \\
+\midrule
+Combined (\texttt{json} + $0.236$ vs.\ Free $0.70$) & 30/30 err & 0/30 err & 0.009901 & $[0.0099, 0.0099]$ & \textbf{CONFIRMADO} \\
+Grammar Ablation (\texttt{json} in both) & 0/30 err & 0/30 err & 1.000000 & $[1.00, 1.00]$ & \textbf{REFUTADO} \\
+Free Output (no \texttt{json} in either) & 30/30 err & 30/30 err & 1.000000 & $[1.00, 1.00]$ & \textbf{REFUTADO} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In all 60 runs without \texttt{format="json"}, $100\%$ of failures were caused by Markdown code-fence wrapping (\texttt{json\_invalido}) rather than timeouts or semantic key errors.
+
+\section{Edge RAG Proxy and Deterministic Guardrails}
+To operationalize these findings across all local models on 8\,GB hardware, we deployed \texttt{oasis\_sovereign\_proxy.py} on \texttt{127.0.0.1:11435}:
+\begin{itemize}
+    \item \textbf{Shannon-Guard Pre-Filter:} Blocks path-traversal and prompt-injection payloads via compiled regex in $< 0.05$\,ms (HTTP 403) before inference, preventing credential hallucination.
+    \item \textbf{Lexical Knowledge Index:} Serves 432 indexed fragments (234\,KB) from verified vault verdicts and repository documentation without vector-database RAM overhead.
+    \item \textbf{Post-Generation Schema Gate:} Validates extracted numeric fields against source notes prior to CSV persistence.
+\end{itemize}
+
+\section{Data Availability}
+All pre-registrations, OpenTimestamps receipts, raw JSON metrics, and SHA-256 manifests are archived on Zenodo (\url{https://doi.org/10.5281/zenodo.25185651} and \url{https://doi.org/10.5281/zenodo.25070889}).
+\end{document}
