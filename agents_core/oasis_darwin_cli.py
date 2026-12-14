@@ -11,7 +11,7 @@ HW_ID = "OASIS-HW-MAC-018465EDE8"
 
 def banner():
     print("=" * 70)
-    print("�p  OASIS SOVEREIGN OS [v15.1.0-ConsolidatedMaster]")
+    print("p  OASIS SOVEREIGN OS [v15.1.0-ConsolidatedMaster]")
     print(f"🔑 {HW_ID} (MASTER ROOT ACTIVO)")
     print("🛡 Caps: 0x8800 (Coulomb Inverso & Stefan-Boltzmann)")
     print("🌐 MALLA: 9 NODOS ACTIVOS | 💎 Saldo: 62.75 $SPN")
