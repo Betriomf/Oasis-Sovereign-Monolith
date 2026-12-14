@@ -65,16 +65,16 @@
     }
   ],
   "values": [
-    0.047619,
-    0.047619,
-    0.047619,
-    0.047619,
-    0.047619,
-    0.047619,
-    0.047619,
-    0.047619,
-    0.047619,
-    0.047619
+    1.0,
+    0.019608,
+    1.0,
+    1.0,
+    0.019608,
+    0.019608,
+    0.019608,
+    1.0,
+    1.0,
+    1.0
   ],
   "threshold": 0.5,
   "direction": "less_than",
@@ -91,5 +91,7 @@
     100.0,
     100.0
   ],
-  "min_delivery_pct": 95.0
+  "min_delivery_pct": 95.0,
+  "block_design": "10_disjoint_blocks_of_2_invoices",
+  "detail_file": "vault/facturas_es_20_detalle.json"
 }

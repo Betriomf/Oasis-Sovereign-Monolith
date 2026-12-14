@@ -138,6 +138,12 @@
     "contenido": "{\"preregistration_id\": \"PREREG-EXTREME-CHAOS-CONTENTION-OVRP-V2.1-2026-12-07\", \"preregistration_sha256\": \"ed0d6749219e4636574a710c573ef77dad838dee1e0e436e7ec277a398e99e91\", \"engine_version\": \"2.1.0\", \"engine_sha256\": \"6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb\", \"overall_verdict\": \"NO CONCLUYENTE\", \"chronology_audit\": {\"chronological_ok\": true, \"commit_count_for_prereg\": 1, \"has_ots_receipt\": true, \"commits\": [{\"hash\": \"8e48b07d906109f0fdb5b01501e40a13e5d12dc5\", \"unix_ts\": 1796671034, \"subject\": \"prereg(extreme-chaos-v2.1): OTS-stamped pre-registration for 72-agent extrem"
   },
   {
+    "id": "facturas_es_20_detalle",
+    "fuente": "vault/facturas_es_20_detalle.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "[{\"factura\": \"FAC-2026-001\", \"truth\": {\"base\": 100.0, \"iva\": 21.0, \"total\": 121.0}, \"oasis_crm_1_5b\": {\"delivered\": true, \"coincide\": true, \"cuadra\": true, \"extracted\": {\"base\": 100.0, \"iva\": 21.0, \"total\": 121.0}, \"truth\": {\"base\": 100.0, \"iva\": 21.0, \"total\": 121.0}}, \"oasis_flash_0_5b\": {\"delivered\": true, \"coincide\": true, \"cuadra\": true, \"extracted\": {\"base\": 100.0, \"iva\": 21.0, \"total\": 121.0}, \"truth\": {\"base\": 100.0, \"iva\": 21.0, \"total\": 121.0}}}, {\"factura\": \"FAC-2026-002\", \"truth\": {\"base\": 250.5, \"iva\": 52.6, \"total\": 303.1}, \"oasis_crm_1_5b\": {\"delivered\": true, \"coincide\": true, "
+  },
+  {
     "id": "facturas_es_6models_result",
     "fuente": "vault/facturas_es_6models_result.json",
     "categoria": "experimento_ovrp",
@@ -2473,9 +2479,9 @@
   },
   {
     "id": "gh_meta_cyclotruc_gitingest",
-    "fuente": "github:cyclotruc/gitingest (★ 16334)",
+    "fuente": "github:cyclotruc/gitingest (★ 16336)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio cyclotruc/gitingest (16334 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
+    "contenido": "Repositorio cyclotruc/gitingest (16336 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
   },
   {
     "id": "gh_doc_cyclotruc_gitingest_0",
@@ -2515,9 +2521,9 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 29905)",
+    "fuente": "github:yamadashy/repomix (★ 29906)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (29905 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (29906 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
@@ -2557,9 +2563,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190228)",
+    "fuente": "github:ollama/ollama (★ 190234)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190228 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190234 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",

@@ -1,0 +1,762 @@
+[
+  {
+    "factura": "FAC-2026-001",
+    "truth": {
+      "base": 100.0,
+      "iva": 21.0,
+      "total": 121.0
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 100.0,
+        "iva": 21.0,
+        "total": 121.0
+      },
+      "truth": {
+        "base": 100.0,
+        "iva": 21.0,
+        "total": 121.0
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 100.0,
+        "iva": 21.0,
+        "total": 121.0
+      },
+      "truth": {
+        "base": 100.0,
+        "iva": 21.0,
+        "total": 121.0
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-002",
+    "truth": {
+      "base": 250.5,
+      "iva": 52.6,
+      "total": 303.1
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 250.5,
+        "iva": 52.6,
+        "total": 303.1
+      },
+      "truth": {
+        "base": 250.5,
+        "iva": 52.6,
+        "total": 303.1
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 250.5,
+        "iva": 52.6,
+        "total": 303.1
+      },
+      "truth": {
+        "base": 250.5,
+        "iva": 52.6,
+        "total": 303.1
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-003",
+    "truth": {
+      "base": 80.0,
+      "iva": 8.0,
+      "total": 88.0
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 80.0,
+        "iva": 8.0,
+        "total": 88.0
+      },
+      "truth": {
+        "base": 80.0,
+        "iva": 8.0,
+        "total": 88.0
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 80.0,
+        "iva": 8.0,
+        "total": 88.0
+      },
+      "truth": {
+        "base": 80.0,
+        "iva": 8.0,
+        "total": 88.0
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-004",
+    "truth": {
+      "base": 45.0,
+      "iva": 1.8,
+      "total": 46.8
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 45.0,
+        "iva": 1.8,
+        "total": 46.8
+      },
+      "truth": {
+        "base": 45.0,
+        "iva": 1.8,
+        "total": 46.8
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": false,
+      "cuadra": false,
+      "extracted": {
+        "base": 45.0,
+        "iva": 72.0,
+        "total": 46.8
+      },
+      "truth": {
+        "base": 45.0,
+        "iva": 1.8,
+        "total": 46.8
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-005",
+    "truth": {
+      "base": 1200.0,
+      "iva": 252.0,
+      "total": 1452.0
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 1200.0,
+        "iva": 252.0,
+        "total": 1452.0
+      },
+      "truth": {
+        "base": 1200.0,
+        "iva": 252.0,
+        "total": 1452.0
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 1200.0,
+        "iva": 252.0,
+        "total": 1452.0
+      },
+      "truth": {
+        "base": 1200.0,
+        "iva": 252.0,
+        "total": 1452.0
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-006",
+    "truth": {
+      "base": 340.2,
+      "iva": 34.02,
+      "total": 374.22
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 340.2,
+        "iva": 34.02,
+        "total": 374.22
+      },
+      "truth": {
+        "base": 340.2,
+        "iva": 34.02,
+        "total": 374.22
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 340.2,
+        "iva": 34.02,
+        "total": 374.22
+      },
+      "truth": {
+        "base": 340.2,
+        "iva": 34.02,
+        "total": 374.22
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-007",
+    "truth": {
+      "base": 15.5,
+      "iva": 0.62,
+      "total": 16.12
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 15.5,
+        "iva": 0.62,
+        "total": 16.12
+      },
+      "truth": {
+        "base": 15.5,
+        "iva": 0.62,
+        "total": 16.12
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 15.5,
+        "iva": 0.62,
+        "total": 16.12
+      },
+      "truth": {
+        "base": 15.5,
+        "iva": 0.62,
+        "total": 16.12
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-008",
+    "truth": {
+      "base": 620.0,
+      "iva": 130.2,
+      "total": 750.2
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 620.0,
+        "iva": 130.2,
+        "total": 750.2
+      },
+      "truth": {
+        "base": 620.0,
+        "iva": 130.2,
+        "total": 750.2
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 620.0,
+        "iva": 130.2,
+        "total": 750.2
+      },
+      "truth": {
+        "base": 620.0,
+        "iva": 130.2,
+        "total": 750.2
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-009",
+    "truth": {
+      "base": 95.0,
+      "iva": 9.5,
+      "total": 104.5
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 95.0,
+        "iva": 9.5,
+        "total": 104.5
+      },
+      "truth": {
+        "base": 95.0,
+        "iva": 9.5,
+        "total": 104.5
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 95.0,
+        "iva": 9.5,
+        "total": 104.5
+      },
+      "truth": {
+        "base": 95.0,
+        "iva": 9.5,
+        "total": 104.5
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-010",
+    "truth": {
+      "base": 500.0,
+      "iva": 105.0,
+      "total": 605.0
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 500.0,
+        "iva": 105.0,
+        "total": 605.0
+      },
+      "truth": {
+        "base": 500.0,
+        "iva": 105.0,
+        "total": 605.0
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": false,
+      "cuadra": true,
+      "extracted": {
+        "base": 500000.0,
+        "iva": 105000.0,
+        "total": 605000.0
+      },
+      "truth": {
+        "base": 500.0,
+        "iva": 105.0,
+        "total": 605.0
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-011",
+    "truth": {
+      "base": 180.0,
+      "iva": 37.8,
+      "total": 217.8
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 180.0,
+        "iva": 37.8,
+        "total": 217.8
+      },
+      "truth": {
+        "base": 180.0,
+        "iva": 37.8,
+        "total": 217.8
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": false,
+      "cuadra": false,
+      "extracted": {
+        "base": 180.0,
+        "iva": 56.4,
+        "total": 217.8
+      },
+      "truth": {
+        "base": 180.0,
+        "iva": 37.8,
+        "total": 217.8
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-012",
+    "truth": {
+      "base": 72.4,
+      "iva": 7.24,
+      "total": 79.64
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 72.4,
+        "iva": 7.24,
+        "total": 79.64
+      },
+      "truth": {
+        "base": 72.4,
+        "iva": 7.24,
+        "total": 79.64
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 72.4,
+        "iva": 7.24,
+        "total": 79.64
+      },
+      "truth": {
+        "base": 72.4,
+        "iva": 7.24,
+        "total": 79.64
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-013",
+    "truth": {
+      "base": 30.0,
+      "iva": 1.2,
+      "total": 31.2
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 30.0,
+        "iva": 1.2,
+        "total": 31.2
+      },
+      "truth": {
+        "base": 30.0,
+        "iva": 1.2,
+        "total": 31.2
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 30.0,
+        "iva": 1.2,
+        "total": 31.2
+      },
+      "truth": {
+        "base": 30.0,
+        "iva": 1.2,
+        "total": 31.2
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-014",
+    "truth": {
+      "base": 890.0,
+      "iva": 186.9,
+      "total": 1076.9
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 890.0,
+        "iva": 186.9,
+        "total": 1076.9
+      },
+      "truth": {
+        "base": 890.0,
+        "iva": 186.9,
+        "total": 1076.9
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": false,
+      "cuadra": true,
+      "extracted": {
+        "base": 890.0,
+        "iva": 186.0,
+        "total": 1076.0
+      },
+      "truth": {
+        "base": 890.0,
+        "iva": 186.9,
+        "total": 1076.9
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-015",
+    "truth": {
+      "base": 410.0,
+      "iva": 41.0,
+      "total": 451.0
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 410.0,
+        "iva": 41.0,
+        "total": 451.0
+      },
+      "truth": {
+        "base": 410.0,
+        "iva": 41.0,
+        "total": 451.0
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 410.0,
+        "iva": 41.0,
+        "total": 451.0
+      },
+      "truth": {
+        "base": 410.0,
+        "iva": 41.0,
+        "total": 451.0
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-016",
+    "truth": {
+      "base": 125.0,
+      "iva": 26.25,
+      "total": 151.25
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 125.0,
+        "iva": 26.25,
+        "total": 151.25
+      },
+      "truth": {
+        "base": 125.0,
+        "iva": 26.25,
+        "total": 151.25
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 125.0,
+        "iva": 26.25,
+        "total": 151.25
+      },
+      "truth": {
+        "base": 125.0,
+        "iva": 26.25,
+        "total": 151.25
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-017",
+    "truth": {
+      "base": 60.0,
+      "iva": 2.4,
+      "total": 62.4
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 60.0,
+        "iva": 2.4,
+        "total": 62.4
+      },
+      "truth": {
+        "base": 60.0,
+        "iva": 2.4,
+        "total": 62.4
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 60.0,
+        "iva": 2.4,
+        "total": 62.4
+      },
+      "truth": {
+        "base": 60.0,
+        "iva": 2.4,
+        "total": 62.4
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-018",
+    "truth": {
+      "base": 315.5,
+      "iva": 66.25,
+      "total": 381.75
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 315.5,
+        "iva": 66.25,
+        "total": 381.75
+      },
+      "truth": {
+        "base": 315.5,
+        "iva": 66.25,
+        "total": 381.75
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 315.5,
+        "iva": 66.25,
+        "total": 381.75
+      },
+      "truth": {
+        "base": 315.5,
+        "iva": 66.25,
+        "total": 381.75
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-019",
+    "truth": {
+      "base": 220.0,
+      "iva": 22.0,
+      "total": 242.0
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 220.0,
+        "iva": 22.0,
+        "total": 242.0
+      },
+      "truth": {
+        "base": 220.0,
+        "iva": 22.0,
+        "total": 242.0
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 220.0,
+        "iva": 22.0,
+        "total": 242.0
+      },
+      "truth": {
+        "base": 220.0,
+        "iva": 22.0,
+        "total": 242.0
+      }
+    }
+  },
+  {
+    "factura": "FAC-2026-020",
+    "truth": {
+      "base": 999.0,
+      "iva": 209.79,
+      "total": 1208.79
+    },
+    "oasis_crm_1_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 999.0,
+        "iva": 209.79,
+        "total": 1208.79
+      },
+      "truth": {
+        "base": 999.0,
+        "iva": 209.79,
+        "total": 1208.79
+      }
+    },
+    "oasis_flash_0_5b": {
+      "delivered": true,
+      "coincide": true,
+      "cuadra": true,
+      "extracted": {
+        "base": 999.0,
+        "iva": 209.79,
+        "total": 1208.79
+      },
+      "truth": {
+        "base": 999.0,
+        "iva": 209.79,
+        "total": 1208.79
+      }
+    }
+  }
+]
