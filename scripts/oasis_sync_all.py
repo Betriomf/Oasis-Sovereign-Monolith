@@ -42,6 +42,7 @@ def fetch_github_repo(repo: str):
 def sync_all(extra_repos=None):
     # 1. Reconstruir índice base local (vault + pilares .md)
     subprocess.run([sys.executable, "scripts/oasis_knowledge_sync.py", "sync"], check=True)
+    prev_gh = [d for d in (json.loads(INDEX_PATH.read_text(encoding="utf-8")) if INDEX_PATH.exists() else []) if d.get("categoria") == "github_top_repo"]
     docs = json.loads(INDEX_PATH.read_text(encoding="utf-8")) if INDEX_PATH.exists() else []
 
     # 2. Scraping de repositorios de GitHub
@@ -51,7 +52,7 @@ def sync_all(extra_repos=None):
         print(f"🔎 Scrapeando GitHub: {repo}...")
         gh_chunks.extend(fetch_github_repo(repo))
 
-    docs.extend(gh_chunks)
+    docs.extend(gh_chunks if gh_chunks else prev_gh)
     INDEX_PATH.write_text(json.dumps(docs, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"✅ Memoria unificada lista: {len(docs)} fragmentos totales ({len(gh_chunks)} de GitHub) en {INDEX_PATH}")
 
