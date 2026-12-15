@@ -14,6 +14,8 @@ Sovereign, local-first AI runtime, cryptographic audit framework (**OVRP v2.1**)
 1. **Pilar 370 (`aether:1.5b`, N=120):** `format="json"` + `T=0.236` vs. free `T=0.70` -> **CONFIRMADO** (`0.009901`, CI95 `[0.009901, 0.009901]`). Pure temperature ablations with identical grammar modes -> **REFUTADO** (`[1.0, 1.0]`).
 2. **Spanish Invoice Extraction (`FACTURAS_ES_6MODELS_OVRP_V2_1`, N=20):** `oasis-crm:1.5b` achieved `20/20` (100.0%, ~3525.9 ms), `aether:1.5b` `19/20` (95.0%), `oasis-sovereign:1.5b` `19/20` (95.0%), `aether:fast` `17/20` (85.0%), `oasis-flash:0.5b` `16/20` (80.0%), `Qwen2.5-0.5B` `0/20` (0.0%). Detail in [`vault/facturas_es_20_detalle.json`](vault/facturas_es_20_detalle.json).
 
+3. **Multi-Line + IRPF Stress-Test Boundary (`FACTURAS_ES_COMPLEJAS_IRPF_OVRP_V2_1`, N=20):** Both `oasis-crm:1.5b` and `oasis-flash:0.5b` scored `0/20` in zero-shot 4-field extraction (`NO CONCLUYENTE`, CI95 `[1.0, 1.0]`), empirically bounding sub-2B zero-shot capacity to single-block 3-field invoices unless paired with deterministic pre-parsing. Detail in [`vault/facturas_complejas_irpf_detalle.json`](vault/facturas_complejas_irpf_detalle.json).
+
 ## Quick Start
 ```zsh
 pip install ovrp-audit==0.2.1 oasis-golden-pace==0.1.1

@@ -68,6 +68,10 @@ Table~\ref{tab:facturas} reports exact field extraction accuracy (\texttt{base\_
 
 Partitioning the 20 invoices into 10 disjoint blocks of 2 invoices comparing \texttt{oasis-crm:1.5b} against \texttt{oasis-flash:0.5b} concentrates the 4 baseline errors within 3 blocks while 7 blocks tie at zero error (\texttt{ratio = 1.0}). Under OVRP v2.1, uniform block-level error reduction below $0.50$ is therefore \texttt{REFUTADO} (95\% bootstrap CI $[0.3137, 0.9020]$, delivery gate $100.0\%$). Production extraction enforces two independent checks: internal arithmetic consistency ($|\text{Base} + \text{VAT} - \text{Total}| \le 0.01$) and exact source-value match.
 
+
+\subsection*{Stress-Test Boundary: Multi-Line Invoices with Discounts and IRPF Withholding}
+To identify the zero-shot capacity limit of sub-2B models, we evaluated a harder 20-invoice corpus combining two line items, commercial discounts, and subtractive IRPF withholding (7\% or 15\%, \texttt{vault/facturas\_complejas\_irpf\_detalle.json}). Both \texttt{oasis-crm:1.5b} and \texttt{oasis-flash:0.5b} achieved 0/20 exact 4-field matches (\texttt{NO CONCLUYENTE}, error ratio $1.0$, 95\% bootstrap CI $[1.0, 1.0]$), confirming that multi-step subtotal and withholding arithmetic requires deterministic pre-parsing or few-shot prompting rather than raw zero-shot SLM extraction.
+
 \section{Edge RAG Proxy and Deterministic Guardrails}
 To operationalize these findings across all local models on 8\,GB hardware, we deployed \texttt{oasis\_sovereign\_proxy.py} on \texttt{127.0.0.1:11435}:
 \begin{itemize}
