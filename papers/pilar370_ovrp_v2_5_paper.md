@@ -62,6 +62,18 @@ When partitioning the 20 invoices into **10 disjoint blocks of 2 invoices** comp
 ### Stress-Test Boundary: Multi-Line Invoices with Discounts & IRPF Withholding (`FACTURAS_ES_COMPLEJAS_IRPF_OVRP_V2_1`)
 To establish the upper capacity boundary of sub-2B models in zero-shot mode, we pre-registered and executed a harder 20-invoice corpus combining two line items, percentage discounts, and IRPF withholding (`7%`/`15%`, `vault/facturas_complejas_irpf_detalle.json`). Both `oasis-crm:1.5b` and `oasis-flash:0.5b` scored **0/20** exact 4-field matches (`NO CONCLUYENTE`, error ratio `1.0`, 95% bootstrap CI `[1.0, 1.0]`), showing that intermediate line subtotals and subtractive IRPF withholdings exceed zero-shot `1.5B` attention routing without deterministic line-item pre-parsing or few-shot scaffolding.
 
+
+#### Resolution via Deterministic Line Pre-Parsing + 1-Shot Scaffolding (`FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1`)
+Re-evaluating the same 20 multi-line IRPF invoices across 10 disjoint blocks (`oasis-crm:1.5b`, `format="json"`, $T=0.236$, `num_thread=4`, `repeat_penalty=1.1`, `vault/facturas_irpf_ablation_detalle.json`):
+
+| Extraction Strategy | Exact 4-Field Match | Fiscal Balance (`Base+VAT-IRPF=Total`) | Mean Latency |
+| :--- | :---: | :---: | :---: |
+| Zero-Shot (full multi-line text) | `0/20` (0.0%) | — | — |
+| 1-Shot Prompting (full multi-line text) | `17/20` (85.0%) | `17/20` | `4388.5 ms` |
+| **Deterministic Pre-Parse + 1-Shot** | **`20/20` (100.0%)** | **`20/20`** | **`3470.5 ms`** |
+
+Under OVRP v2.1, combining deterministic pre-parsing with 1-shot prompting achieves **`CONFIRMADO`** across all 10 disjoint blocks (95% bootstrap CI `[0.009901, 0.009901]`).
+
 ## 4. Edge RAG Proxy & Deterministic Guardrails
 
 To operationalize these findings across all local models on 8 GB hardware, we deployed a zero-dependency local HTTP proxy (`scripts/oasis_sovereign_proxy.py`, port `11435`):

@@ -16,6 +16,8 @@ Sovereign, local-first AI runtime, cryptographic audit framework (**OVRP v2.1**)
 
 3. **Multi-Line + IRPF Stress-Test Boundary (`FACTURAS_ES_COMPLEJAS_IRPF_OVRP_V2_1`, N=20):** Both `oasis-crm:1.5b` and `oasis-flash:0.5b` scored `0/20` in zero-shot 4-field extraction (`NO CONCLUYENTE`, CI95 `[1.0, 1.0]`), empirically bounding sub-2B zero-shot capacity to single-block 3-field invoices unless paired with deterministic pre-parsing. Detail in [`vault/facturas_complejas_irpf_detalle.json`](vault/facturas_complejas_irpf_detalle.json).
 
+4. **IRPF Deterministic Pre-Parse + 1-Shot Ablation (`FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1`, 10 blocks):** Upgraded `oasis-crm:1.5b` on complex multi-line IRPF invoices from `0/20` (zero-shot) to `17/20` (1-shot, 4388.5 ms) and **`20/20` (pre-parse + 1-shot, 3470.5 ms)** -> **CONFIRMADO** (`[0.009901, 0.009901]`). Detail in [`vault/facturas_irpf_ablation_detalle.json`](vault/facturas_irpf_ablation_detalle.json).
+
 ## Quick Start
 ```zsh
 pip install ovrp-audit==0.2.1 oasis-golden-pace==0.1.1
