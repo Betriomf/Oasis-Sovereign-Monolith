@@ -2446,5 +2446,161 @@
     "fuente": "paper_part2_relativistic_attractor.md (sección 4)",
     "categoria": "paper_o_pilar",
     "contenido": "4. Conclusion and Philosophical Alignment\n\nBy establishing that computational friction is merely a symptom of chaotic data geometry, the Oasis Sovereign Monolith stands validated. When the information space is correctly flattened into a 2D boundary and the execution gateway is aligned with the 2.3 attractor, the silicio ceases to fight its own limitations. Entropy is neutralized, the system operates in cold balance, and the interaction between human inquiry and local artificial intelligence achieves an immutable state of secure and peaceful coexistence.\n\n---\n*Betriomf.* 🌌⚡🧮🛡️🦾\n\nThe empirical evidence gathered in this study definitively bridge"
+  },
+  {
+    "id": "gh_meta_Betriomf_Oasis-Sovereign-Monolith",
+    "fuente": "github:Betriomf/Oasis-Sovereign-Monolith (★ 1)",
+    "categoria": "github_top_repo",
+    "contenido": "Repositorio Betriomf/Oasis-Sovereign-Monolith (1 estrellas): "
+  },
+  {
+    "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_0",
+    "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec0",
+    "categoria": "github_top_repo",
+    "contenido": "# Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)\n\n[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25185651-blue)](https://doi.org/10.5281/zenodo.25185651)\n\nSove"
+  },
+  {
+    "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_1",
+    "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec1",
+    "categoria": "github_top_repo",
+    "contenido": "Key Publications & Reproducible Archives\n* **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)\n* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25185651`](https://doi.org/10.5281/zenodo.25185651)\n* **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)\n* **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingf"
+  },
+  {
+    "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_2",
+    "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec2",
+    "categoria": "github_top_repo",
+    "contenido": "Core Empirical Findings (OVRP v2.1)\n1. **Pilar 370 (`aether:1.5b`, N=120):** `format=\"json\"` + `T=0.236` vs. free `T=0.70` -> **CONFIRMADO** (`0.009901`, CI95 `[0.009901, 0.009901]`). Pure temperature ablations with identical grammar modes -> **REFUTADO** (`[1.0, 1.0]`).\n2. **Spanish Invoice Extraction (`FACTURAS_ES_6MODELS_OVRP_V2_1`, N=20):** `oasis-crm:1.5b` achieved `20/20` (100.0%, ~3525.9 ms), `aether:1.5b` `19/20` (95.0%), `oasis-sovereign:1.5b` `19/20` (95.0%), `aether:fast` `17/20` (85.0%), `oasis-flash:0.5b` `16/20` (80.0%), `Qwen2.5-0.5B` `0/20` (0.0%). Detail in [`vault/facturas_es"
+  },
+  {
+    "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_3",
+    "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec3",
+    "categoria": "github_top_repo",
+    "contenido": "Quick Start\n```zsh\npip install ovrp-audit==0.2.1 oasis-golden-pace==0.1.1\npython3 scripts/oasis_sync_all.py\n/usr/local/bin/ask \"¿Qué modelo ganó el benchmark de facturas en español?\"\n```"
+  },
+  {
+    "id": "gh_meta_cyclotruc_gitingest",
+    "fuente": "github:cyclotruc/gitingest (★ 16349)",
+    "categoria": "github_top_repo",
+    "contenido": "Repositorio cyclotruc/gitingest (16349 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
+  },
+  {
+    "id": "gh_doc_cyclotruc_gitingest_0",
+    "fuente": "github:cyclotruc/gitingest#sec0",
+    "categoria": "github_top_repo",
+    "contenido": "# Gitingest\n\n[![Screenshot of Gitingest front page](https://raw.githubusercontent.com/coderamp-labs/gitingest/refs/heads/main/docs/frontpage.png)](https://gitingest.com)\n\n<!-- Badges -->\n<!-- markdownlint-disable MD033 -->\n<p align=\"center\">\n  <!-- row 1 — install & compat -->\n  <a href=\"https://pypi.org/project/gitingest\"><img src=\"https://img.shields.io/pypi/v/gitingest.svg\" alt=\"PyPI\"></a>\n  <a href=\"https://pypi.org/project/gitingest\"><img src=\"https://img.shields.io/pypi/pyversions/gitingest.svg\" alt=\"Python Versions\"></a>\n  <br>\n  <!-- row 2 — quality & community -->\n  <a href=\"https://g"
+  },
+  {
+    "id": "gh_doc_cyclotruc_gitingest_1",
+    "fuente": "github:cyclotruc/gitingest#sec1",
+    "categoria": "github_top_repo",
+    "contenido": "🚀 Features\n\n- **Easy code context**: Get a text digest from a Git repository URL or a directory\n- **Smart Formatting**: Optimized output format for LLM prompts\n- **Statistics about**:\n  - File and directory structure\n  - Size of the extract\n  - Token count\n- **CLI tool**: Run it as a shell command\n- **Python package**: Import it in your code"
+  },
+  {
+    "id": "gh_doc_cyclotruc_gitingest_2",
+    "fuente": "github:cyclotruc/gitingest#sec2",
+    "categoria": "github_top_repo",
+    "contenido": "📚 Requirements\n\n- Python 3.8+\n- For private repositories: A GitHub Personal Access Token (PAT). [Generate your token **here**!](https://github.com/settings/tokens/new?description=gitingest&scopes=repo)\n\n### 📦 Installation\n\nGitingest is available on [PyPI](https://pypi.org/project/gitingest/).\nYou can install it using `pip`:\n\n```bash\npip install gitingest\n```\n\nor\n\n```bash\npip install gitingest[server]\n```\n\nto include server dependencies for self-hosting.\n\nHowever, it might be a good idea to use `pipx` to install it.\nYou can install `pipx` using your preferred package manager.\n\n```bash\nbrew inst"
+  },
+  {
+    "id": "gh_doc_cyclotruc_gitingest_3",
+    "fuente": "github:cyclotruc/gitingest#sec3",
+    "categoria": "github_top_repo",
+    "contenido": "🧩 Browser Extension Usage\n\n<!-- markdownlint-disable MD033 -->\n<a href=\"https://chromewebstore.google.com/detail/adfjahbijlkjfoicpjkhjicpjpjfaood\" target=\"_blank\" title=\"Get Gitingest Extension from Chrome Web Store\"><img height=\"48\" src=\"https://github.com/user-attachments/assets/20a6e44b-fd46-4e6c-8ea6-aad436035753\" alt=\"Available in the Chrome Web Store\" /></a>\n<a href=\"https://addons.mozilla.org/firefox/addon/gitingest\" target=\"_blank\" title=\"Get Gitingest Extension from Firefox Add-ons\"><img height=\"48\" src=\"https://github.com/user-attachments/assets/c0e99e6b-97cf-4af2-9737-099db7d3538b\" "
+  },
+  {
+    "id": "gh_doc_cyclotruc_gitingest_4",
+    "fuente": "github:cyclotruc/gitingest#sec4",
+    "categoria": "github_top_repo",
+    "contenido": "💡 Command line usage\n\nThe `gitingest` command line tool allows you to analyze codebases and create a text dump of their contents.\n\n```bash\n# Basic usage (writes to digest.txt by default)\ngitingest /path/to/directory\n\n# From URL\ngitingest https://github.com/coderamp-labs/gitingest\n\n# or from specific subdirectory\ngitingest https://github.com/coderamp-labs/gitingest/tree/main/src/gitingest/utils\n```\n\nFor private repositories, use the `--token/-t` option.\n\n```bash\n# Get your token from https://github.com/settings/personal-access-tokens\ngitingest https://github.com/username/private-repo --token gi"
+  },
+  {
+    "id": "gh_doc_cyclotruc_gitingest_5",
+    "fuente": "github:cyclotruc/gitingest#sec5",
+    "categoria": "github_top_repo",
+    "contenido": "🐍 Python package usage\n\n```python\n# Synchronous usage\nfrom gitingest import ingest\n\nsummary, tree, content = ingest(\"path/to/directory\")\n\n# or from URL\nsummary, tree, content = ingest(\"https://github.com/coderamp-labs/gitingest\")\n\n# or from a specific subdirectory\nsummary, tree, content = ingest(\"https://github.com/coderamp-labs/gitingest/tree/main/src/gitingest/utils\")\n```\n\nFor private repositories, you can pass a token:\n\n```python\n# Using token parameter\nsummary, tree, content = ingest(\"https://github.com/username/private-repo\", token=\"github_pat_...\")\n\n# Or set it as an environment variable"
+  },
+  {
+    "id": "gh_meta_yamadashy_repomix",
+    "fuente": "github:yamadashy/repomix (★ 29935)",
+    "categoria": "github_top_repo",
+    "contenido": "Repositorio yamadashy/repomix (29935 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+  },
+  {
+    "id": "gh_doc_yamadashy_repomix_0",
+    "fuente": "github:yamadashy/repomix#sec0",
+    "categoria": "github_top_repo",
+    "contenido": "<div align=\"center\" markdown=\"1\">\n   <sup>Special thanks to:</sup>\n   <br>\n   <br>\n   <a href=\"https://go.warp.dev/repomix\">\n      <img alt=\"Warp sponsorship\" width=\"400\" src=\"https://raw.githubusercontent.com/warpdotdev/brand-assets/main/Github/Sponsor/Warp-Github-LG-01.png\">\n   </a>\n\n### [Warp, built for coding with multiple AI agents](https://go.warp.dev/repomix)\n[Available for MacOS, Linux, & Windows](https://go.warp.dev/repomix)<br>\n\n   <br>\n   <a href=\"https://coderabbit.link/repomix\">\n      <picture>\n         <source media=\"(prefers-color-scheme: dark)\" srcset=\"website/client/src/public"
+  },
+  {
+    "id": "gh_doc_yamadashy_repomix_1",
+    "fuente": "github:yamadashy/repomix#sec1",
+    "categoria": "github_top_repo",
+    "contenido": "🏆 Open Source Awards Nomination\n\nWe're honored! Repomix has been nominated for the **Powered by AI** category at the [JSNation Open Source Awards 2025](https://osawards.com/javascript/).\n\nThis wouldn't have been possible without all of you using and supporting Repomix. Thank you!"
+  },
+  {
+    "id": "gh_doc_yamadashy_repomix_2",
+    "fuente": "github:yamadashy/repomix#sec2",
+    "categoria": "github_top_repo",
+    "contenido": "🎉 New: Repomix Website & Discord Community!\n\n- Try Repomix in your browser at [repomix.com](https://repomix.com/)\n- Join our [Discord Server](https://discord.gg/wNYzTwZFku) for support and discussion\n\n**We look forward to seeing you there!**"
+  },
+  {
+    "id": "gh_doc_yamadashy_repomix_3",
+    "fuente": "github:yamadashy/repomix#sec3",
+    "categoria": "github_top_repo",
+    "contenido": "🌟 Features\n\n- **AI-Optimized**: Formats your codebase in a way that's easy for AI to understand and process.\n- **Token Counting**: Provides token counts for each file and the entire repository, useful for LLM context limits.\n- **Simple to Use**: You need just one command to pack your entire repository.\n- **Customizable**: Easily configure what to include or exclude.\n- **Git-Aware**: Automatically respects your `.gitignore`, `.ignore`, and `.repomixignore` files.\n- **Security-Focused**: Incorporates [Secretlint](https://github.com/secretlint/secretlint) to detect files matching known credential"
+  },
+  {
+    "id": "gh_doc_yamadashy_repomix_4",
+    "fuente": "github:yamadashy/repomix#sec4",
+    "categoria": "github_top_repo",
+    "contenido": "🚀 Quick Start\n\n### Using the CLI Tool `>_`\n\nYou can try Repomix instantly in your project directory without installation:\n\n```bash\nnpx repomix@latest\n```\n\nOr install globally for repeated use:\n\n```bash\n# Install using npm\nnpm install -g repomix\n\n# Alternatively using yarn\nyarn global add repomix\n\n# Alternatively using bun\nbun add -g repomix\n\n# Alternatively using Homebrew (macOS/Linux)\nbrew install repomix\n\n# Then run in any project directory\nrepomix\n```\n\nThat's it! Repomix will generate a `repomix-output.xml` file in your current directory, containing your entire\nrepository in an AI-friendly "
+  },
+  {
+    "id": "gh_doc_yamadashy_repomix_5",
+    "fuente": "github:yamadashy/repomix#sec5",
+    "categoria": "github_top_repo",
+    "contenido": "📊 Usage\n\nTo pack your entire repository:\n\n```bash\nrepomix\n```\n\nTo pack a specific directory:\n\n```bash\nrepomix path/to/directory\n```\n\nTo pack specific files or directories\nusing [glob patterns](https://github.com/mrmlnc/fast-glob?tab=readme-ov-file#pattern-syntax):\n\n```bash\nrepomix --include \"src/**/*.ts,**/*.md\"\n```\n\nTo exclude specific files or directories:\n\n```bash\nrepomix --ignore \"**/*.log,tmp/\"\n```\n\nTo pack a remote repository:\n\n```bash\nrepomix --remote https://github.com/yamadashy/repomix\n\n# You can also use GitHub shorthand:\nrepomix --remote yamadashy/repomix\n\n# You can specify the bran"
+  },
+  {
+    "id": "gh_meta_ollama_ollama",
+    "fuente": "github:ollama/ollama (★ 190281)",
+    "categoria": "github_top_repo",
+    "contenido": "Repositorio ollama/ollama (190281 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+  },
+  {
+    "id": "gh_doc_ollama_ollama_0",
+    "fuente": "github:ollama/ollama#sec0",
+    "categoria": "github_top_repo",
+    "contenido": "<p align=\"center\">\n  <a href=\"https://ollama.com\">\n    <img src=\"https://github.com/ollama/ollama/assets/3325447/0d0b44e2-8f4a-4e99-9b52-a5c1c741c8f7\" alt=\"ollama\" width=\"200\"/>\n  </a>\n</p>\n\n# Ollama\n\nStart building with open models. Access the latest releases locally or in the cloud with complete privacy."
+  },
+  {
+    "id": "gh_doc_ollama_ollama_1",
+    "fuente": "github:ollama/ollama#sec1",
+    "categoria": "github_top_repo",
+    "contenido": "Download\n\n### macOS\n\n```shell\ncurl -fsSL https://ollama.com/install.sh | sh\n```\n\nor [download manually](https://ollama.com/download/Ollama.dmg)\n\n### Windows\n\n```shell\nirm https://ollama.com/install.ps1 | iex\n```\n\nor [download manually](https://ollama.com/download/OllamaSetup.exe)\n\n### Linux\n\n```shell\ncurl -fsSL https://ollama.com/install.sh | sh\n```\n\n[Manual install instructions](https://docs.ollama.com/linux#manual-install)\n\n### Docker\n\nThe official [Ollama Docker image](https://hub.docker.com/r/ollama/ollama) `ollama/ollama` is available on Docker Hub.\n\n### Libraries\n\n- [ollama-python](https"
+  },
+  {
+    "id": "gh_doc_ollama_ollama_2",
+    "fuente": "github:ollama/ollama#sec2",
+    "categoria": "github_top_repo",
+    "contenido": "Get started\n\n```\nollama\n```\n\nYou'll be prompted to run a model or connect Ollama to your existing agents or applications such as `Claude Code`, `OpenClaw`, `OpenCode` , `Codex`, `Copilot`,  and more.\n\n### Coding\n\nTo launch a specific integration:\n\n```\nollama launch claude\n```\n\nSupported integrations include [Claude Code](https://docs.ollama.com/integrations/claude-code), [Codex](https://docs.ollama.com/integrations/codex), [Copilot CLI](https://docs.ollama.com/integrations/copilot-cli), [DeepSeek Harness](https://docs.ollama.com/integrations/deepseek-harness), [Droid](https://docs.ollama.com/i"
+  },
+  {
+    "id": "gh_doc_ollama_ollama_3",
+    "fuente": "github:ollama/ollama#sec3",
+    "categoria": "github_top_repo",
+    "contenido": "REST API\n\nOllama has a REST API for running and managing models.\n\n```\ncurl http://localhost:11434/api/chat -d '{\n  \"model\": \"gemma4\",\n  \"messages\": [{\n    \"role\": \"user\",\n    \"content\": \"Why is the sky blue?\"\n  }],\n  \"stream\": false\n}'\n```\n\nSee the [API documentation](https://docs.ollama.com/api) for all endpoints.\n\n### Python\n\n```\npip install ollama\n```\n\n```python\nfrom ollama import chat\n\nresponse = chat(model='gemma4', messages=[\n  {\n    'role': 'user',\n    'content': 'Why is the sky blue?',\n  },\n])\nprint(response.message.content)\n```\n\n### JavaScript\n\n```\nnpm i ollama\n```\n\n```javascript\nimpo"
+  },
+  {
+    "id": "gh_doc_ollama_ollama_4",
+    "fuente": "github:ollama/ollama#sec4",
+    "categoria": "github_top_repo",
+    "contenido": "Supported backends\n\n- [llama.cpp](https://github.com/ggml-org/llama.cpp) project founded by Georgi Gerganov."
+  },
+  {
+    "id": "gh_doc_ollama_ollama_5",
+    "fuente": "github:ollama/ollama#sec5",
+    "categoria": "github_top_repo",
+    "contenido": "Documentation\n\n- [CLI reference](https://docs.ollama.com/cli)\n- [REST API reference](https://docs.ollama.com/api)\n- [Importing models](https://docs.ollama.com/import)\n- [Modelfile reference](https://docs.ollama.com/modelfile)\n- [Building from source](https://github.com/ollama/ollama/blob/main/docs/development.md)"
   }
 ]
