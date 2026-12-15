@@ -1,0 +1,9 @@
+{
+  "experiment_id": "FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1",
+  "hypothesis": "Sobre las 20 facturas complejas con descuento e IRPF (10 bloques disjuntos de 2 facturas), combinar pre-filtrado determinista de la línea fiscal con 1 ejemplo few-shot en oasis-crm:1.5b (format=json, T=0.236) reduce la tasa de error por debajo de 0.25 frente al baseline zero-shot (0/20).",
+  "threshold": 0.25,
+  "direction": "less_than",
+  "min_delivery_pct": 95.0,
+  "n_blocks": 10,
+  "invoices_per_block": 2
+}
