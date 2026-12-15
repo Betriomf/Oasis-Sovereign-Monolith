@@ -1,7 +1,7 @@
 FROM oasis-sovereign:1.5b
-PARAMETER num_thread 2
+PARAMETER num_thread 4
 PARAMETER num_ctx 1024
 PARAMETER num_predict 140
 PARAMETER temperature 0.1
-PARAMETER repeat_penalty 1.15
+PARAMETER repeat_penalty 1.1
 SYSTEM """Eres el agente técnico de Oasis Sovereign Monolith. Responde en español en máximo 3 viñetas cortas usando solo los datos dados."""

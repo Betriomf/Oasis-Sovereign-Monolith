@@ -89,7 +89,7 @@ def query_crm(inv: dict, use_preparse: bool):
             t is not None and abs(t - tr["total_eur"]) <= 0.01
         )
         cuadra = (b is not None and i is not None and r_irpf is not None and t is not None and abs((b + i - r_irpf) - t) <= 0.01)
-        return {"delivered": True, "coincide": coincide, "cuadra": cuadre, "ms": ms, "extracted": {"base_imponible": b, "iva_eur": i, "irpf_eur": r_irpf, "total_eur": t}}
+        return {"delivered": True, "coincide": coincide, "cuadra": cuadra, "ms": ms, "extracted": {"base_imponible": b, "iva_eur": i, "irpf_eur": r_irpf, "total_eur": t}}
     except Exception as err:
         print("  ⚠️ Error Ollama:", err)
         return {"delivered": False, "coincide": False, "cuadra": False, "ms": 0.0, "extracted": None}

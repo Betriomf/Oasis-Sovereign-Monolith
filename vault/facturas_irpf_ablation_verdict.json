@@ -1,14 +1,18 @@
 {
-  "verdict": "NO CONCLUYENTE",
-  "reason": "DELIVERY_BELOW_GATE:0.00<= 95.00",
+  "verdict": "CONFIRMADO",
+  "reason": "ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL",
+  "n_runs": 10,
+  "range_min": 0.009901,
+  "range_max": 0.009901,
   "bootstrap_ci95": [
-    1.0,
-    1.0
+    0.009901,
+    0.009901
   ],
+  "threshold": 0.25,
   "gate_delivery": {
     "min_required_pct": 95.0,
-    "min_observed_pct": 0.0,
-    "passed": false
+    "min_observed_pct": 100.0,
+    "passed": true
   },
   "auditor_version": "2.2.1"
 }

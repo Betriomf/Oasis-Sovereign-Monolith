@@ -171,19 +171,19 @@
     "id": "facturas_irpf_ablation_detalle",
     "fuente": "vault/facturas_irpf_ablation_detalle.json",
     "categoria": "experimento_ovrp",
-    "contenido": "[{\"factura\": \"FP-2026-001\", \"truth\": {\"base_imponible\": 450.0, \"iva_eur\": 94.5, \"irpf_eur\": 67.5, \"total_eur\": 477.0}, \"few_shot_only\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}, \"preparse_plus_fewshot\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}}, {\"factura\": \"FP-2026-002\", \"truth\": {\"base_imponible\": 240.0, \"iva_eur\": 50.4, \"irpf_eur\": 16.8, \"total_eur\": 273.6}, \"few_shot_only\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}, \"preparse_plus_fewshot\": {\"delivered\": "
+    "contenido": "[{\"factura\": \"FP-2026-001\", \"truth\": {\"base_imponible\": 450.0, \"iva_eur\": 94.5, \"irpf_eur\": 67.5, \"total_eur\": 477.0}, \"few_shot_only\": {\"delivered\": true, \"coincide\": true, \"cuadra\": true, \"ms\": 7825.2, \"extracted\": {\"base_imponible\": 450.0, \"iva_eur\": 94.5, \"irpf_eur\": 67.5, \"total_eur\": 477.0}}, \"preparse_plus_fewshot\": {\"delivered\": true, \"coincide\": true, \"cuadra\": true, \"ms\": 3665.1, \"extracted\": {\"base_imponible\": 450.0, \"iva_eur\": 94.5, \"irpf_eur\": 67.5, \"total_eur\": 477.0}}}, {\"factura\": \"FP-2026-002\", \"truth\": {\"base_imponible\": 240.0, \"iva_eur\": 50.4, \"irpf_eur\": 16.8, \"total_eur\": "
   },
   {
     "id": "facturas_irpf_ablation_result",
     "fuente": "vault/facturas_irpf_ablation_result.json",
     "categoria": "experimento_ovrp",
-    "contenido": "{\"experiment\": \"FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1\", \"model\": \"oasis-crm:1.5b\", \"zero_shot_exact\": 0, \"few_shot_exact\": 0, \"few_shot_cuadra\": 0, \"few_shot_avg_ms\": 0.0, \"preparse_fewshot_exact\": 0, \"preparse_fewshot_cuadra\": 0, \"preparse_fewshot_avg_ms\": 0.0, \"values\": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], \"threshold\": 0.25, \"direction\": \"less_than\", \"has_internal_control\": true, \"delivery_pcts\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], \"min_delivery_pct\": 95.0}"
+    "contenido": "{\"experiment\": \"FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1\", \"model\": \"oasis-crm:1.5b\", \"zero_shot_exact\": 0, \"few_shot_exact\": 17, \"few_shot_cuadra\": 17, \"few_shot_avg_ms\": 4388.5, \"preparse_fewshot_exact\": 20, \"preparse_fewshot_cuadra\": 20, \"preparse_fewshot_avg_ms\": 3470.5, \"values\": [0.009901, 0.009901, 0.009901, 0.009901, 0.009901, 0.009901, 0.009901, 0.009901, 0.009901, 0.009901], \"threshold\": 0.25, \"direction\": \"less_than\", \"has_internal_control\": true, \"delivery_pcts\": [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0], \"min_delivery_pct\": 95.0}"
   },
   {
     "id": "facturas_irpf_ablation_verdict",
     "fuente": "vault/facturas_irpf_ablation_verdict.json",
     "categoria": "experimento_ovrp",
-    "contenido": "{\"verdict\": \"NO CONCLUYENTE\", \"reason\": \"DELIVERY_BELOW_GATE:0.00<= 95.00\", \"bootstrap_ci95\": [1.0, 1.0], \"gate_delivery\": {\"min_required_pct\": 95.0, \"min_observed_pct\": 0.0, \"passed\": false}, \"auditor_version\": \"2.2.1\"}"
+    "contenido": "{\"verdict\": \"CONFIRMADO\", \"reason\": \"ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL\", \"n_runs\": 10, \"range_min\": 0.009901, \"range_max\": 0.009901, \"bootstrap_ci95\": [0.009901, 0.009901], \"threshold\": 0.25, \"gate_delivery\": {\"min_required_pct\": 95.0, \"min_observed_pct\": 100.0, \"passed\": true}, \"auditor_version\": \"2.2.1\"}"
   },
   {
     "id": "hubble_covariant_ovrp_audit",
