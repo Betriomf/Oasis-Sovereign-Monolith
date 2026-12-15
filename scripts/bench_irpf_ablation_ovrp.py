@@ -77,7 +77,7 @@ def query_crm(inv: dict, use_preparse: bool):
     req = urllib.request.Request("http://127.0.0.1:11434/api/generate", data=json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"})
     t0 = time.perf_counter()
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
+        with urllib.request.urlopen(req, timeout=90) as r:
             obj = json.loads(json.loads(r.read().decode("utf-8")).get("response", "{}"))
         ms = round((time.perf_counter() - t0) * 1000, 1)
         b, i, r_irpf, t = parse_num(obj.get("base_imponible")), parse_num(obj.get("iva_eur")), parse_num(obj.get("irpf_eur")), parse_num(obj.get("total_eur"))
@@ -90,7 +90,8 @@ def query_crm(inv: dict, use_preparse: bool):
         )
         cuadra = (b is not None and i is not None and r_irpf is not None and t is not None and abs((b + i - r_irpf) - t) <= 0.01)
         return {"delivered": True, "coincide": coincide, "cuadra": cuadre, "ms": ms, "extracted": {"base_imponible": b, "iva_eur": i, "irpf_eur": r_irpf, "total_eur": t}}
-    except Exception:
+    except Exception as err:
+        print("  ⚠️ Error Ollama:", err)
         return {"delivered": False, "coincide": False, "cuadra": False, "ms": 0.0, "extracted": None}
 
 print("🧪 Ejecutando ablación IRPF en oasis-crm:1.5b (Few-Shot solo vs Pre-Parseo + Few-Shot)...")
