@@ -138,6 +138,24 @@
     "contenido": "{\"preregistration_id\": \"PREREG-EXTREME-CHAOS-CONTENTION-OVRP-V2.1-2026-12-07\", \"preregistration_sha256\": \"ed0d6749219e4636574a710c573ef77dad838dee1e0e436e7ec277a398e99e91\", \"engine_version\": \"2.1.0\", \"engine_sha256\": \"6357fc79ce14309f521ee21ba9bd10cd2992b2b68400a9b9f6e0fdc65398a8bb\", \"overall_verdict\": \"NO CONCLUYENTE\", \"chronology_audit\": {\"chronological_ok\": true, \"commit_count_for_prereg\": 1, \"has_ots_receipt\": true, \"commits\": [{\"hash\": \"8e48b07d906109f0fdb5b01501e40a13e5d12dc5\", \"unix_ts\": 1796671034, \"subject\": \"prereg(extreme-chaos-v2.1): OTS-stamped pre-registration for 72-agent extrem"
   },
   {
+    "id": "facturas_complejas_irpf_detalle",
+    "fuente": "vault/facturas_complejas_irpf_detalle.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "[{\"factura\": \"FP-2026-001\", \"truth\": {\"base_imponible\": 450.0, \"iva_eur\": 94.5, \"irpf_eur\": 67.5, \"total_eur\": 477.0}, \"oasis_crm_1_5b\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}, \"oasis_flash_0_5b\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}}, {\"factura\": \"FP-2026-002\", \"truth\": {\"base_imponible\": 240.0, \"iva_eur\": 50.4, \"irpf_eur\": 16.8, \"total_eur\": 273.6}, \"oasis_crm_1_5b\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}, \"oasis_flash_0_5b\": {\"delivered\": false, \""
+  },
+  {
+    "id": "facturas_complejas_irpf_result",
+    "fuente": "vault/facturas_complejas_irpf_result.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"experiment\": \"FACTURAS_ES_COMPLEJAS_IRPF_OVRP_V2_1\", \"treatment_model\": \"oasis-crm:1.5b\", \"control_model\": \"oasis-flash:0.5b\", \"crm_exact\": 0, \"flash_exact\": 0, \"crm_avg_ms\": 0.0, \"flash_avg_ms\": 0.0, \"values\": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], \"threshold\": 0.5, \"direction\": \"less_than\", \"has_internal_control\": true, \"delivery_pcts\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], \"min_delivery_pct\": 95.0}"
+  },
+  {
+    "id": "facturas_complejas_irpf_verdict",
+    "fuente": "vault/facturas_complejas_irpf_verdict.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"verdict\": \"NO CONCLUYENTE\", \"reason\": \"DELIVERY_BELOW_GATE:0.00<= 95.00\", \"bootstrap_ci95\": [1.0, 1.0], \"gate_delivery\": {\"min_required_pct\": 95.0, \"min_observed_pct\": 0.0, \"passed\": false}, \"auditor_version\": \"2.2.1\"}"
+  },
+  {
     "id": "facturas_es_20_detalle",
     "fuente": "vault/facturas_es_20_detalle.json",
     "categoria": "experimento_ovrp",
@@ -1671,49 +1689,25 @@
     "id": "README_sec_0",
     "fuente": "README.md (sección 0)",
     "categoria": "paper_o_pilar",
-    "contenido": "# Oasis Sovereign Monolith — Formal Verification & Multi-Scale Architecture for 4D $SU(3)$ Yang–Mills\n\n[![Lean 4 Verification](https://img.shields.io/badge/Lean%204-0%20sorry%20%7C%200%20custom%20axioms-brightgreen)](#3-independent-verification-audit-one-command-check)\n[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-4.0/)\n[![Bitcoin Timestamp](https://img.shields.io/badge/OpenTimestamps-Bitcoin%20Anchored-orange)](#4-cryptographic-provenance--ai-assisted-formalization-disclosure)\n\n**Author:** Mariano Panzano Caballé (Oasis Sovereign Architecture Resear"
+    "contenido": "# Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)\n\n[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25185651-blue)](https://doi.org/10.5281/zenodo.25185651)\n\nSovereign, local-first AI runtime, cryptographic audit"
   },
   {
     "id": "README_sec_1",
     "fuente": "README.md (sección 1)",
     "categoria": "paper_o_pilar",
-    "contenido": "1. Scientific Scope & Radical Transparency Statement\n\nThis repository contains a modular, machine-checked **Lean 4** formalization (`0 errors`, `0 warnings`, `0 sorry`, `0 admit`, `0 custom axioms`) paired with deterministic **C99** multi-scale Monte Carlo harnesses ($16^4$ to $256^4$) analyzing the **4D $SU(3)$ Yang–Mills Mass Gap architecture**.\n\n### What is Machine-Verified (`0 sorry`)\n1. **Ultraviolet Renormalization & Continuum Cauchy Stability (Papers I–K):** Geometric suppression of Balaban polymer error accumulation ($\\epsilon < 1 \\implies E_k < E_0$), Araki relative entropy Cauchy convergence under dyadic refinement ($16^4 \\to 256^4$"
+    "contenido": "Key Publications & Reproducible Archives\n* **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)\n* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25185651`](https://doi.org/10.5281/zenodo.25185651)\n* **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)\n* **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal)"
   },
   {
     "id": "README_sec_2",
     "fuente": "README.md (sección 2)",
     "categoria": "paper_o_pilar",
-    "contenido": "2. Canonical Index of Indexed Publications (Zenodo / CERN DOIs)\n\n| Unit | Zenodo DOI | Core Mathematical Focus | Verified Lean 4 Modules (`0 sorry`) |\n| :--- | :--- | :--- | :--- |\n| **Paper H** | [`10.5281/zenodo.24326462`](https://doi.org/10.5281/zenodo.24326462) | Continuum limit ($a \\to 0$) spectral gap preservation ($M_{\\text{phys}} > 0$) | `ContinuumLimit_OsterwalderSchrader_Fase5.lean` |\n| **Paper I** | [`10.5281/zenodo.24327167`](https://doi.org/10.5281/zenodo.24327167) | Araki relative entropy & Modified Log-Sobolev RG non-blowup ($128^4$) | `ArakiContraction.lean`, `LogSobolev_Theorem_Fase4.lean` |\n| **Paper J** | [`10.5281/zenodo.2"
+    "contenido": "Core Empirical Findings (OVRP v2.1)\n1. **Pilar 370 (`aether:1.5b`, N=120):** `format=\"json\"` + `T=0.236` vs. free `T=0.70` -> **CONFIRMADO** (`0.009901`, CI95 `[0.009901, 0.009901]`). Pure temperature ablations with identical grammar modes -> **REFUTADO** (`[1.0, 1.0]`).\n2. **Spanish Invoice Extraction (`FACTURAS_ES_6MODELS_OVRP_V2_1`, N=20):** `oasis-crm:1.5b` achieved `20/20` (100.0%, ~3525.9 ms), `aether:1.5b` `19/20` (95.0%), `oasis-sovereign:1.5b` `19/20` (95.0%), `aether:fast` `17/20` (85.0%), `oasis-flash:0.5b` `16/20` (80.0%), `Qwen2.5-0.5B` `0/20` (0.0%). Detail in [`vault/facturas_es_20_detalle.json`](vault/facturas_es_20_detalle.js"
   },
   {
     "id": "README_sec_3",
     "fuente": "README.md (sección 3)",
     "categoria": "paper_o_pilar",
-    "contenido": "3. Independent Verification Audit (One-Command Check)\n\nAny auditor with Lean 4 installed can verify the entire active formal suite with zero dependencies in seconds:\n\n```bash\ngit clone [https://github.com/Betriomf/Oasis-Sovereign-Monolith.git](https://github.com/Betriomf/Oasis-Sovereign-Monolith.git)\ncd Oasis-Sovereign-Monolith\nfor f in formal_proofs/*.lean; do\n  echo \"Checking $f...\"\n  lean \"$f\" || exit 1\ndone\necho \"ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY.\"\n```"
-  },
-  {
-    "id": "README_sec_4",
-    "fuente": "README.md (sección 4)",
-    "categoria": "paper_o_pilar",
-    "contenido": "4. Cryptographic Provenance & AI-Assisted Formalization Disclosure\n\n* **Bitcoin OpenTimestamps:** SHA-256 digests and `.ots` Merkle proofs for the complete series are stored in `vault/SERIES_A_TO_M_MASTER_SHA256.txt` and `vault/SERIES_A_TO_M_MASTER_BITCOIN.ots`.\n* **AI-Assisted Formalization:** Interactive AI assistants were employed to draft Lean 4 tactic scripts and C99 simulation harnesses under human mathematical supervision. Every formal theorem in `formal_proofs/*.lean` has been deterministically type-checked by the Lean 4 kernel with zero `sorry` and zero custom axioms.\n\n| **Paper S (Q5–Q8 & KL/Pinsker)** | [`10.5281/zenodo.24379088`]("
-  },
-  {
-    "id": "README_sec_5",
-    "fuente": "README.md (sección 5)",
-    "categoria": "paper_o_pilar",
-    "contenido": "Difusión Abierta y Portal de Proteostasis (RSS / Zenodo)\n- **Portal Web de la Serie (Papers 32–36):** `outreach/index.html`\n- **Canal RSS Científico (`feed.xml`):** `https://raw.githubusercontent.com/Betriomf/Oasis-Sovereign-Monolith/main/outreach/feed.xml`\n- **Compendio Integrado Proteostasis (DOI `CC-BY-SA-4.0`):** https://doi.org/10.5281/zenodo.24595841\n- **Paper 37: Multi-State Molten-Globule Kinetics and Macromolecular Crowding Optima (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24596750\n- **Paper 38: Autocatalytic Secondary Nucleation and Critical ATP-Clearance Thresholds in Amyloid Proteostasis (CC-BY-SA-4.0, Lean 4 &"
-  },
-  {
-    "id": "README_sec_6",
-    "fuente": "README.md (sección 6)",
-    "categoria": "paper_o_pilar",
-    "contenido": "Índice Temático por Áreas de Investigación (Catálogo Zenodo)\n\nNavegación estructurada de los **129 DOIs** publicados bajo licencias abiertas (`CC-BY-4.0` / `CC-BY-SA-4.0` / `Apache-2.0`), verificados en `Lean 4` y `C99`.\n\n### Teoría de Números, Primos e Hipótesis de Riemann (17 publicaciones)\n\n- **[2026-11-29]** Multi-Decade Spectral Resolution of the Weil Explicit Formula Across ln(10), ln(100), and ln(1000): Bandwidth Scaling and Asymptotic Stabilization Under OVRP (`CC-BY-SA-4.0`) — https://doi.org/10.5281/zenodo.24663856\n- **[2026-11-29]** Deterministic Verification of Montgomery Pair Correlation R2(x) Across M=10,000 Zeros and Finite Mat"
-  },
-  {
-    "id": "README_sec_7",
-    "fuente": "README.md (sección 7)",
-    "categoria": "paper_o_pilar",
-    "contenido": "Empirical Study v2.4.0 (Zenodo & PyPI)\n\n[![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889)\n[![PyPI](https://img.shields.io/badge/PyPI-oasis--golden--pace%20v0.1.1-green)](https://pypi.org/project/oasis-golden-pace/)\n[![Hugging Face Space](https://img.shields.io/badge/HF%20Space-oasis--sovereign--terminal-yellow)](https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal)\n[![License: CC BY-SA 4.0](https://img.shields.io/badge/Paper-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)\n[![License: AGPL v3](https://img.shields.io/badge/Kernel"
+    "contenido": "Quick Start\n```zsh\npip install ovrp-audit==0.2.1 oasis-golden-pace==0.1.1\npython3 scripts/oasis_sync_all.py\n/usr/local/bin/ask \"¿Qué modelo ganó el benchmark de facturas en español?\"\n```"
   },
   {
     "id": "README_MANIFESTO_sec_0",
@@ -2445,43 +2439,31 @@
     "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_0",
     "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec0",
     "categoria": "github_top_repo",
-    "contenido": "# Oasis Sovereign Monolith — Formal Verification & Multi-Scale Architecture for 4D $SU(3)$ Yang–Mills\n\n[![Lean 4 Verification](https://img.shields.io/badge/Lean%204-0%20sorry%20%7C%200%20custom%20axioms-brightgreen)](#3-independent-verification-audit-one-command-check)\n[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-4.0/)\n[![Bitcoin Timestamp](https://img.shields.io/badge/OpenTimestamps-Bitcoin%20Anchored-orange)](#4-cryptographic-provenance--ai-assisted-formalization-disclosure)\n\n**Author:** Mariano Pa"
+    "contenido": "# Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)\n\n[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25185651-blue)](https://doi.org/10.5281/zenodo.25185651)\n\nSove"
   },
   {
     "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_1",
     "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec1",
     "categoria": "github_top_repo",
-    "contenido": "1. Scientific Scope & Radical Transparency Statement\n\nThis repository contains a modular, machine-checked **Lean 4** formalization (`0 errors`, `0 warnings`, `0 sorry`, `0 admit`, `0 custom axioms`) paired with deterministic **C99** multi-scale Monte Carlo harnesses ($16^4$ to $256^4$) analyzing the **4D $SU(3)$ Yang–Mills Mass Gap architecture**.\n\n### What is Machine-Verified (`0 sorry`)\n1. **Ultraviolet Renormalization & Continuum Cauchy Stability (Papers I–K):** Geometric suppression of Balaban polymer error accumulation ($\\epsilon < 1 \\implies E_k < E_0$), Araki relative entropy Cauchy con"
+    "contenido": "Key Publications & Reproducible Archives\n* **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)\n* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25185651`](https://doi.org/10.5281/zenodo.25185651)\n* **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)\n* **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingf"
   },
   {
     "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_2",
     "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec2",
     "categoria": "github_top_repo",
-    "contenido": "2. Canonical Index of Indexed Publications (Zenodo / CERN DOIs)\n\n| Unit | Zenodo DOI | Core Mathematical Focus | Verified Lean 4 Modules (`0 sorry`) |\n| :--- | :--- | :--- | :--- |\n| **Paper H** | [`10.5281/zenodo.24326462`](https://doi.org/10.5281/zenodo.24326462) | Continuum limit ($a \\to 0$) spectral gap preservation ($M_{\\text{phys}} > 0$) | `ContinuumLimit_OsterwalderSchrader_Fase5.lean` |\n| **Paper I** | [`10.5281/zenodo.24327167`](https://doi.org/10.5281/zenodo.24327167) | Araki relative entropy & Modified Log-Sobolev RG non-blowup ($128^4$) | `ArakiContraction.lean`, `LogSobolev_Theore"
+    "contenido": "Core Empirical Findings (OVRP v2.1)\n1. **Pilar 370 (`aether:1.5b`, N=120):** `format=\"json\"` + `T=0.236` vs. free `T=0.70` -> **CONFIRMADO** (`0.009901`, CI95 `[0.009901, 0.009901]`). Pure temperature ablations with identical grammar modes -> **REFUTADO** (`[1.0, 1.0]`).\n2. **Spanish Invoice Extraction (`FACTURAS_ES_6MODELS_OVRP_V2_1`, N=20):** `oasis-crm:1.5b` achieved `20/20` (100.0%, ~3525.9 ms), `aether:1.5b` `19/20` (95.0%), `oasis-sovereign:1.5b` `19/20` (95.0%), `aether:fast` `17/20` (85.0%), `oasis-flash:0.5b` `16/20` (80.0%), `Qwen2.5-0.5B` `0/20` (0.0%). Detail in [`vault/facturas_es"
   },
   {
     "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_3",
     "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec3",
     "categoria": "github_top_repo",
-    "contenido": "3. Independent Verification Audit (One-Command Check)\n\nAny auditor with Lean 4 installed can verify the entire active formal suite with zero dependencies in seconds:\n\n```bash\ngit clone [https://github.com/Betriomf/Oasis-Sovereign-Monolith.git](https://github.com/Betriomf/Oasis-Sovereign-Monolith.git)\ncd Oasis-Sovereign-Monolith\nfor f in formal_proofs/*.lean; do\n  echo \"Checking $f...\"\n  lean \"$f\" || exit 1\ndone\necho \"ALL ACTIVE LEAN 4 PROOFS VERIFIED: 0 ERRORS, 0 SORRY.\"\n```"
-  },
-  {
-    "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_4",
-    "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec4",
-    "categoria": "github_top_repo",
-    "contenido": "4. Cryptographic Provenance & AI-Assisted Formalization Disclosure\n\n* **Bitcoin OpenTimestamps:** SHA-256 digests and `.ots` Merkle proofs for the complete series are stored in `vault/SERIES_A_TO_M_MASTER_SHA256.txt` and `vault/SERIES_A_TO_M_MASTER_BITCOIN.ots`.\n* **AI-Assisted Formalization:** Interactive AI assistants were employed to draft Lean 4 tactic scripts and C99 simulation harnesses under human mathematical supervision. Every formal theorem in `formal_proofs/*.lean` has been deterministically type-checked by the Lean 4 kernel with zero `sorry` and zero custom axioms.\n\n| **Paper S (Q5"
-  },
-  {
-    "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_5",
-    "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec5",
-    "categoria": "github_top_repo",
-    "contenido": "Difusión Abierta y Portal de Proteostasis (RSS / Zenodo)\n- **Portal Web de la Serie (Papers 32–36):** `outreach/index.html`\n- **Canal RSS Científico (`feed.xml`):** `https://raw.githubusercontent.com/Betriomf/Oasis-Sovereign-Monolith/main/outreach/feed.xml`\n- **Compendio Integrado Proteostasis (DOI `CC-BY-SA-4.0`):** https://doi.org/10.5281/zenodo.24595841\n- **Paper 37: Multi-State Molten-Globule Kinetics and Macromolecular Crowding Optima (CC-BY-SA-4.0, Lean 4 & C99):** https://doi.org/10.5281/zenodo.24596750\n- **Paper 38: Autocatalytic Secondary Nucleation and Critical ATP-Clearance Threshol"
+    "contenido": "Quick Start\n```zsh\npip install ovrp-audit==0.2.1 oasis-golden-pace==0.1.1\npython3 scripts/oasis_sync_all.py\n/usr/local/bin/ask \"¿Qué modelo ganó el benchmark de facturas en español?\"\n```"
   },
   {
     "id": "gh_meta_cyclotruc_gitingest",
-    "fuente": "github:cyclotruc/gitingest (★ 16336)",
+    "fuente": "github:cyclotruc/gitingest (★ 16349)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio cyclotruc/gitingest (16336 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
+    "contenido": "Repositorio cyclotruc/gitingest (16349 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
   },
   {
     "id": "gh_doc_cyclotruc_gitingest_0",
@@ -2521,9 +2503,9 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 29906)",
+    "fuente": "github:yamadashy/repomix (★ 29934)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (29906 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (29934 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
@@ -2563,9 +2545,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190234)",
+    "fuente": "github:ollama/ollama (★ 190277)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190234 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190277 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",
