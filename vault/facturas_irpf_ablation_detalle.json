@@ -1,0 +1,462 @@
+[
+  {
+    "factura": "FP-2026-001",
+    "truth": {
+      "base_imponible": 450.0,
+      "iva_eur": 94.5,
+      "irpf_eur": 67.5,
+      "total_eur": 477.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-002",
+    "truth": {
+      "base_imponible": 240.0,
+      "iva_eur": 50.4,
+      "irpf_eur": 16.8,
+      "total_eur": 273.6
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-003",
+    "truth": {
+      "base_imponible": 570.0,
+      "iva_eur": 57.0,
+      "irpf_eur": 85.5,
+      "total_eur": 541.5
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-004",
+    "truth": {
+      "base_imponible": 125.0,
+      "iva_eur": 5.0,
+      "irpf_eur": 0.0,
+      "total_eur": 130.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-005",
+    "truth": {
+      "base_imponible": 1100.0,
+      "iva_eur": 231.0,
+      "irpf_eur": 165.0,
+      "total_eur": 1166.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-006",
+    "truth": {
+      "base_imponible": 300.0,
+      "iva_eur": 63.0,
+      "irpf_eur": 45.0,
+      "total_eur": 318.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-007",
+    "truth": {
+      "base_imponible": 450.0,
+      "iva_eur": 45.0,
+      "irpf_eur": 31.5,
+      "total_eur": 463.5
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-008",
+    "truth": {
+      "base_imponible": 150.0,
+      "iva_eur": 31.5,
+      "irpf_eur": 0.0,
+      "total_eur": 181.5
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-009",
+    "truth": {
+      "base_imponible": 850.0,
+      "iva_eur": 178.5,
+      "irpf_eur": 127.5,
+      "total_eur": 901.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-010",
+    "truth": {
+      "base_imponible": 190.0,
+      "iva_eur": 19.0,
+      "irpf_eur": 13.3,
+      "total_eur": 195.7
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-011",
+    "truth": {
+      "base_imponible": 800.0,
+      "iva_eur": 168.0,
+      "irpf_eur": 120.0,
+      "total_eur": 848.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-012",
+    "truth": {
+      "base_imponible": 270.0,
+      "iva_eur": 10.8,
+      "irpf_eur": 18.9,
+      "total_eur": 261.9
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-013",
+    "truth": {
+      "base_imponible": 920.0,
+      "iva_eur": 193.2,
+      "irpf_eur": 138.0,
+      "total_eur": 975.2
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-014",
+    "truth": {
+      "base_imponible": 100.0,
+      "iva_eur": 10.0,
+      "irpf_eur": 0.0,
+      "total_eur": 110.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-015",
+    "truth": {
+      "base_imponible": 950.0,
+      "iva_eur": 199.5,
+      "irpf_eur": 142.5,
+      "total_eur": 1007.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-016",
+    "truth": {
+      "base_imponible": 315.0,
+      "iva_eur": 66.15,
+      "irpf_eur": 22.05,
+      "total_eur": 359.1
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-017",
+    "truth": {
+      "base_imponible": 600.0,
+      "iva_eur": 60.0,
+      "irpf_eur": 90.0,
+      "total_eur": 570.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-018",
+    "truth": {
+      "base_imponible": 190.0,
+      "iva_eur": 7.6,
+      "irpf_eur": 0.0,
+      "total_eur": 197.6
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-019",
+    "truth": {
+      "base_imponible": 900.0,
+      "iva_eur": 189.0,
+      "irpf_eur": 135.0,
+      "total_eur": 954.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  },
+  {
+    "factura": "FP-2026-020",
+    "truth": {
+      "base_imponible": 500.0,
+      "iva_eur": 105.0,
+      "irpf_eur": 35.0,
+      "total_eur": 570.0
+    },
+    "few_shot_only": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    },
+    "preparse_plus_fewshot": {
+      "delivered": false,
+      "coincide": false,
+      "cuadra": false,
+      "ms": 0.0,
+      "extracted": null
+    }
+  }
+]

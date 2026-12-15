@@ -168,6 +168,24 @@
     "contenido": "{\"experiment\": \"FACTURAS_ES_6MODELS_OVRP_V2_1\", \"best_model\": \"oasis-crm:1.5b\", \"baseline_model\": \"oasis-flash:0.5b\", \"ranking\": [{\"model\": \"oasis-crm:1.5b\", \"exact_invoices\": 20, \"accuracy_pct\": 100.0, \"err_base\": 0, \"err_iva\": 0, \"err_total\": 0, \"delivery_pct\": 100.0, \"avg_latency_ms\": 3525.9}, {\"model\": \"aether:1.5b\", \"exact_invoices\": 19, \"accuracy_pct\": 95.0, \"err_base\": 1, \"err_iva\": 1, \"err_total\": 1, \"delivery_pct\": 100.0, \"avg_latency_ms\": 3341.1}, {\"model\": \"oasis-sovereign:1.5b\", \"exact_invoices\": 19, \"accuracy_pct\": 95.0, \"err_base\": 0, \"err_iva\": 1, \"err_total\": 1, \"delivery_pct\":"
   },
   {
+    "id": "facturas_irpf_ablation_detalle",
+    "fuente": "vault/facturas_irpf_ablation_detalle.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "[{\"factura\": \"FP-2026-001\", \"truth\": {\"base_imponible\": 450.0, \"iva_eur\": 94.5, \"irpf_eur\": 67.5, \"total_eur\": 477.0}, \"few_shot_only\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}, \"preparse_plus_fewshot\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}}, {\"factura\": \"FP-2026-002\", \"truth\": {\"base_imponible\": 240.0, \"iva_eur\": 50.4, \"irpf_eur\": 16.8, \"total_eur\": 273.6}, \"few_shot_only\": {\"delivered\": false, \"coincide\": false, \"cuadra\": false, \"ms\": 0.0, \"extracted\": null}, \"preparse_plus_fewshot\": {\"delivered\": "
+  },
+  {
+    "id": "facturas_irpf_ablation_result",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"experiment\": \"FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1\", \"model\": \"oasis-crm:1.5b\", \"zero_shot_exact\": 0, \"few_shot_exact\": 0, \"few_shot_cuadra\": 0, \"few_shot_avg_ms\": 0.0, \"preparse_fewshot_exact\": 0, \"preparse_fewshot_cuadra\": 0, \"preparse_fewshot_avg_ms\": 0.0, \"values\": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], \"threshold\": 0.25, \"direction\": \"less_than\", \"has_internal_control\": true, \"delivery_pcts\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], \"min_delivery_pct\": 95.0}"
+  },
+  {
+    "id": "facturas_irpf_ablation_verdict",
+    "fuente": "vault/facturas_irpf_ablation_verdict.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"verdict\": \"NO CONCLUYENTE\", \"reason\": \"DELIVERY_BELOW_GATE:0.00<= 95.00\", \"bootstrap_ci95\": [1.0, 1.0], \"gate_delivery\": {\"min_required_pct\": 95.0, \"min_observed_pct\": 0.0, \"passed\": false}, \"auditor_version\": \"2.2.1\"}"
+  },
+  {
     "id": "hubble_covariant_ovrp_audit",
     "fuente": "vault/hubble_covariant_ovrp_audit.json",
     "categoria": "experimento_ovrp",
@@ -2503,9 +2521,9 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 29934)",
+    "fuente": "github:yamadashy/repomix (★ 29935)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (29934 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (29935 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
@@ -2545,9 +2563,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190277)",
+    "fuente": "github:ollama/ollama (★ 190280)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190277 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190280 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",
