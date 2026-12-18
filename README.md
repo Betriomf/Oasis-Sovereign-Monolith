@@ -1,12 +1,12 @@
 # Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)
 
-[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25185651-blue)](https://doi.org/10.5281/zenodo.25185651)
+[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25257186-blue)](https://doi.org/10.5281/zenodo.25257186)
 
 Sovereign, local-first AI runtime, cryptographic audit framework (**OVRP v2.1**), and low-RAM retrieval proxy designed for consumer edge hardware (8 GB RAM).
 
 ## Key Publications & Reproducible Archives
 * **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)
-* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25185651`](https://doi.org/10.5281/zenodo.25185651)
+* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25257186`](https://doi.org/10.5281/zenodo.25257186)
 * **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)
 * **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal)
 
