@@ -228,6 +228,12 @@
     "contenido": "{\"verdict\": \"CONFIRMADO\", \"reason\": \"ALL_SEEDS_PASSED_WITH_INTERNAL_CONTROL\", \"n_runs\": 10, \"range_min\": 0.009901, \"range_max\": 0.009901, \"bootstrap_ci95\": [0.009901, 0.009901], \"threshold\": 0.25, \"gate_delivery\": {\"min_required_pct\": 95.0, \"min_observed_pct\": 100.0, \"passed\": true}, \"auditor_version\": \"2.2.1\"}"
   },
   {
+    "id": "facturas_irpf_ocr_result",
+    "fuente": "vault/facturas_irpf_ocr_result.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"results\": [{\"model\": \"oasis-sovereign:1.5b\", \"cleaner\": false, \"exact\": 12, \"accuracy_pct\": 60.0, \"cuadra\": 12, \"delivered\": 20, \"avg_latency_ms\": 3236.7}, {\"model\": \"oasis-sovereign:1.5b\", \"cleaner\": true, \"exact\": 17, \"accuracy_pct\": 85.0, \"cuadra\": 17, \"delivered\": 20, \"avg_latency_ms\": 3235.4}, {\"model\": \"oasis-flash:0.5b\", \"cleaner\": false, \"exact\": 11, \"accuracy_pct\": 55.0, \"cuadra\": 11, \"delivered\": 20, \"avg_latency_ms\": 5058.6}, {\"model\": \"oasis-flash:0.5b\", \"cleaner\": true, \"exact\": 18, \"accuracy_pct\": 90.0, \"cuadra\": 18, \"delivered\": 20, \"avg_latency_ms\": 5144.1}]}"
+  },
+  {
     "id": "hubble_covariant_ovrp_audit",
     "fuente": "vault/hubble_covariant_ovrp_audit.json",
     "categoria": "experimento_ovrp",
@@ -2605,9 +2611,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190630)",
+    "fuente": "github:ollama/ollama (★ 190629)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190630 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190629 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",

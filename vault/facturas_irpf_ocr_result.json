@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "model": "oasis-sovereign:1.5b",
+      "cleaner": false,
+      "exact": 12,
+      "accuracy_pct": 60.0,
+      "cuadra": 12,
+      "delivered": 20,
+      "avg_latency_ms": 3236.7
+    },
+    {
+      "model": "oasis-sovereign:1.5b",
+      "cleaner": true,
+      "exact": 17,
+      "accuracy_pct": 85.0,
+      "cuadra": 17,
+      "delivered": 20,
+      "avg_latency_ms": 3235.4
+    },
+    {
+      "model": "oasis-flash:0.5b",
+      "cleaner": false,
+      "exact": 11,
+      "accuracy_pct": 55.0,
+      "cuadra": 11,
+      "delivered": 20,
+      "avg_latency_ms": 5058.6
+    },
+    {
+      "model": "oasis-flash:0.5b",
+      "cleaner": true,
+      "exact": 18,
+      "accuracy_pct": 90.0,
+      "cuadra": 18,
+      "delivered": 20,
+      "avg_latency_ms": 5144.1
+    }
+  ]
+}
