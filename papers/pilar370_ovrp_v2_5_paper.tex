@@ -76,6 +76,10 @@ To identify the zero-shot capacity limit of sub-2B models, we evaluated a harder
 \paragraph{Resolution via Deterministic Pre-Parsing and 1-Shot Prompting.}
 Across the 10 disjoint blocks of the 20 multi-line IRPF invoices (\texttt{oasis-crm:1.5b}, \texttt{num\_thread=4}, \texttt{repeat\_penalty=1.1}), 1-shot prompting on full text recovers 17/20 (85.0\%, 4388.5\,ms), while deterministic line pre-parsing + 1-shot prompting reaches \textbf{20/20 (100.0\%, 3470.5\,ms)}, earning OVRP v2.1 verdict \texttt{CONFIRMADO} (95\% bootstrap CI $[0.009901, 0.009901]$).
 
+
+\paragraph{Six-Model IRPF Extraction and Noisy-OCR Stress Test.}
+Applying deterministic line pre-parsing + 1-shot prompting across all 6 local models on the 20 IRPF invoices yields 20/20 for \texttt{oasis-sovereign:1.5b} (3505.0\,ms), \texttt{aether:1.5b} (3515.7\,ms), \texttt{oasis-flash:0.5b} (3601.4\,ms), and \texttt{oasis-crm:1.5b} (3772.2\,ms), 19/20 for \texttt{aether:fast} (3445.6\,ms), and 0/20 for \texttt{Qwen2.5-0.5B-Instruct-V-CORE-L1}. Under synthetic OCR noise (\texttt{O}/\texttt{0} and \texttt{l}/\texttt{1} substitutions plus broken line wraps), adding a deterministic regex cleaner raises exact 4-field extraction from 12/20 (60.0\%) to 17/20 (85.0\%) on \texttt{oasis-sovereign:1.5b} and from 11/20 (55.0\%) to 18/20 (90.0\%) on \texttt{oasis-flash:0.5b}.
+
 \section{Edge RAG Proxy and Deterministic Guardrails}
 To operationalize these findings across all local models on 8\,GB hardware, we deployed \texttt{oasis\_sovereign\_proxy.py} on \texttt{127.0.0.1:11435}:
 \begin{itemize}
@@ -84,5 +88,5 @@ To operationalize these findings across all local models on 8\,GB hardware, we d
 \end{itemize}
 
 \section{Data Availability}
-All pre-registrations, OpenTimestamps receipts, raw JSON metrics, invoice-by-invoice tables, and SHA-256 manifests are archived on GitHub and Zenodo (\url{https://doi.org/10.5281/zenodo.25185651} and \url{https://doi.org/10.5281/zenodo.25070889}).
+All pre-registrations, OpenTimestamps receipts, raw JSON metrics, invoice-by-invoice tables, and SHA-256 manifests are archived on GitHub and Zenodo (\url{https://doi.org/10.5281/zenodo.25257186} and \url{https://doi.org/10.5281/zenodo.25070889}).
 \end{document}
