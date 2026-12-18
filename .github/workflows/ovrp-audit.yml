@@ -28,3 +28,4 @@ jobs:
             ovrp-audit verify vault/exp_v2_5_phi_vs_fixed_result.json \
               --markdown
           } >> "$GITHUB_STEP_SUMMARY"
+          ovrp-audit verify vault/facturas_irpf_ablation_result.json --prereg vault/preregistrations/facturas_irpf_fewshot_preparse_prereg.json

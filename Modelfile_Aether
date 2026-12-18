@@ -1,4 +1,4 @@
-FROM oasis-phi3-laminar:latest
+FROM oasis-sovereign:1.5b
 
 # Parametros estrictos para eliminar el ruido y fijar el flujo laminar
 PARAMETER temperature 0.0
