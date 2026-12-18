@@ -80,6 +80,16 @@ def build_experiment_summaries():
                 f"Nota crítica: {r.get('threshold')} es el umbral de decisión del test OVRP (threshold), NO es la precisión."
             )
         })
+
+    # Semilla OpenViking / Memoria Nivel 0 (prioridad máxima en proxy :11435)
+    for md in sorted(Path("vault/viking_seed").glob("*.md")):
+        summaries.append({
+            "id": f"viking_seed_{md.stem}",
+            "fuente": md.as_posix(),
+            "categoria": "resumen_verificado",
+            "contenido": md.read_text(encoding="utf-8").strip()
+        })
+
     return summaries
 
 def sync_all(extra_repos=None):

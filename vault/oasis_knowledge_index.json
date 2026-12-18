@@ -12,28 +12,22 @@
     "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
   },
   {
-    "id": "resumen_irpf_ablation_verificado",
-    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "id": "viking_seed_navier_stokes_proof",
+    "fuente": "vault/viking_seed/navier_stokes_proof.md",
     "categoria": "resumen_verificado",
-    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+    "contenido": "# NAVIER-STOKES SOVEREIGN PROOF\n- **Author:** Mariano Panzano Caballé\n- **Hardware Node:** MacBookAir8,2\n- **Efficiency Validated:** 130.60%\n- **DOI:** 10.5281/zenodo.19359956\n- **Source File:** `Navier_Stokes_Final_Proof.md`\n- **SHA-256:** `a1198890aa75801ecdbcccbd9f5c514c930586082af27bc0e48e95fcf5803ad4`"
   },
   {
-    "id": "resumen_facturas_6models_verificado",
-    "fuente": "vault/facturas_es_6models_result.json",
+    "id": "viking_seed_oasis_resumen",
+    "fuente": "vault/viking_seed/oasis_resumen.md",
     "categoria": "resumen_verificado",
-    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+    "contenido": "# Oasis Sovereign Monolith — Resumen de Arquitectura\n- **Motor local:** Ollama en `127.0.0.1:11434` con `num_thread=4` y `repeat_penalty=1.1`.\n- **Proxy RAG + Seguridad:** `127.0.0.1:11435` (`scripts/oasis_sovereign_proxy.py`) con filtro regex determinista **Shannon-Guard**.\n- **CLI de consulta:** `/usr/local/bin/ask`.\n- **Zenodo v2.5.0 DOI:** `10.5281/zenodo.25257186` (`https://zenodo.org/record/25257186`)."
   },
   {
-    "id": "resumen_irpf_ablation_verificado",
-    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "id": "viking_seed_ovrp_reglas_y_resultados",
+    "fuente": "vault/viking_seed/ovrp_reglas_y_resultados.md",
     "categoria": "resumen_verificado",
-    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
-  },
-  {
-    "id": "resumen_facturas_6models_verificado",
-    "fuente": "vault/facturas_es_6models_result.json",
-    "categoria": "resumen_verificado",
-    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+    "contenido": "# Reglas OVRP v2.1 y Resultados Auditados (.ots en Bitcoin)\n- **Ablación IRPF (20 facturas multi-línea, 10 bloques disjuntos, `oasis-crm:1.5b`):**\n  - Zero-shot: `0/20` (0.0%)\n  - 1-shot (texto completo): `17/20` (85.0%, 4388.5 ms)\n  - Pre-parseo determinista + 1-shot: `20/20` (100.0%, 3470.5 ms) -> **`CONFIRMADO`** (`IC95 [0.009901, 0.009901]`).\n  - Nota: `0.25` es el umbral (`threshold`), no la precisión.\n- **Comparativa 6 modelos IRPF (pre-parseo + 1-shot):** `oasis-sovereign:1.5b` (20/20, 3505.0 ms), `aether:1.5b` (20/20, 3515.7 ms), `oasis-flash:0.5b` (20/20, 3601.4 ms), `oasis-crm:1.5b` (20/20, 3772.2 ms), `aether:fast` (19/20), `Qwen2.5-0.5B-Instruct-V-CORE-L1` (0/20).\n- **Estrés OCR ruidoso con saneador regex:** `oasis-sovereign:1.5b` sube de 12/20 (60%) a 17/20 (85%); `oasis-flash:0.5b` sube de 11/20 (55%) a 18/20 (90%)."
   },
   {
     "id": "resumen_irpf_ablation_verificado",
@@ -46,6 +40,84 @@
     "fuente": "vault/facturas_es_6models_result.json",
     "categoria": "resumen_verificado",
     "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "viking_seed_navier_stokes_proof",
+    "fuente": "vault/viking_seed/navier_stokes_proof.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# NAVIER-STOKES SOVEREIGN PROOF\n- **Author:** Mariano Panzano Caballé\n- **Hardware Node:** MacBookAir8,2\n- **Efficiency Validated:** 130.60%\n- **DOI:** 10.5281/zenodo.19359956\n- **Source File:** `Navier_Stokes_Final_Proof.md`\n- **SHA-256:** `a1198890aa75801ecdbcccbd9f5c514c930586082af27bc0e48e95fcf5803ad4`"
+  },
+  {
+    "id": "viking_seed_oasis_resumen",
+    "fuente": "vault/viking_seed/oasis_resumen.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Oasis Sovereign Monolith — Resumen de Arquitectura\n- **Motor local:** Ollama en `127.0.0.1:11434` con `num_thread=4` y `repeat_penalty=1.1`.\n- **Proxy RAG + Seguridad:** `127.0.0.1:11435` (`scripts/oasis_sovereign_proxy.py`) con filtro regex determinista **Shannon-Guard**.\n- **CLI de consulta:** `/usr/local/bin/ask`.\n- **Zenodo v2.5.0 DOI:** `10.5281/zenodo.25257186` (`https://zenodo.org/record/25257186`)."
+  },
+  {
+    "id": "viking_seed_ovrp_reglas_y_resultados",
+    "fuente": "vault/viking_seed/ovrp_reglas_y_resultados.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Reglas OVRP v2.1 y Resultados Auditados (.ots en Bitcoin)\n- **Ablación IRPF (20 facturas multi-línea, 10 bloques disjuntos, `oasis-crm:1.5b`):**\n  - Zero-shot: `0/20` (0.0%)\n  - 1-shot (texto completo): `17/20` (85.0%, 4388.5 ms)\n  - Pre-parseo determinista + 1-shot: `20/20` (100.0%, 3470.5 ms) -> **`CONFIRMADO`** (`IC95 [0.009901, 0.009901]`).\n  - Nota: `0.25` es el umbral (`threshold`), no la precisión.\n- **Comparativa 6 modelos IRPF (pre-parseo + 1-shot):** `oasis-sovereign:1.5b` (20/20, 3505.0 ms), `aether:1.5b` (20/20, 3515.7 ms), `oasis-flash:0.5b` (20/20, 3601.4 ms), `oasis-crm:1.5b` (20/20, 3772.2 ms), `aether:fast` (19/20), `Qwen2.5-0.5B-Instruct-V-CORE-L1` (0/20).\n- **Estrés OCR ruidoso con saneador regex:** `oasis-sovereign:1.5b` sube de 12/20 (60%) a 17/20 (85%); `oasis-flash:0.5b` sube de 11/20 (55%) a 18/20 (90%)."
+  },
+  {
+    "id": "resumen_irpf_ablation_verificado",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+  },
+  {
+    "id": "resumen_facturas_6models_verificado",
+    "fuente": "vault/facturas_es_6models_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "viking_seed_navier_stokes_proof",
+    "fuente": "vault/viking_seed/navier_stokes_proof.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# NAVIER-STOKES SOVEREIGN PROOF\n- **Author:** Mariano Panzano Caballé\n- **Hardware Node:** MacBookAir8,2\n- **Efficiency Validated:** 130.60%\n- **DOI:** 10.5281/zenodo.19359956\n- **Source File:** `Navier_Stokes_Final_Proof.md`\n- **SHA-256:** `a1198890aa75801ecdbcccbd9f5c514c930586082af27bc0e48e95fcf5803ad4`"
+  },
+  {
+    "id": "viking_seed_oasis_resumen",
+    "fuente": "vault/viking_seed/oasis_resumen.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Oasis Sovereign Monolith — Resumen de Arquitectura\n- **Motor local:** Ollama en `127.0.0.1:11434` con `num_thread=4` y `repeat_penalty=1.1`.\n- **Proxy RAG + Seguridad:** `127.0.0.1:11435` (`scripts/oasis_sovereign_proxy.py`) con filtro regex determinista **Shannon-Guard**.\n- **CLI de consulta:** `/usr/local/bin/ask`.\n- **Zenodo v2.5.0 DOI:** `10.5281/zenodo.25257186` (`https://zenodo.org/record/25257186`)."
+  },
+  {
+    "id": "viking_seed_ovrp_reglas_y_resultados",
+    "fuente": "vault/viking_seed/ovrp_reglas_y_resultados.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Reglas OVRP v2.1 y Resultados Auditados (.ots en Bitcoin)\n- **Ablación IRPF (20 facturas multi-línea, 10 bloques disjuntos, `oasis-crm:1.5b`):**\n  - Zero-shot: `0/20` (0.0%)\n  - 1-shot (texto completo): `17/20` (85.0%, 4388.5 ms)\n  - Pre-parseo determinista + 1-shot: `20/20` (100.0%, 3470.5 ms) -> **`CONFIRMADO`** (`IC95 [0.009901, 0.009901]`).\n  - Nota: `0.25` es el umbral (`threshold`), no la precisión.\n- **Comparativa 6 modelos IRPF (pre-parseo + 1-shot):** `oasis-sovereign:1.5b` (20/20, 3505.0 ms), `aether:1.5b` (20/20, 3515.7 ms), `oasis-flash:0.5b` (20/20, 3601.4 ms), `oasis-crm:1.5b` (20/20, 3772.2 ms), `aether:fast` (19/20), `Qwen2.5-0.5B-Instruct-V-CORE-L1` (0/20).\n- **Estrés OCR ruidoso con saneador regex:** `oasis-sovereign:1.5b` sube de 12/20 (60%) a 17/20 (85%); `oasis-flash:0.5b` sube de 11/20 (55%) a 18/20 (90%)."
+  },
+  {
+    "id": "resumen_irpf_ablation_verificado",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+  },
+  {
+    "id": "resumen_facturas_6models_verificado",
+    "fuente": "vault/facturas_es_6models_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "viking_seed_navier_stokes_proof",
+    "fuente": "vault/viking_seed/navier_stokes_proof.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# NAVIER-STOKES SOVEREIGN PROOF\n- **Author:** Mariano Panzano Caballé\n- **Hardware Node:** MacBookAir8,2\n- **Efficiency Validated:** 130.60%\n- **DOI:** 10.5281/zenodo.19359956\n- **Source File:** `Navier_Stokes_Final_Proof.md`\n- **SHA-256:** `a1198890aa75801ecdbcccbd9f5c514c930586082af27bc0e48e95fcf5803ad4`"
+  },
+  {
+    "id": "viking_seed_oasis_resumen",
+    "fuente": "vault/viking_seed/oasis_resumen.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Oasis Sovereign Monolith — Resumen de Arquitectura\n- **Motor local:** Ollama en `127.0.0.1:11434` con `num_thread=4` y `repeat_penalty=1.1`.\n- **Proxy RAG + Seguridad:** `127.0.0.1:11435` (`scripts/oasis_sovereign_proxy.py`) con filtro regex determinista **Shannon-Guard**.\n- **CLI de consulta:** `/usr/local/bin/ask`.\n- **Zenodo v2.5.0 DOI:** `10.5281/zenodo.25257186` (`https://zenodo.org/record/25257186`)."
+  },
+  {
+    "id": "viking_seed_ovrp_reglas_y_resultados",
+    "fuente": "vault/viking_seed/ovrp_reglas_y_resultados.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Reglas OVRP v2.1 y Resultados Auditados (.ots en Bitcoin)\n- **Ablación IRPF (20 facturas multi-línea, 10 bloques disjuntos, `oasis-crm:1.5b`):**\n  - Zero-shot: `0/20` (0.0%)\n  - 1-shot (texto completo): `17/20` (85.0%, 4388.5 ms)\n  - Pre-parseo determinista + 1-shot: `20/20` (100.0%, 3470.5 ms) -> **`CONFIRMADO`** (`IC95 [0.009901, 0.009901]`).\n  - Nota: `0.25` es el umbral (`threshold`), no la precisión.\n- **Comparativa 6 modelos IRPF (pre-parseo + 1-shot):** `oasis-sovereign:1.5b` (20/20, 3505.0 ms), `aether:1.5b` (20/20, 3515.7 ms), `oasis-flash:0.5b` (20/20, 3601.4 ms), `oasis-crm:1.5b` (20/20, 3772.2 ms), `aether:fast` (19/20), `Qwen2.5-0.5B-Instruct-V-CORE-L1` (0/20).\n- **Estrés OCR ruidoso con saneador regex:** `oasis-sovereign:1.5b` sube de 12/20 (60%) a 17/20 (85%); `oasis-flash:0.5b` sube de 11/20 (55%) a 18/20 (90%)."
   },
   {
     "id": "PAPER_Y_GITHUB_QR",
@@ -2569,9 +2641,9 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 30006)",
+    "fuente": "github:yamadashy/repomix (★ 30007)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (30006 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (30007 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
