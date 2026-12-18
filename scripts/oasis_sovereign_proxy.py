@@ -22,6 +22,10 @@ def retrieve_context(query: str, top_k: int = 3):
     for d in docs:
         hay = (d["id"] + " " + d["fuente"] + " " + d["contenido"]).lower()
         score = sum(2 if t in d["id"].lower() else 1 for t in tokens if t in hay)
+        if score > 0 and d.get("categoria") == "resumen_verificado":
+            score += 10
+        elif score > 0 and d.get("fuente", "").endswith(".md"):
+            score += 3
         if score > 0:
             scored.append((score, d))
     scored.sort(key=lambda x: x[0], reverse=True)

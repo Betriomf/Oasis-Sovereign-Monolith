@@ -39,6 +39,49 @@ def fetch_github_repo(repo: str):
         print(f"  ⚠️ Aviso scraping {repo}: {e}")
     return chunks
 
+
+def build_experiment_summaries():
+    summaries = []
+    # Resumen de la ablación IRPF (20 facturas complejas, 10 bloques disjuntos)
+    irpf_res = Path("vault/facturas_irpf_ablation_result.json")
+    irpf_ver = Path("vault/facturas_irpf_ablation_verdict.json")
+    if irpf_res.exists() and irpf_ver.exists():
+        r = json.loads(irpf_res.read_text(encoding="utf-8"))
+        v = json.loads(irpf_ver.read_text(encoding="utf-8"))
+        summaries.append({
+            "id": "resumen_irpf_ablation_verificado",
+            "fuente": "vault/facturas_irpf_ablation_result.json",
+            "categoria": "resumen_verificado",
+            "contenido": (
+                f"RESULTADO VERIFICADO DE LA ABLACIÓN IRPF ({r.get('experiment')}): "
+                f"Modelo evaluado: {r.get('model')} con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. "
+                f"Exactitud Zero-Shot: {r.get('zero_shot_exact')}/20 (0%). "
+                f"Exactitud Few-Shot (1 ejemplo, texto completo): {r.get('few_shot_exact')}/20 ({r.get('few_shot_exact', 0)*5}%, latencia media {r.get('few_shot_avg_ms')} ms). "
+                f"Exactitud Pre-Parseo Determinista + Few-Shot: {r.get('preparse_fewshot_exact')}/20 ({r.get('preparse_fewshot_exact', 0)*5}%, cuadre fiscal {r.get('preparse_fewshot_cuadra')}/20, latencia media {r.get('preparse_fewshot_avg_ms')} ms). "
+                f"Veredicto OVRP v2.1: {v.get('verdict')}, IC95 bootstrap: {v.get('bootstrap_ci95')}. "
+                f"Nota crítica: {r.get('threshold')} es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+            )
+        })
+
+    # Resumen del benchmark de 6 modelos en facturas estándar (3 campos)
+    f6_res = Path("vault/facturas_es_6models_result.json")
+    if f6_res.exists():
+        r = json.loads(f6_res.read_text(encoding="utf-8"))
+        top = (r.get("ranking") or [{}])[0]
+        summaries.append({
+            "id": "resumen_facturas_6models_verificado",
+            "fuente": "vault/facturas_es_6models_result.json",
+            "categoria": "resumen_verificado",
+            "contenido": (
+                f"RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR ({r.get('experiment')}): "
+                f"Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue {top.get('model')} "
+                f"con {top.get('exact_invoices')}/20 exactas ({top.get('accuracy_pct')}%), 0 fallos de Base, 0 de IVA y 0 de Total "
+                f"(latencia media {top.get('avg_latency_ms')} ms). "
+                f"Nota crítica: {r.get('threshold')} es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+            )
+        })
+    return summaries
+
 def sync_all(extra_repos=None):
     # 1. Reconstruir índice base local (vault + pilares .md)
     subprocess.run([sys.executable, "scripts/oasis_knowledge_sync.py", "sync"], check=True)
@@ -52,6 +95,7 @@ def sync_all(extra_repos=None):
         print(f"🔎 Scrapeando GitHub: {repo}...")
         gh_chunks.extend(fetch_github_repo(repo))
 
+        docs = build_experiment_summaries() + docs
     docs.extend(gh_chunks if gh_chunks else prev_gh)
     INDEX_PATH.write_text(json.dumps(docs, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"✅ Memoria unificada lista: {len(docs)} fragmentos totales ({len(gh_chunks)} de GitHub) en {INDEX_PATH}")

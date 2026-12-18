@@ -1,5 +1,53 @@
 [
   {
+    "id": "resumen_irpf_ablation_verificado",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+  },
+  {
+    "id": "resumen_facturas_6models_verificado",
+    "fuente": "vault/facturas_es_6models_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "resumen_irpf_ablation_verificado",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+  },
+  {
+    "id": "resumen_facturas_6models_verificado",
+    "fuente": "vault/facturas_es_6models_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "resumen_irpf_ablation_verificado",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+  },
+  {
+    "id": "resumen_facturas_6models_verificado",
+    "fuente": "vault/facturas_es_6models_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "resumen_irpf_ablation_verificado",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+  },
+  {
+    "id": "resumen_facturas_6models_verificado",
+    "fuente": "vault/facturas_es_6models_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
     "id": "PAPER_Y_GITHUB_QR",
     "fuente": "vault/PAPER_Y_GITHUB_QR.json",
     "categoria": "experimento_ovrp",
@@ -1689,13 +1737,13 @@
     "id": "README_sec_0",
     "fuente": "README.md (sección 0)",
     "categoria": "paper_o_pilar",
-    "contenido": "# Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)\n\n[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25185651-blue)](https://doi.org/10.5281/zenodo.25185651)\n\nSovereign, local-first AI runtime, cryptographic audit"
+    "contenido": "# Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)\n\n[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25257186-blue)](https://doi.org/10.5281/zenodo.25257186)\n\nSovereign, local-first AI runtime, cryptographic audit"
   },
   {
     "id": "README_sec_1",
     "fuente": "README.md (sección 1)",
     "categoria": "paper_o_pilar",
-    "contenido": "Key Publications & Reproducible Archives\n* **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)\n* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25185651`](https://doi.org/10.5281/zenodo.25185651)\n* **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)\n* **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal)"
+    "contenido": "Key Publications & Reproducible Archives\n* **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)\n* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25257186`](https://doi.org/10.5281/zenodo.25257186)\n* **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)\n* **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingface.co/spaces/Betriomf/oasis-sovereign-terminal)"
   },
   {
     "id": "README_sec_2",
@@ -2439,13 +2487,13 @@
     "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_0",
     "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec0",
     "categoria": "github_top_repo",
-    "contenido": "# Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)\n\n[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25185651-blue)](https://doi.org/10.5281/zenodo.25185651)\n\nSove"
+    "contenido": "# Oasis Sovereign Monolith (`OVRP v2.1` & Local Edge AI Stack)\n\n[![PyPI ovrp-audit](https://img.shields.io/pypi/v/ovrp-audit?label=ovrp-audit)](https://pypi.org/project/ovrp-audit/) [![PyPI oasis-golden-pace](https://img.shields.io/pypi/v/oasis-golden-pace?label=oasis-golden-pace)](https://pypi.org/project/oasis-golden-pace/) [![Zenodo Master DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25070889-blue)](https://doi.org/10.5281/zenodo.25070889) [![Zenodo Pilar 370 DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25257186-blue)](https://doi.org/10.5281/zenodo.25257186)\n\nSove"
   },
   {
     "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_1",
     "fuente": "github:Betriomf/Oasis-Sovereign-Monolith#sec1",
     "categoria": "github_top_repo",
-    "contenido": "Key Publications & Reproducible Archives\n* **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)\n* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25185651`](https://doi.org/10.5281/zenodo.25185651)\n* **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)\n* **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingf"
+    "contenido": "Key Publications & Reproducible Archives\n* **Manuscript (Markdown):** [`papers/pilar370_ovrp_v2_5_paper.md`](papers/pilar370_ovrp_v2_5_paper.md) | **LaTeX / arXiv:** [`papers/pilar370_ovrp_v2_5_paper.tex`](papers/pilar370_ovrp_v2_5_paper.tex) | **Bundle:** [`papers/arxiv_pilar370_v2_5.tar.gz`](papers/arxiv_pilar370_v2_5.tar.gz)\n* **Zenodo Pilar 370 Supplement:** [`10.5281/zenodo.25257186`](https://doi.org/10.5281/zenodo.25257186)\n* **Zenodo Master Record:** [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889)\n* **Hugging Face Space:** [oasis-sovereign-terminal](https://huggingf"
   },
   {
     "id": "gh_doc_Betriomf_Oasis-Sovereign-Monolith_2",
@@ -2461,9 +2509,9 @@
   },
   {
     "id": "gh_meta_cyclotruc_gitingest",
-    "fuente": "github:cyclotruc/gitingest (★ 16350)",
+    "fuente": "github:cyclotruc/gitingest (★ 16372)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio cyclotruc/gitingest (16350 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
+    "contenido": "Repositorio cyclotruc/gitingest (16372 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
   },
   {
     "id": "gh_doc_cyclotruc_gitingest_0",
@@ -2503,15 +2551,15 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 29936)",
+    "fuente": "github:yamadashy/repomix (★ 30005)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (29936 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (30005 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
     "fuente": "github:yamadashy/repomix#sec0",
     "categoria": "github_top_repo",
-    "contenido": "<div align=\"center\" markdown=\"1\">\n   <sup>Special thanks to:</sup>\n   <br>\n   <br>\n   <a href=\"https://go.warp.dev/repomix\">\n      <img alt=\"Warp sponsorship\" width=\"400\" src=\"https://raw.githubusercontent.com/warpdotdev/brand-assets/main/Github/Sponsor/Warp-Github-LG-01.png\">\n   </a>\n\n### [Warp, built for coding with multiple AI agents](https://go.warp.dev/repomix)\n[Available for MacOS, Linux, & Windows](https://go.warp.dev/repomix)<br>\n\n   <br>\n   <a href=\"https://coderabbit.link/repomix\">\n      <picture>\n         <source media=\"(prefers-color-scheme: dark)\" srcset=\"website/client/src/public"
+    "contenido": "<div align=\"center\" markdown=\"1\">\n   <sup>Special thanks to:</sup>\n   <br>\n   <br>\n   <a href=\"https://coderabbit.link/repomix\">\n      <picture>\n         <source media=\"(prefers-color-scheme: dark)\" srcset=\"website/client/src/public/images/sponsors/coderabbit/dark.png\">\n         <img alt=\"CodeRabbit sponsorship\" width=\"400\" src=\"website/client/src/public/images/sponsors/coderabbit/light.png\">\n      </picture>\n   </a>\n\n### [CodeRabbit | AI Code Reviews](https://coderabbit.link/repomix)\n[Cut code review time & bugs in half, instantly.](https://coderabbit.link/repomix)<br>\n\n\n</div>\n\n\n<hr />\n\n<div"
   },
   {
     "id": "gh_doc_yamadashy_repomix_1",
@@ -2545,9 +2593,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190281)",
+    "fuente": "github:ollama/ollama (★ 190624)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190281 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190624 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",
