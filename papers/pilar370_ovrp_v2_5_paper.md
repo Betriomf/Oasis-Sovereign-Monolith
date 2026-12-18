@@ -4,7 +4,7 @@
 **Date:** December 14, 2026  
 **Code & Artifacts:** [GitHub: Betriomf/Oasis-Sovereign-Monolith](https://github.com/Betriomf/Oasis-Sovereign-Monolith)  
 **Open-Source Tooling:** `ovrp-audit v0.2.1` & `oasis-golden-pace v0.1.1` (PyPI)  
-**Zenodo Archives:** Base Study [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889) | Pilar 370 Supplement [`10.5281/zenodo.25185651`](https://doi.org/10.5281/zenodo.25185651)
+**Zenodo Archives:** Base Study [`10.5281/zenodo.25070889`](https://doi.org/10.5281/zenodo.25070889) | Pilar 370 Supplement [`10.5281/zenodo.25257186`](https://doi.org/10.5281/zenodo.25257186)
 
 ---
 
@@ -84,6 +84,6 @@ To operationalize these findings across all local models on 8 GB hardware, we de
 
 ## 5. Reproducibility & Citation
 
-* **Zenodo Supplement (Pilar 370 & Ablations):** `https://doi.org/10.5281/zenodo.25185651`
+* **Zenodo Supplement (Pilar 370 & Ablations):** `https://doi.org/10.5281/zenodo.25257186`
 * **Zenodo Master Record (OVRP v2.1 & Golden Pacing):** `https://doi.org/10.5281/zenodo.25070889`
 * **PyPI Packages:** `pip install ovrp-audit==0.2.1 oasis-golden-pace==0.1.1`
