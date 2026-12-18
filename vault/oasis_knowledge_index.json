@@ -198,6 +198,18 @@
     "contenido": "{\"experiment\": \"FACTURAS_ES_6MODELS_OVRP_V2_1\", \"best_model\": \"oasis-crm:1.5b\", \"baseline_model\": \"oasis-flash:0.5b\", \"ranking\": [{\"model\": \"oasis-crm:1.5b\", \"exact_invoices\": 20, \"accuracy_pct\": 100.0, \"err_base\": 0, \"err_iva\": 0, \"err_total\": 0, \"delivery_pct\": 100.0, \"avg_latency_ms\": 3525.9}, {\"model\": \"aether:1.5b\", \"exact_invoices\": 19, \"accuracy_pct\": 95.0, \"err_base\": 1, \"err_iva\": 1, \"err_total\": 1, \"delivery_pct\": 100.0, \"avg_latency_ms\": 3341.1}, {\"model\": \"oasis-sovereign:1.5b\", \"exact_invoices\": 19, \"accuracy_pct\": 95.0, \"err_base\": 0, \"err_iva\": 1, \"err_total\": 1, \"delivery_pct\":"
   },
   {
+    "id": "facturas_irpf_6models_detalle",
+    "fuente": "vault/facturas_irpf_6models_detalle.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "[{\"model\": \"oasis-sovereign:1.5b\", \"exact\": 20, \"accuracy_pct\": 100.0, \"cuadra\": 20, \"delivered\": 20, \"avg_latency_ms\": 3505.0, \"rows\": [{\"factura\": \"FP-2026-001\", \"ok\": true, \"cuadra\": true, \"ms\": 8149.8}, {\"factura\": \"FP-2026-002\", \"ok\": true, \"cuadra\": true, \"ms\": 3166.3}, {\"factura\": \"FP-2026-003\", \"ok\": true, \"cuadra\": true, \"ms\": 3081.1}, {\"factura\": \"FP-2026-004\", \"ok\": true, \"cuadra\": true, \"ms\": 3204.2}, {\"factura\": \"FP-2026-005\", \"ok\": true, \"cuadra\": true, \"ms\": 3503.2}, {\"factura\": \"FP-2026-006\", \"ok\": true, \"cuadra\": true, \"ms\": 3213.1}, {\"factura\": \"FP-2026-007\", \"ok\": true, \"cua"
+  },
+  {
+    "id": "facturas_irpf_6models_result",
+    "fuente": "vault/facturas_irpf_6models_result.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"ranking\": [{\"model\": \"oasis-sovereign:1.5b\", \"exact\": 20, \"accuracy_pct\": 100.0, \"cuadra\": 20, \"delivered\": 20, \"avg_latency_ms\": 3505.0}, {\"model\": \"aether:1.5b\", \"exact\": 20, \"accuracy_pct\": 100.0, \"cuadra\": 20, \"delivered\": 20, \"avg_latency_ms\": 3515.7}, {\"model\": \"oasis-flash:0.5b\", \"exact\": 20, \"accuracy_pct\": 100.0, \"cuadra\": 20, \"delivered\": 20, \"avg_latency_ms\": 3601.4}, {\"model\": \"oasis-crm:1.5b\", \"exact\": 20, \"accuracy_pct\": 100.0, \"cuadra\": 20, \"delivered\": 20, \"avg_latency_ms\": 3772.2}, {\"model\": \"aether:fast\", \"exact\": 19, \"accuracy_pct\": 95.0, \"cuadra\": 19, \"delivered\": 20, \"av"
+  },
+  {
     "id": "facturas_irpf_ablation_detalle",
     "fuente": "vault/facturas_irpf_ablation_detalle.json",
     "categoria": "experimento_ovrp",
@@ -2551,9 +2563,9 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 30005)",
+    "fuente": "github:yamadashy/repomix (★ 30006)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (30005 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (30006 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
@@ -2593,9 +2605,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190624)",
+    "fuente": "github:ollama/ollama (★ 190630)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190624 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190630 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",

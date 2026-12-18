@@ -1,0 +1,52 @@
+{
+  "ranking": [
+    {
+      "model": "oasis-sovereign:1.5b",
+      "exact": 20,
+      "accuracy_pct": 100.0,
+      "cuadra": 20,
+      "delivered": 20,
+      "avg_latency_ms": 3505.0
+    },
+    {
+      "model": "aether:1.5b",
+      "exact": 20,
+      "accuracy_pct": 100.0,
+      "cuadra": 20,
+      "delivered": 20,
+      "avg_latency_ms": 3515.7
+    },
+    {
+      "model": "oasis-flash:0.5b",
+      "exact": 20,
+      "accuracy_pct": 100.0,
+      "cuadra": 20,
+      "delivered": 20,
+      "avg_latency_ms": 3601.4
+    },
+    {
+      "model": "oasis-crm:1.5b",
+      "exact": 20,
+      "accuracy_pct": 100.0,
+      "cuadra": 20,
+      "delivered": 20,
+      "avg_latency_ms": 3772.2
+    },
+    {
+      "model": "aether:fast",
+      "exact": 19,
+      "accuracy_pct": 95.0,
+      "cuadra": 19,
+      "delivered": 20,
+      "avg_latency_ms": 3445.6
+    },
+    {
+      "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+      "exact": 0,
+      "accuracy_pct": 0.0,
+      "cuadra": 0,
+      "delivered": 20,
+      "avg_latency_ms": 3303.4
+    }
+  ]
+}

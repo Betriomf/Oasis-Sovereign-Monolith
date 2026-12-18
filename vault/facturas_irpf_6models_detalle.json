@@ -1,0 +1,782 @@
+[
+  {
+    "model": "oasis-sovereign:1.5b",
+    "exact": 20,
+    "accuracy_pct": 100.0,
+    "cuadra": 20,
+    "delivered": 20,
+    "avg_latency_ms": 3505.0,
+    "rows": [
+      {
+        "factura": "FP-2026-001",
+        "ok": true,
+        "cuadra": true,
+        "ms": 8149.8
+      },
+      {
+        "factura": "FP-2026-002",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3166.3
+      },
+      {
+        "factura": "FP-2026-003",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3081.1
+      },
+      {
+        "factura": "FP-2026-004",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3204.2
+      },
+      {
+        "factura": "FP-2026-005",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3503.2
+      },
+      {
+        "factura": "FP-2026-006",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3213.1
+      },
+      {
+        "factura": "FP-2026-007",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3398.4
+      },
+      {
+        "factura": "FP-2026-008",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3110.0
+      },
+      {
+        "factura": "FP-2026-009",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3055.9
+      },
+      {
+        "factura": "FP-2026-010",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3471.4
+      },
+      {
+        "factura": "FP-2026-011",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3333.2
+      },
+      {
+        "factura": "FP-2026-012",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2923.2
+      },
+      {
+        "factura": "FP-2026-013",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3392.8
+      },
+      {
+        "factura": "FP-2026-014",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3210.0
+      },
+      {
+        "factura": "FP-2026-015",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3277.0
+      },
+      {
+        "factura": "FP-2026-016",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3340.9
+      },
+      {
+        "factura": "FP-2026-017",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3342.8
+      },
+      {
+        "factura": "FP-2026-018",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2840.4
+      },
+      {
+        "factura": "FP-2026-019",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3344.2
+      },
+      {
+        "factura": "FP-2026-020",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3742.9
+      }
+    ]
+  },
+  {
+    "model": "aether:1.5b",
+    "exact": 20,
+    "accuracy_pct": 100.0,
+    "cuadra": 20,
+    "delivered": 20,
+    "avg_latency_ms": 3515.7,
+    "rows": [
+      {
+        "factura": "FP-2026-001",
+        "ok": true,
+        "cuadra": true,
+        "ms": 8025.6
+      },
+      {
+        "factura": "FP-2026-002",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3164.4
+      },
+      {
+        "factura": "FP-2026-003",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3229.9
+      },
+      {
+        "factura": "FP-2026-004",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3293.7
+      },
+      {
+        "factura": "FP-2026-005",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3665.1
+      },
+      {
+        "factura": "FP-2026-006",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3138.7
+      },
+      {
+        "factura": "FP-2026-007",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3367.4
+      },
+      {
+        "factura": "FP-2026-008",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3253.8
+      },
+      {
+        "factura": "FP-2026-009",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3417.0
+      },
+      {
+        "factura": "FP-2026-010",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3425.1
+      },
+      {
+        "factura": "FP-2026-011",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3133.6
+      },
+      {
+        "factura": "FP-2026-012",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3158.1
+      },
+      {
+        "factura": "FP-2026-013",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3603.1
+      },
+      {
+        "factura": "FP-2026-014",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2964.2
+      },
+      {
+        "factura": "FP-2026-015",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3233.9
+      },
+      {
+        "factura": "FP-2026-016",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3519.4
+      },
+      {
+        "factura": "FP-2026-017",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3164.5
+      },
+      {
+        "factura": "FP-2026-018",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2859.8
+      },
+      {
+        "factura": "FP-2026-019",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3503.4
+      },
+      {
+        "factura": "FP-2026-020",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3194.2
+      }
+    ]
+  },
+  {
+    "model": "oasis-flash:0.5b",
+    "exact": 20,
+    "accuracy_pct": 100.0,
+    "cuadra": 20,
+    "delivered": 20,
+    "avg_latency_ms": 3601.4,
+    "rows": [
+      {
+        "factura": "FP-2026-001",
+        "ok": true,
+        "cuadra": true,
+        "ms": 8838.0
+      },
+      {
+        "factura": "FP-2026-002",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3594.7
+      },
+      {
+        "factura": "FP-2026-003",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3007.4
+      },
+      {
+        "factura": "FP-2026-004",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3058.6
+      },
+      {
+        "factura": "FP-2026-005",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3830.7
+      },
+      {
+        "factura": "FP-2026-006",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3090.7
+      },
+      {
+        "factura": "FP-2026-007",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3108.0
+      },
+      {
+        "factura": "FP-2026-008",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3367.3
+      },
+      {
+        "factura": "FP-2026-009",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3255.0
+      },
+      {
+        "factura": "FP-2026-010",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2973.9
+      },
+      {
+        "factura": "FP-2026-011",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3570.1
+      },
+      {
+        "factura": "FP-2026-012",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3169.6
+      },
+      {
+        "factura": "FP-2026-013",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3152.2
+      },
+      {
+        "factura": "FP-2026-014",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3607.5
+      },
+      {
+        "factura": "FP-2026-015",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3433.7
+      },
+      {
+        "factura": "FP-2026-016",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3366.8
+      },
+      {
+        "factura": "FP-2026-017",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3497.1
+      },
+      {
+        "factura": "FP-2026-018",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3248.3
+      },
+      {
+        "factura": "FP-2026-019",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3240.1
+      },
+      {
+        "factura": "FP-2026-020",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3618.3
+      }
+    ]
+  },
+  {
+    "model": "oasis-crm:1.5b",
+    "exact": 20,
+    "accuracy_pct": 100.0,
+    "cuadra": 20,
+    "delivered": 20,
+    "avg_latency_ms": 3772.2,
+    "rows": [
+      {
+        "factura": "FP-2026-001",
+        "ok": true,
+        "cuadra": true,
+        "ms": 9792.3
+      },
+      {
+        "factura": "FP-2026-002",
+        "ok": true,
+        "cuadra": true,
+        "ms": 4096.1
+      },
+      {
+        "factura": "FP-2026-003",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2705.1
+      },
+      {
+        "factura": "FP-2026-004",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3901.3
+      },
+      {
+        "factura": "FP-2026-005",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3146.5
+      },
+      {
+        "factura": "FP-2026-006",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2529.2
+      },
+      {
+        "factura": "FP-2026-007",
+        "ok": true,
+        "cuadra": true,
+        "ms": 4442.6
+      },
+      {
+        "factura": "FP-2026-008",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3647.3
+      },
+      {
+        "factura": "FP-2026-009",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2960.9
+      },
+      {
+        "factura": "FP-2026-010",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3983.3
+      },
+      {
+        "factura": "FP-2026-011",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3206.6
+      },
+      {
+        "factura": "FP-2026-012",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3243.6
+      },
+      {
+        "factura": "FP-2026-013",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3804.3
+      },
+      {
+        "factura": "FP-2026-014",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3072.4
+      },
+      {
+        "factura": "FP-2026-015",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2941.1
+      },
+      {
+        "factura": "FP-2026-016",
+        "ok": true,
+        "cuadra": true,
+        "ms": 4508.2
+      },
+      {
+        "factura": "FP-2026-017",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3173.4
+      },
+      {
+        "factura": "FP-2026-018",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3268.7
+      },
+      {
+        "factura": "FP-2026-019",
+        "ok": true,
+        "cuadra": true,
+        "ms": 4085.7
+      },
+      {
+        "factura": "FP-2026-020",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2935.1
+      }
+    ]
+  },
+  {
+    "model": "aether:fast",
+    "exact": 19,
+    "accuracy_pct": 95.0,
+    "cuadra": 19,
+    "delivered": 20,
+    "avg_latency_ms": 3445.6,
+    "rows": [
+      {
+        "factura": "FP-2026-001",
+        "ok": true,
+        "cuadra": true,
+        "ms": 8145.9
+      },
+      {
+        "factura": "FP-2026-002",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3373.1
+      },
+      {
+        "factura": "FP-2026-003",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2996.2
+      },
+      {
+        "factura": "FP-2026-004",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3184.3
+      },
+      {
+        "factura": "FP-2026-005",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3472.1
+      },
+      {
+        "factura": "FP-2026-006",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2881.3
+      },
+      {
+        "factura": "FP-2026-007",
+        "ok": false,
+        "cuadra": false,
+        "ms": 3000.9
+      },
+      {
+        "factura": "FP-2026-008",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3406.2
+      },
+      {
+        "factura": "FP-2026-009",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3010.4
+      },
+      {
+        "factura": "FP-2026-010",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3085.9
+      },
+      {
+        "factura": "FP-2026-011",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3506.0
+      },
+      {
+        "factura": "FP-2026-012",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2975.4
+      },
+      {
+        "factura": "FP-2026-013",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3097.2
+      },
+      {
+        "factura": "FP-2026-014",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3270.5
+      },
+      {
+        "factura": "FP-2026-015",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3259.0
+      },
+      {
+        "factura": "FP-2026-016",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2967.3
+      },
+      {
+        "factura": "FP-2026-017",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3816.5
+      },
+      {
+        "factura": "FP-2026-018",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3073.7
+      },
+      {
+        "factura": "FP-2026-019",
+        "ok": true,
+        "cuadra": true,
+        "ms": 2979.1
+      },
+      {
+        "factura": "FP-2026-020",
+        "ok": true,
+        "cuadra": true,
+        "ms": 3410.4
+      }
+    ]
+  },
+  {
+    "model": "hf.co/UniversalMetricMismatch/Qwen2.5-0.5B-Instruct-V-CORE-L1-GGUF:latest",
+    "exact": 0,
+    "accuracy_pct": 0.0,
+    "cuadra": 0,
+    "delivered": 20,
+    "avg_latency_ms": 3303.4,
+    "rows": [
+      {
+        "factura": "FP-2026-001",
+        "ok": false,
+        "cuadra": false,
+        "ms": 7690.4
+      },
+      {
+        "factura": "FP-2026-002",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2971.1
+      },
+      {
+        "factura": "FP-2026-003",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2778.4
+      },
+      {
+        "factura": "FP-2026-004",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2446.7
+      },
+      {
+        "factura": "FP-2026-005",
+        "ok": false,
+        "cuadra": false,
+        "ms": 3011.4
+      },
+      {
+        "factura": "FP-2026-006",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2943.3
+      },
+      {
+        "factura": "FP-2026-007",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2595.0
+      },
+      {
+        "factura": "FP-2026-008",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2389.2
+      },
+      {
+        "factura": "FP-2026-009",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2873.1
+      },
+      {
+        "factura": "FP-2026-010",
+        "ok": false,
+        "cuadra": false,
+        "ms": 6795.7
+      },
+      {
+        "factura": "FP-2026-011",
+        "ok": false,
+        "cuadra": false,
+        "ms": 3246.4
+      },
+      {
+        "factura": "FP-2026-012",
+        "ok": false,
+        "cuadra": false,
+        "ms": 3196.8
+      },
+      {
+        "factura": "FP-2026-013",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2582.0
+      },
+      {
+        "factura": "FP-2026-014",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2466.0
+      },
+      {
+        "factura": "FP-2026-015",
+        "ok": false,
+        "cuadra": false,
+        "ms": 3165.1
+      },
+      {
+        "factura": "FP-2026-016",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2853.6
+      },
+      {
+        "factura": "FP-2026-017",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2561.4
+      },
+      {
+        "factura": "FP-2026-018",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2603.5
+      },
+      {
+        "factura": "FP-2026-019",
+        "ok": false,
+        "cuadra": false,
+        "ms": 3903.0
+      },
+      {
+        "factura": "FP-2026-020",
+        "ok": false,
+        "cuadra": false,
+        "ms": 2996.9
+      }
+    ]
+  }
+]
