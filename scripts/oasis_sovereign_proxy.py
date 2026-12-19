@@ -31,6 +31,26 @@ def retrieve_context(query: str, top_k: int = 3):
     scored.sort(key=lambda x: x[0], reverse=True)
     return [d for _, d in scored[:top_k]]
 
+
+def extract_metadata_literal(prompt: str, hits: list) -> str | None:
+    """Atajo determinista: devuelve DOI y SHA-256 literales sin pasar por el LLM."""
+    q = prompt.lower()
+    if not any(k in q for k in ("doi", "sha-256", "sha256", "hash")):
+        return None
+    for d in hits:
+        body = d.get("contenido", "")
+        src = d.get("fuente", "")
+        dois = re.findall(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+", body)
+        hashes = re.findall(r"\b[a-fA-F0-9]{64}\b", body)
+        if dois or hashes:
+            lines = [f"Metadatos literales verificados (fuente: `{src}`):"]
+            if dois:
+                lines.append(f"- **DOI:** `{dois[0]}`")
+            if hashes:
+                lines.append(f"- **SHA-256:** `{hashes[0]}`")
+            return "\n".join(lines)
+    return None
+
 class OasisSovereignHandler(BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):
         pass
@@ -84,6 +104,10 @@ class OasisSovereignHandler(BaseHTTPRequestHandler):
         hits = []
         if body.pop("oasis_memory", True) and user_text.strip():
             hits = retrieve_context(user_text, top_k=3)
+        literal = extract_metadata_literal(prompt, hits)
+        if literal:
+            self._send_json(200, {'response': literal, 'model': 'regex-determinista', 'sources': [h.get('fuente') for h in hits]})
+            return
             if hits:
                 ctx = "\n".join(f"- [{h['fuente']}]: {h['contenido']}" for h in hits)
                 memory_block = (
