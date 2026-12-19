@@ -33,23 +33,63 @@ def retrieve_context(query: str, top_k: int = 3):
 
 
 def extract_metadata_literal(prompt: str, hits: list) -> str | None:
-    """Atajo determinista: devuelve DOI y SHA-256 literales sin pasar por el LLM."""
+    """Atajo determinista: devuelve metadatos y métricas exactas sin pasar por el LLM."""
     q = prompt.lower()
-    if not any(k in q for k in ("doi", "sha-256", "sha256", "hash")):
+    want_doi = "doi" in q
+    want_sha = any(k in q for k in ("sha-256", "sha256", "hash"))
+    want_commit = any(k in q for k in ("commit", "hash git"))
+    want_btc = any(k in q for k in ("bitcoin", "bloque", "ots", "attestation", "anclaje"))
+    want_path = any(k in q for k in ("ruta", "archivo", "fuente", "donde esta", "dónde está", "path"))
+    want_bench = any(k in q for k in ("20/20", "ic95", "bootstrap", "threshold", "umbral", "veredicto", "precision", "precisión"))
+
+    if not any((want_doi, want_sha, want_commit, want_btc, want_path, want_bench)):
         return None
+
+    results = []
     for d in hits:
         body = d.get("contenido", "")
         src = d.get("fuente", "")
-        dois = re.findall(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+", body)
-        hashes = re.findall(r"\b[a-fA-F0-9]{64}\b", body)
-        if dois or hashes:
-            lines = [f"Metadatos literales verificados (fuente: `{src}`):"]
+        found = []
+
+        if want_doi:
+            dois = re.findall(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+", body)
             if dois:
-                lines.append(f"- **DOI:** `{dois[0]}`")
+                found.append(f"- **DOI:** `{dois[0]}`")
+        if want_sha:
+            hashes = re.findall(r"\b[a-fA-F0-9]{64}\b", body)
             if hashes:
-                lines.append(f"- **SHA-256:** `{hashes[0]}`")
-            return "\n".join(lines)
-    return None
+                found.append(f"- **SHA-256:** `{hashes[0]}`")
+        if want_commit:
+            commits = re.findall(r"`([0-9a-f]{7,10})`", body)
+            if commits:
+                found.append(f"- **Commits:** {', '.join(f'`{c}`' for c in dict.fromkeys(commits[:5]))}")
+        if want_btc:
+            blocks = re.findall(r"BitcoinBlockHeaderAttestation\((\d+)\)", body)
+            if blocks:
+                found.append(f"- **Bloques Bitcoin (.ots):** {', '.join(f'`{b}`' for b in dict.fromkeys(blocks[:6]))}")
+        if want_bench:
+            ratios = re.findall(r"\b\d{1,2}/20\b", body)
+            verdicts = re.findall(r"\b(CONFIRMADO|REFUTADO|NO CONCLUYENTE)\b", body)
+            ci95 = re.findall(r"IC\s*95[^\n\]]*\[[0-9.,\s]+\]", body)
+            thr = re.findall(r"threshold[^0-9]*([0-9]+\.[0-9]+)", body, flags=re.I)
+            if ratios:
+                found.append(f"- **Ratios:** {', '.join(f'`{r}`' for r in dict.fromkeys(ratios[:6]))}")
+            if verdicts:
+                found.append(f"- **Veredicto:** `{verdicts[0]}`")
+            if ci95:
+                found.append(f"- **IC95:** `{ci95[0]}`")
+            if thr:
+                found.append(f"- **Threshold (umbral OVRP, no precisión):** `{thr[0]}`")
+        if want_path and src:
+            found.append(f"- **Ruta fuente:** `{src}`")
+
+        if found:
+            results.append(f"Metadatos literales verificados (fuente: `{src}`):\n" + "\n".join(found))
+
+    if not results:
+        return None
+    return "\n\n".join(results[:2])
+
 
 class OasisSovereignHandler(BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):
