@@ -104,9 +104,14 @@ class OasisSovereignHandler(BaseHTTPRequestHandler):
         hits = []
         if body.pop("oasis_memory", True) and user_text.strip():
             hits = retrieve_context(user_text, top_k=3)
-        literal = extract_metadata_literal(prompt, hits)
+        literal = extract_metadata_literal(user_text, hits)
         if literal:
-            self._send_json(200, {'response': literal, 'model': 'regex-determinista', 'sources': [h.get('fuente') for h in hits]})
+            body = json.dumps({'response': literal, 'model': 'regex-determinista', 'sources': [h.get('fuente') for h in hits]}).encode('utf-8')
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/json')
+            self.send_header('Content-Length', str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
             return
             if hits:
                 ctx = "\n".join(f"- [{h['fuente']}]: {h['contenido']}" for h in hits)
