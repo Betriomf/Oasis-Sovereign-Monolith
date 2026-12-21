@@ -14,6 +14,9 @@ Recent work on Hasse principles for K3 and Kummer surfaces (`arXiv:2612.02859v1`
 - **Linear equality ($r \approx 0.809 \log_{10} N$, tol. $\pm 0.5$):** **`REFUTADO` (`4/11`)**
 - **Empirical upper envelope ($r \le 0.434 \ln N$):** **`11/11`** (including large-conductor controls $N \in \{10^6, 10^9\}$ with $r \in \{0, 1\}$)
 
+
+> **Methodological Note (In-Sample vs. Out-of-Sample):** The initial RMSE comparison between linear $\ln N$ and Brumer-type $\ln N / \ln \ln N$ scaling was performed *in-sample* on 6 record curves (`r = 1..6`). It serves only as an exploratory indicator; the decisive falsification test is the pre-registered *out-of-sample* audit against the LMFDB API (`scripts/fetch_lmfdb_bsd_audit.py`).
+
 ## 3. Group-Theoretic & Galois Decomposition (Roadmap for LMFDB Scaling)
 Rather than fitting a single global constant across heterogeneous curves, the next pre-registered LMFDB audit will stratify $\kappa(N) = r/\ln N$ by:
 1. **Mordell–Weil torsion subgroup** $E(\mathbb{Q})_{\text{tors}}$ (15 finite groups by Mazur's theorem).
