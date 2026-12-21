@@ -1,0 +1,9 @@
+{
+  "n_records": 6,
+  "c_linear_fit": 0.2923,
+  "rmse_linear": 0.3592,
+  "c_brumer_fit": 0.7796,
+  "rmse_brumer": 0.5928,
+  "winner": "LINEAL (ln N)",
+  "c_oasis_prereg": 0.4338
+}
