@@ -21,7 +21,9 @@ def retrieve_context(query: str, top_k: int = 3):
     scored = []
     for d in docs:
         hay = (d["id"] + " " + d["fuente"] + " " + d["contenido"]).lower()
+        quoted_phrases = [ph.lower() for ph in re.findall(r'"([^"]+)"', query)]
         score = sum(2 if t in d["id"].lower() else 1 for t in tokens if t in hay)
+        score += sum(8 for ph in quoted_phrases if ph in hay)
         if score > 0 and d.get("categoria") == "resumen_verificado":
             score += 10
         elif score > 0 and d.get("fuente", "").endswith(".md"):
@@ -46,6 +48,7 @@ def extract_metadata_literal(prompt: str, hits: list) -> str | None:
         return None
 
     results = []
+    seen_entries = set()
     for d in hits:
         body = d.get("contenido", "")
         src = d.get("fuente", "")
@@ -83,13 +86,43 @@ def extract_metadata_literal(prompt: str, hits: list) -> str | None:
         if want_path and src:
             found.append(f"- **Ruta fuente:** `{src}`")
 
-        if found:
+        entry = (src, tuple(found))
+        if found and entry not in seen_entries:
+            seen_entries.add(entry)
             results.append(f"Metadatos literales verificados (fuente: `{src}`):\n" + "\n".join(found))
 
     if not results:
         return None
     return "\n\n".join(results[:2])
 
+
+
+CACHE_PATH = Path("vault/rag_cache.jsonl")
+
+def _cache_key(prompt: str) -> str:
+    import hashlib
+    return hashlib.sha256(prompt.strip().lower().encode("utf-8")).hexdigest()[:16]
+
+def _cache_get(prompt: str) -> dict | None:
+    if not CACHE_PATH.exists():
+        return None
+    key = _cache_key(prompt)
+    for line in reversed(CACHE_PATH.read_text(encoding="utf-8").splitlines()):
+        if not line.strip():
+            continue
+        try:
+            row = json.loads(line)
+            if row.get("key") == key:
+                return row
+        except Exception:
+            continue
+    return None
+
+def _cache_put(prompt: str, response: str, sources: list):
+    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    row = {"key": _cache_key(prompt), "prompt": prompt[:120], "response": response, "sources": sources}
+    with CACHE_PATH.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 class OasisSovereignHandler(BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):
