@@ -1,0 +1,75 @@
+{
+  "created": "2026-12-21T22:04:38.786759+00:00",
+  "modified": "2026-12-21T22:04:39.015918+00:00",
+  "id": 25505717,
+  "conceptrecid": "25505716",
+  "doi": "10.5281/zenodo.25505717",
+  "conceptdoi": "10.5281/zenodo.25505716",
+  "doi_url": "https://doi.org/10.5281/zenodo.25505717",
+  "metadata": {
+    "title": "Falsification of a Linear Conductor–Rank Heuristic and Empirical Envelope Audit for Elliptic Curves under OVRP v2 (800-curve LMFDB Stress-Test)",
+    "doi": "10.5281/zenodo.25505717",
+    "publication_date": "2026-12-21",
+    "description": "Reproducible OVRP v2 audit bundle evaluating elliptic curve rank vs. conductor scaling. Formally records the REFUTADO verdict on the linear heuristic r ≈ 0.809·log10(N) (4/11) and documents the out-of-sample LMFDB stress-test (800 curves, SHA-256 verified: 9eb9303a69ce66667b3cd5b0b4c8e2e58ce2ba9f24df26750a0c997a271bcb10) where the rescaled empirical upper envelope r ≤ 0.4338·ln(N) holds with 0/800 violations.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Panzano Caballé, Mariano",
+        "affiliation": "Oasis Sovereign Node"
+      }
+    ],
+    "keywords": [
+      "Birch and Swinnerton-Dyer",
+      "elliptic curves",
+      "LMFDB",
+      "OVRP",
+      "reproducible research",
+      "number theory"
+    ],
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25505717",
+      "recid": 25505717
+    }
+  },
+  "title": "Falsification of a Linear Conductor–Rank Heuristic and Empirical Envelope Audit for Elliptic Curves under OVRP v2 (800-curve LMFDB Stress-Test)",
+  "links": {
+    "self": "https://zenodo.org/api/records/25505717",
+    "html": "https://zenodo.org/records/25505717",
+    "doi": "https://doi.org/10.5281/zenodo.25505717",
+    "parent_doi": "https://doi.org/10.5281/zenodo.25505716",
+    "badge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25505717.svg",
+    "conceptbadge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25505716.svg",
+    "files": "https://zenodo.org/api/records/25505717/files",
+    "bucket": "https://zenodo.org/api/files/3fc5b8bb-5b0c-4b09-a29c-fcb067b0f240",
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25505717",
+    "latest_draft_html": "https://zenodo.org/deposit/25505717",
+    "publish": "https://zenodo.org/api/deposit/depositions/25505717/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25505717/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25505717/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25505717/actions/newversion",
+    "record": "https://zenodo.org/api/records/25505717",
+    "record_html": "https://zenodo.org/record/25505717",
+    "latest": "https://zenodo.org/api/records/25505717/versions/latest",
+    "latest_html": "https://zenodo.org/records/25505717/latest"
+  },
+  "record_id": 25505717,
+  "owner": 1492360,
+  "files": [
+    {
+      "id": "37ca8b57-7467-4446-aade-acfd3d4eb4fd",
+      "filename": "bsd_ovrp_v2_zenodo_bundle.zip",
+      "filesize": 19370,
+      "checksum": "7ace90d7339975cd52c74ddf2014a885",
+      "links": {
+        "self": "https://zenodo.org/api/records/25505717/files/37ca8b57-7467-4446-aade-acfd3d4eb4fd",
+        "download": "https://zenodo.org/api/records/25505717/draft/files/bsd_ovrp_v2_zenodo_bundle.zip/content"
+      }
+    }
+  ],
+  "state": "done",
+  "submitted": true
+}

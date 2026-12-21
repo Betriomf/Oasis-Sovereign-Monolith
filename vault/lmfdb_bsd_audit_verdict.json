@@ -1,0 +1,23 @@
+{
+  "source_csv": "vault/lmfdb_curves.csv",
+  "sha256": "9eb9303a69ce66667b3cd5b0b4c8e2e58ce2ba9f24df26750a0c997a271bcb10",
+  "n_curves": 800,
+  "c_max_prereg": 0.4338,
+  "violations_count": 0,
+  "violations": [],
+  "verdict_envelope": "CONFIRMADO",
+  "kappa_max_by_cm": {
+    "non-CM": 0.3294,
+    "CM": 0.0868
+  },
+  "kappa_max_by_root_number": {
+    "1": 0.3294,
+    "-1": 0.3218
+  },
+  "kappa_max_by_torsion_top": {
+    "[]": 0.3294,
+    "[2]": 0.286,
+    "[3]": 0.2656,
+    "[4]": 0.0869
+  }
+}

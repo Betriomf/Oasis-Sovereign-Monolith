@@ -1,0 +1,314 @@
+{
+  "source": "https://www.lmfdb.org/EllipticCurve/Q/",
+  "table_documentation": [
+    "https://www.lmfdb.org/api/ec_curvedata/",
+    "https://www.lmfdb.org/api/ec_localdata/"
+  ],
+  "data_coverage": "https://www.lmfdb.org/EllipticCurve/Q/Completeness",
+  "filename": "lmfdb_curves.csv",
+  "sha256": "9eb9303a69ce66667b3cd5b0b4c8e2e58ce2ba9f24df26750a0c997a271bcb10",
+  "bytes": 20794,
+  "rows": 800,
+  "selection_rule": "One representative per LMFDB isogeny class (lmfdb_number=1); in each query sort by conductor and lmfdb_label. For ranks 0 and 1 take the first 50 in [100000,110000], first 40 in [9000000,10000000], then first 10 additional CM representatives in [100000,10000000], all after excluding preliminary conductors and avoiding repeated labels. For each rank 2-4 take the first 200 representatives after exclusions or all available if fewer.",
+  "interpretation": "This is a deliberately selected low-conductor stress-test within each rank, with separate controls, not a random or complete census. Number-1 representative torsion need not be shared by the full isogeny class. Rows omit previously supplied preliminary conductors, which does not imply preregistration. LMFDB coverage is incomplete beyond its published complete ranges.",
+  "excluded_preliminary_conductors": [
+    11,
+    37,
+    389,
+    5077,
+    234446,
+    1000000,
+    19047851,
+    1000000000,
+    5187563742
+  ],
+  "field_semantics": {
+    "cm": "0 means no CM; otherwise the negative discriminant of the CM order.",
+    "torsion_structure": "JSON list of invariant factors (empty list for trivial torsion).",
+    "root_number": "-1 times the product of the local signs at the bad primes from ec_localdata. Checked every row against parity of LMFDB analytic rank independently of the export; no signs inferred from algebraic rank."
+  },
+  "rows_per_rank": [
+    {
+      "rank": 0,
+      "count": 100,
+      "conductor_min": 100005,
+      "conductor_max": 9029197,
+      "max_ratio": 0.0,
+      "max_ratio_label": "100005.b1",
+      "cm": 10
+    },
+    {
+      "rank": 1,
+      "count": 100,
+      "conductor_min": 100002,
+      "conductor_max": 9014179,
+      "max_ratio": 0.08685874549306374,
+      "max_ratio_label": "100002.a1",
+      "cm": 10
+    },
+    {
+      "rank": 2,
+      "count": 200,
+      "conductor_min": 433,
+      "conductor_max": 2718,
+      "max_ratio": 0.3294492514105165,
+      "max_ratio_label": "433.a1",
+      "cm": 0
+    },
+    {
+      "rank": 3,
+      "count": 200,
+      "conductor_min": 11197,
+      "conductor_max": 62546,
+      "max_ratio": 0.32177098755548905,
+      "max_ratio_label": "11197.a1",
+      "cm": 0
+    },
+    {
+      "rank": 4,
+      "count": 200,
+      "conductor_min": 501029,
+      "conductor_max": 23854741,
+      "max_ratio": 0.3047753900541333,
+      "max_ratio_label": "501029.a1",
+      "cm": 0
+    }
+  ],
+  "strata": [
+    {
+      "rank": 0,
+      "stratum": "control_100k",
+      "count": 50,
+      "conductor_min": 100005,
+      "conductor_max": 100044
+    },
+    {
+      "rank": 0,
+      "stratum": "control_9m",
+      "count": 40,
+      "conductor_min": 9000067,
+      "conductor_max": 9029197
+    },
+    {
+      "rank": 0,
+      "stratum": "control_cm",
+      "count": 10,
+      "conductor_min": 100467,
+      "conductor_max": 103968
+    },
+    {
+      "rank": 1,
+      "stratum": "control_100k",
+      "count": 50,
+      "conductor_min": 100002,
+      "conductor_max": 100032
+    },
+    {
+      "rank": 1,
+      "stratum": "control_9m",
+      "count": 40,
+      "conductor_min": 9000289,
+      "conductor_max": 9014179
+    },
+    {
+      "rank": 1,
+      "stratum": "control_cm",
+      "count": 10,
+      "conductor_min": 100467,
+      "conductor_max": 103968
+    },
+    {
+      "rank": 2,
+      "stratum": "near_frontier",
+      "count": 200,
+      "conductor_min": 433,
+      "conductor_max": 2718
+    },
+    {
+      "rank": 3,
+      "stratum": "near_frontier",
+      "count": 200,
+      "conductor_min": 11197,
+      "conductor_max": 62546
+    },
+    {
+      "rank": 4,
+      "stratum": "near_frontier",
+      "count": 200,
+      "conductor_min": 501029,
+      "conductor_max": 23854741
+    }
+  ],
+  "source_queries_in_fetch_order": [
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:18:53.497194",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i0&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&conductor=py%7B%22%24gte%22%3A100000%2C%22%24lte%22%3A110000%7D"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:18:55.561503",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i0&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&conductor=py%7B%22%24gte%22%3A9000000%2C%22%24lte%22%3A10000000%7D"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:18:58.901779",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i0&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&conductor=py%7B%22%24gte%22%3A100000%2C%22%24lte%22%3A10000000%7D&cm=py%7B%22%24ne%22%3A0%7D"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:00.945616",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i1&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&conductor=py%7B%22%24gte%22%3A100000%2C%22%24lte%22%3A110000%7D"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:02.986626",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i1&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&conductor=py%7B%22%24gte%22%3A9000000%2C%22%24lte%22%3A10000000%7D"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:06.406471",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i1&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&conductor=py%7B%22%24gte%22%3A100000%2C%22%24lte%22%3A10000000%7D&cm=py%7B%22%24ne%22%3A0%7D"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:08.479044",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i2&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:10.537716",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i2&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&_offset=100"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:12.617857",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i2&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&_offset=200"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:15.162824",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i3&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:17.568212",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i3&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&_offset=100"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:20.242013",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i3&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&_offset=200"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:22.286159",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i4&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:24.328319",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i4&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&_offset=100"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:26.375845",
+      "url": "https://www.lmfdb.org/api/ec_curvedata/?_format=json&rank=i4&lmfdb_number=i1&_fields=lmfdb_label%2Cconductor%2Crank%2Ccm%2Ctorsion_structure%2Canalytic_rank%2Cbad_primes&_sort=conductor%2Clmfdb_label&_offset=200"
+    },
+    {
+      "rows": 98,
+      "timestamp": "2026-12-21T21:19:28.424056",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%22100005.b1%22%2C%22100005.d1%22%2C%22100007.a1%22%2C%22100008.b1%22%2C%22100010.g1%22%2C%22100010.h1%22%2C%22100010.i1%22%2C%22100014.a1%22%2C%22100016.b1%22%2C%22100016.c1%22%2C%22100016.k1%22%2C%22100016.l1%22%2C%22100016.m1%22%2C%22100016.p1%22%2C%22100018.a1%22%2C%22100018.b1%22%2C%22100022.a1%22%2C%22100022.d1%22%2C%22100023.e1%22%2C%22100023.f1%22%2C%22100025.a1%22%2C%22100026.c1%22%2C%22100026.d1%22%2C%22100029.a1%22%2C%22100032.a1%22%2C%22100032.d1%22%2C%22100032.e1%22%2C%22100032.f1%22%2C%22100032.g1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:30.486069",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%22100032.k1%22%2C%22100032.l1%22%2C%22100032.r1%22%2C%22100032.s1%22%2C%22100032.t1%22%2C%22100032.u1%22%2C%22100032.v1%22%2C%22100035.c1%22%2C%22100035.d1%22%2C%22100035.e1%22%2C%22100035.f1%22%2C%22100037.b1%22%2C%22100038.b1%22%2C%22100040.c1%22%2C%22100040.e1%22%2C%22100040.f1%22%2C%22100040.h1%22%2C%22100040.i1%22%2C%22100040.l1%22%2C%22100040.m1%22%2C%22100044.g1%22%2C%229000067.a1%22%2C%229000379.a1%22%2C%229000773.b1%22%2C%229000781.a1%22%2C%229001387.a1%22%2C%229003347.a1%22%2C%229004267.b1%22%2C%229005173.a1%22%2C%229005219.a1%22%2C%229006611.b1%22%2C%229006749.a1%22%2C%229006853.a1%22%2C%229007571.a1%22%2C%229007991.a1%22%2C%229009419.a1%22%2C%229010847.a1%22%2C%229012001.a1%22%2C%229012131.b1%22%2C%229012181.b1%22%2C%229012277.a1%22%2C%229012277.b1%22%2C%229014287.a1%22%2C%229014909.a1%22%2C%229015197.a1%22%2C%229016421.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 99,
+      "timestamp": "2026-12-21T21:19:32.589202",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%229016949.a1%22%2C%229017821.a1%22%2C%229018827.a1%22%2C%229018941.a1%22%2C%229018973.a1%22%2C%229019963.a1%22%2C%229020051.a1%22%2C%229021619.a1%22%2C%229022477.a1%22%2C%229022861.a1%22%2C%229023101.a1%22%2C%229023869.b1%22%2C%229026819.a1%22%2C%229028499.a1%22%2C%229029197.a1%22%2C%22100467.d1%22%2C%22101124.d1%22%2C%22101124.h1%22%2C%22101124.l1%22%2C%22103788.n1%22%2C%22103788.o1%22%2C%22103788.p1%22%2C%22103968.cd1%22%2C%22103968.ce1%22%2C%22103968.ck1%22%2C%22100002.a1%22%2C%22100005.c1%22%2C%22100008.a1%22%2C%22100010.a1%22%2C%22100010.b1%22%2C%22100010.c1%22%2C%22100010.d1%22%2C%22100010.e1%22%2C%22100010.f1%22%2C%22100010.j1%22%2C%22100010.k1%22%2C%22100011.a1%22%2C%22100011.b1%22%2C%22100011.c1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 99,
+      "timestamp": "2026-12-21T21:19:34.604458",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%22100011.d1%22%2C%22100011.e1%22%2C%22100014.c1%22%2C%22100014.d1%22%2C%22100014.e1%22%2C%22100015.a1%22%2C%22100016.a1%22%2C%22100016.d1%22%2C%22100016.e1%22%2C%22100016.f1%22%2C%22100016.g1%22%2C%22100016.h1%22%2C%22100016.i1%22%2C%22100016.j1%22%2C%22100016.n1%22%2C%22100016.o1%22%2C%22100017.a1%22%2C%22100020.a1%22%2C%22100020.b1%22%2C%22100022.b1%22%2C%22100022.c1%22%2C%22100022.e1%22%2C%22100023.b1%22%2C%22100023.d1%22%2C%22100026.a1%22%2C%22100026.b1%22%2C%22100026.e1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 80,
+      "timestamp": "2026-12-21T21:19:36.638778",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%22100027.a1%22%2C%22100028.a1%22%2C%22100029.b1%22%2C%22100032.b1%22%2C%22100032.c1%22%2C%22100032.i1%22%2C%22100032.j1%22%2C%22100032.m1%22%2C%22100032.o1%22%2C%229000289.a1%22%2C%229000721.a1%22%2C%229000773.a1%22%2C%229000779.a1%22%2C%229002087.a1%22%2C%229003061.a1%22%2C%229004013.a1%22%2C%229004069.a1%22%2C%229004103.a1%22%2C%229004111.a1%22%2C%229004189.a1%22%2C%229004267.a1%22%2C%229004267.c1%22%2C%229004507.a1%22%2C%229004843.a1%22%2C%229005219.b1%22%2C%229005561.a1%22%2C%229005723.a1%22%2C%229005723.b1%22%2C%229006611.a1%22%2C%229008177.a1%22%2C%229008309.a1%22%2C%229009991.a1%22%2C%229010873.a1%22%2C%229010993.b1%22%2C%229011501.a1%22%2C%229012007.a1%22%2C%229012131.a1%22%2C%229012187.a1%22%2C%229012313.a1%22%2C%229012383.a1%22%2C%229012539.a1%22%2C%229012797.a1%22%2C%229012869.a1%22%2C%229012943.a1%22%2C%229012943.b1%22%2C%229013507.a1%22%2C%229013957.a1%22%2C%229014003.a1%22%2C%229014179.a1%22%2C%22100467.c1%22%2C%22100467.e1%22%2C%22101124.g1%22%2C%22101124.k1%22%2C%22101761.f1%22%2C%22103788.g1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:40.357144",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%22103788.h1%22%2C%22103788.i1%22%2C%22103788.j1%22%2C%22103968.c1%22%2C%22433.a1%22%2C%22446.a1%22%2C%22563.a1%22%2C%22571.a1%22%2C%22643.a1%22%2C%22655.a1%22%2C%22664.a1%22%2C%22681.a1%22%2C%22707.a1%22%2C%22709.a1%22%2C%22718.a1%22%2C%22794.a1%22%2C%22817.a1%22%2C%22916.a1%22%2C%22944.a1%22%2C%22997.a1%22%2C%22997.c1%22%2C%221001.a1%22%2C%221028.a1%22%2C%221034.a1%22%2C%221058.a1%22%2C%221070.a1%22%2C%221073.a1%22%2C%221077.a1%22%2C%221088.a1%22%2C%221094.a1%22%2C%221102.a1%22%2C%221126.a1%22%2C%221132.a1%22%2C%221137.a1%22%2C%221141.a1%22%2C%221143.a1%22%2C%221147.b1%22%2C%221171.a1%22%2C%221246.a1%22%2C%221309.a1%22%2C%221324.a1%22%2C%221325.a1%22%2C%221431.a1%22%2C%221436.a1%22%2C%221443.a1%22%2C%221446.a1%22%2C%221466.b1%22%2C%221477.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 99,
+      "timestamp": "2026-12-21T21:19:43.833692",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%221480.a1%22%2C%221483.a1%22%2C%221525.a1%22%2C%221531.a1%22%2C%221534.a1%22%2C%221570.a1%22%2C%221576.a1%22%2C%221591.a1%22%2C%221594.a1%22%2C%221608.a1%22%2C%221611.a1%22%2C%221613.a1%22%2C%221615.b1%22%2C%221621.a1%22%2C%221627.a1%22%2C%221639.a1%22%2C%221641.a1%22%2C%221642.a1%22%2C%221653.a1%22%2C%221662.a1%22%2C%221664.a1%22%2C%221674.a1%22%2C%221688.a1%22%2C%221696.a1%22%2C%221696.c1%22%2C%221701.a1%22%2C%221712.b1%22%2C%221717.b1%22%2C%221732.a1%22%2C%221738.a1%22%2C%221745.a1%22%2C%221746.a1%22%2C%221748.c1%22%2C%221752.a1%22%2C%221793.a1%22%2C%221832.a1%22%2C%221856.d1%22%2C%221862.a1%22%2C%221873.a1%22%2C%221887.a1%22%2C%221888.b1%22%2C%221907.a1%22%2C%221909.a1%22%2C%221913.a1%22%2C%221917.a1%22%2C%221918.b1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:19:46.958832",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%221922.a1%22%2C%221933.a1%22%2C%221952.a1%22%2C%221957.a1%22%2C%221957.b1%22%2C%221964.a1%22%2C%222006.a1%22%2C%222007.a1%22%2C%222015.a1%22%2C%222021.a1%22%2C%222023.a1%22%2C%222027.a1%22%2C%222031.a1%22%2C%222032.a1%22%2C%222035.c1%22%2C%222038.a1%22%2C%222045.a1%22%2C%222051.a1%22%2C%222056.a1%22%2C%222059.a1%22%2C%222080.a1%22%2C%222089.a1%22%2C%222103.b1%22%2C%222117.a1%22%2C%222123.a1%22%2C%222130.a1%22%2C%222146.a1%22%2C%222152.a1%22%2C%222173.b1%22%2C%222175.b1%22%2C%222181.a1%22%2C%222215.a1%22%2C%222224.a1%22%2C%222225.a1%22%2C%222251.a1%22%2C%222253.a1%22%2C%222257.a1%22%2C%222259.a1%22%2C%222259.c1%22%2C%222265.a1%22%2C%222271.a1%22%2C%222282.a1%22%2C%222284.a1%22%2C%222299.a1%22%2C%222330.a1%22%2C%222343.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 98,
+      "timestamp": "2026-12-21T21:19:49.923237",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%222345.a1%22%2C%222350.a1%22%2C%222350.b1%22%2C%222366.a1%22%2C%222384.a1%22%2C%222388.a1%22%2C%222405.a1%22%2C%222406.b1%22%2C%222409.b1%22%2C%222424.a1%22%2C%222429.a1%22%2C%222429.b1%22%2C%222432.a1%22%2C%222433.a1%22%2C%222439.a1%22%2C%222445.a1%22%2C%222446.a1%22%2C%222451.b1%22%2C%222454.a1%22%2C%222455.a1%22%2C%222458.a1%22%2C%222458.c1%22%2C%222458.d1%22%2C%222465.a1%22%2C%222466.a1%22%2C%222474.a1%22%2C%222480.b1%22%2C%222482.a1%22%2C%222482.c1%22%2C%222492.b1%22%2C%222493.a1%22%2C%222517.a1%22%2C%222528.a1%22%2C%222534.d1%22%2C%222537.a1%22%2C%222541.c1%22%2C%222544.a1%22%2C%222548.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 99,
+      "timestamp": "2026-12-21T21:19:53.110771",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%222552.a1%22%2C%222554.b1%22%2C%222563.b1%22%2C%222574.a1%22%2C%222576.b1%22%2C%222598.a1%22%2C%222601.a1%22%2C%222611.b1%22%2C%222619.a1%22%2C%222620.c1%22%2C%222623.a1%22%2C%222624.a1%22%2C%222648.a1%22%2C%222658.a1%22%2C%222666.a1%22%2C%222666.c1%22%2C%222674.a1%22%2C%222674.b1%22%2C%222677.a1%22%2C%222678.a1%22%2C%222678.i1%22%2C%222679.a1%22%2C%222688.a1%22%2C%222710.a1%22%2C%222710.b1%22%2C%222718.a1%22%2C%2211197.a1%22%2C%2211642.a1%22%2C%2212279.a1%22%2C%2213766.a1%22%2C%2216811.a1%22%2C%2218097.a1%22%2C%2218562.a1%22%2C%2218745.a1%22%2C%2220888.a1%22%2C%2221443.a1%22%2C%2221858.a1%22%2C%2222481.b1%22%2C%2222696.a1%22%2C%2224301.a1%22%2C%2224546.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 99,
+      "timestamp": "2026-12-21T21:19:56.694925",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2224646.a1%22%2C%2225071.a1%22%2C%2225383.a1%22%2C%2225451.c1%22%2C%2225751.a1%22%2C%2226171.a1%22%2C%2226198.a1%22%2C%2226284.a1%22%2C%2226743.a1%22%2C%2227262.a1%22%2C%2227382.a1%22%2C%2227448.a1%22%2C%2227584.a1%22%2C%2227746.a1%22%2C%2227747.a1%22%2C%2227773.a1%22%2C%2227808.a1%22%2C%2228042.a1%22%2C%2228498.a1%22%2C%2228571.a1%22%2C%2229157.a1%22%2C%2230064.a1%22%2C%2230148.a1%22%2C%2230376.a1%22%2C%2230446.c1%22%2C%2230487.b1%22%2C%2230767.a1%22%2C%2230815.a1%22%2C%2231478.a1%22%2C%2231737.a1%22%2C%2231814.a1%22%2C%2232192.a1%22%2C%2232244.a1%22%2C%2232276.a1%22%2C%2232336.a1%22%2C%2233424.b1%22%2C%2233428.a1%22%2C%2233509.a1%22%2C%2233609.a1%22%2C%2233709.a1%22%2C%2233914.a1%22%2C%2234415.a1%22%2C%2234862.a1%22%2C%2235003.a1%22%2C%2235083.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:20:00.708421",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2235234.b1%22%2C%2235243.a1%22%2C%2235882.a1%22%2C%2236094.b1%22%2C%2236739.a1%22%2C%2237229.a1%22%2C%2237544.a1%22%2C%2238439.a1%22%2C%2238600.a1%22%2C%2238601.a1%22%2C%2239023.a1%22%2C%2239077.a1%22%2C%2239289.a1%22%2C%2239883.a1%22%2C%2240331.a1%22%2C%2240929.a1%22%2C%2241001.a1%22%2C%2241107.a1%22%2C%2241406.a1%22%2C%2241775.a1%22%2C%2241785.a1%22%2C%2241933.a1%22%2C%2242093.a1%22%2C%2242153.a1%22%2C%2242190.a1%22%2C%2242264.a1%22%2C%2242384.a1%22%2C%2242526.a1%22%2C%2242528.a1%22%2C%2242584.a1%22%2C%2243556.a1%22%2C%2243669.a1%22%2C%2243730.a1%22%2C%2243976.a1%22%2C%2244012.a1%22%2C%2244233.a1%22%2C%2244409.a1%22%2C%2244755.a1%22%2C%2244755.b1%22%2C%2244794.b1%22%2C%2244860.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 100,
+      "timestamp": "2026-12-21T21:20:03.988969",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2244869.a1%22%2C%2245123.a1%22%2C%2245352.a1%22%2C%2245985.a1%22%2C%2246024.a1%22%2C%2246222.a1%22%2C%2246307.a1%22%2C%2246462.a1%22%2C%2246672.a1%22%2C%2246896.a1%22%2C%2247087.a1%22%2C%2247440.a1%22%2C%2247453.a1%22%2C%2247696.a1%22%2C%2247976.a1%22%2C%2248272.a1%22%2C%2248434.a1%22%2C%2248444.a1%22%2C%2248734.a1%22%2C%2248746.a1%22%2C%2248856.a1%22%2C%2249183.a1%22%2C%2249259.a1%22%2C%2249411.a1%22%2C%2249626.a1%22%2C%2249648.a1%22%2C%2249831.a1%22%2C%2250029.a1%22%2C%2250121.a1%22%2C%2250360.a1%22%2C%2250382.b1%22%2C%2250744.a1%22%2C%2250862.a1%22%2C%2251034.a1%22%2C%2251052.a1%22%2C%2251065.a1%22%2C%2251094.a1%22%2C%2251317.a1%22%2C%2251536.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 99,
+      "timestamp": "2026-12-21T21:20:06.403474",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2251822.a1%22%2C%2251962.a1%22%2C%2252013.a1%22%2C%2252158.a1%22%2C%2252277.b1%22%2C%2252396.a1%22%2C%2253022.a1%22%2C%2253083.a1%22%2C%2253122.a1%22%2C%2253237.a1%22%2C%2253238.a1%22%2C%2253461.a1%22%2C%2253486.b1%22%2C%2253916.a1%22%2C%2253926.c1%22%2C%2253957.a1%22%2C%2254489.b1%22%2C%2254512.a1%22%2C%2255064.a1%22%2C%2255783.b1%22%2C%2255846.a1%22%2C%2255935.a1%22%2C%2256052.a1%22%2C%2256441.b1%22%2C%2256982.a1%22%2C%2256982.b1%22%2C%2258397.a1%22%2C%2258739.a1%22%2C%2258774.a1%22%2C%2258939.a1%22%2C%2259111.a1%22%2C%2259450.a1%22%2C%2259614.a1%22%2C%2259704.b1%22%2C%2259936.a1%22%2C%2260055.b1%22%2C%2260128.a1%22%2C%2260215.a1%22%2C%2260296.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 89,
+      "timestamp": "2026-12-21T21:20:09.317285",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2260803.b1%22%2C%2260892.a1%22%2C%2261025.a1%22%2C%2261075.a1%22%2C%2261229.a1%22%2C%2261376.c1%22%2C%2261504.a1%22%2C%2261598.b1%22%2C%2261651.a1%22%2C%2261672.a1%22%2C%2261805.a1%22%2C%2261826.c1%22%2C%2261839.a1%22%2C%2261886.b1%22%2C%2261995.a1%22%2C%2262078.a1%22%2C%2262168.b1%22%2C%2262246.a1%22%2C%2262282.b1%22%2C%2262319.b1%22%2C%2262546.a1%22%2C%22501029.a1%22%2C%22545723.a1%22%2C%22602461.a1%22%2C%22797611.a1%22%2C%22812011.a1%22%2C%22887657.a1%22%2C%22953243.a1%22%2C%221000033.a1%22%2C%221129211.a1%22%2C%221241437.a1%22%2C%221321589.a1%22%2C%221549501.a1%22%2C%221736437.a1%22%2C%221740197.a1%22%2C%221764029.a1%22%2C%222184811.a1%22%2C%222216309.a1%22%2C%222609963.a1%22%2C%222614763.a1%22%2C%222697179.a1%22%2C%223001421.a1%22%2C%223254773.a1%22%2C%223261221.a1%22%2C%223280363.a1%22%2C%223349097.a1%22%2C%223525883.a1%22%2C%223643883.a1%22%2C%223651607.a1%22%2C%223744737.a1%22%2C%223806051.a1%22%2C%224032949.a1%22%2C%224036069.c1%22%2C%224077611.a1%22%2C%224092701.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 55,
+      "timestamp": "2026-12-21T21:20:11.717476",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%224225973.a1%22%2C%224248019.a1%22%2C%224258363.a1%22%2C%224343629.a1%22%2C%224459157.a1%22%2C%224513931.a1%22%2C%224573691.a1%22%2C%224592017.a1%22%2C%224695371.a1%22%2C%224732603.a1%22%2C%224839157.a1%22%2C%224883953.a1%22%2C%224953023.a1%22%2C%225031193.a1%22%2C%225097403.a1%22%2C%225235679.a1%22%2C%225256283.a1%22%2C%225304331.a1%22%2C%225366539.a1%22%2C%225388869.a1%22%2C%225830271.a1%22%2C%226267083.a1%22%2C%226331289.a1%22%2C%226489179.a1%22%2C%226615361.a1%22%2C%226654059.a1%22%2C%227428599.a1%22%2C%227555049.a1%22%2C%227849643.a1%22%2C%227852171.a1%22%2C%227873589.a1%22%2C%228047771.a1%22%2C%228106181.a1%22%2C%228167051.a1%22%2C%228300197.a1%22%2C%228397097.a1%22%2C%228436397.a1%22%2C%228718803.a1%22%2C%228929111.a1%22%2C%229019973.a1%22%2C%229058057.a1%22%2C%229126869.a1%22%2C%229417157.a1%22%2C%229518219.a1%22%2C%229640549.a1%22%2C%229704491.a1%22%2C%229809419.a1%22%2C%229934411.a1%22%2C%2210257083.a1%22%2C%2210424663.a1%22%2C%2210537957.a1%22%2C%2210610357.a1%22%2C%2210856359.a1%22%2C%2210861307.b1%22%2C%2210985851.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 55,
+      "timestamp": "2026-12-21T21:20:14.406680",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2211145619.a1%22%2C%2211193251.a1%22%2C%2211287343.a1%22%2C%2211365037.a1%22%2C%2211448979.a1%22%2C%2211588939.a1%22%2C%2211914247.a1%22%2C%2211919067.a1%22%2C%2212090283.a1%22%2C%2212226297.a1%22%2C%2212307781.a1%22%2C%2212307957.a1%22%2C%2212573971.a1%22%2C%2212655567.a1%22%2C%2212671819.a1%22%2C%2212737903.a1%22%2C%2212924089.d1%22%2C%2213051657.a1%22%2C%2213176629.a1%22%2C%2213489667.a1%22%2C%2213502647.a1%22%2C%2213664309.a1%22%2C%2213822847.a1%22%2C%2213866283.a1%22%2C%2213968341.a1%22%2C%2213971941.a1%22%2C%2214059457.a1%22%2C%2214224757.a1%22%2C%2214377931.a1%22%2C%2214630683.a1%22%2C%2214718871.a1%22%2C%2214838277.a1%22%2C%2215161219.a1%22%2C%2215176897.a1%22%2C%2215268811.a1%22%2C%2215516071.a1%22%2C%2215558901.a1%22%2C%2215607877.a1%22%2C%2215709877.a1%22%2C%2215869963.a1%22%2C%2215873397.a1%22%2C%2216037071.a1%22%2C%2216087157.a1%22%2C%2216146401.a1%22%2C%2216165717.a1%22%2C%2216331309.a1%22%2C%2216482097.b1%22%2C%2216499089.a1%22%2C%2216517209.a1%22%2C%2216690103.a1%22%2C%2216696709.a1%22%2C%2216704839.a1%22%2C%2216798283.a1%22%2C%2216916281.a1%22%2C%2217157599.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 55,
+      "timestamp": "2026-12-21T21:20:16.888699",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2217246657.a1%22%2C%2217471843.a1%22%2C%2217482111.a1%22%2C%2217495957.a1%22%2C%2217622277.a1%22%2C%2217778869.a1%22%2C%2217819189.a1%22%2C%2217893429.a1%22%2C%2218000757.a1%22%2C%2218003691.a1%22%2C%2218532219.a1%22%2C%2218626999.a1%22%2C%2218655349.a1%22%2C%2218742463.a1%22%2C%2218754517.a1%22%2C%2218803429.a1%22%2C%2218830213.a1%22%2C%2218912811.a1%22%2C%2218918749.a1%22%2C%2219022651.a1%22%2C%2219451989.a1%22%2C%2219725077.a1%22%2C%2219802683.a1%22%2C%2219983377.b1%22%2C%2220192693.a1%22%2C%2220252051.a1%22%2C%2220256029.a1%22%2C%2220301877.a1%22%2C%2220305013.a1%22%2C%2220907941.a1%22%2C%2221186041.a1%22%2C%2221234667.a1%22%2C%2221278483.a1%22%2C%2221324203.a1%22%2C%2221443717.a1%22%2C%2221484997.a1%22%2C%2221559843.a1%22%2C%2221758651.a1%22%2C%2221856741.a1%22%2C%2221945389.a1%22%2C%2221952519.a1%22%2C%2222001797.a1%22%2C%2222026253.a1%22%2C%2222155163.a1%22%2C%2222471237.a1%22%2C%2222529099.a1%22%2C%2222652821.b1%22%2C%2223424371.a1%22%2C%2223443507.a1%22%2C%2223447917.a1%22%2C%2223459531.a1%22%2C%2223537659.a1%22%2C%2223761201.a1%22%2C%2223802083.a1%22%2C%2223845397.a1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    },
+    {
+      "rows": 1,
+      "timestamp": "2026-12-21T21:20:18.904585",
+      "url": "https://www.lmfdb.org/api/ec_localdata/?_format=json&lmfdb_label=py%7B%22%24in%22%3A%5B%2223854741.c1%22%5D%7D&_fields=lmfdb_label%2Cprime%2Croot_number&_sort=lmfdb_label%2Cprime"
+    }
+  ]
+}

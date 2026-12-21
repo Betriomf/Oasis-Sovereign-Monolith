@@ -17,6 +17,15 @@ Recent work on Hasse principles for K3 and Kummer surfaces (`arXiv:2612.02859v1`
 
 > **Methodological Note (In-Sample vs. Out-of-Sample):** The initial RMSE comparison between linear $\ln N$ and Brumer-type $\ln N / \ln \ln N$ scaling was performed *in-sample* on 6 record curves (`r = 1..6`). It serves only as an exploratory indicator; the decisive falsification test is the pre-registered *out-of-sample* audit against the LMFDB API (`scripts/fetch_lmfdb_bsd_audit.py`).
 
+
+## 2b. Out-of-Sample LMFDB Stress-Test (`vault/lmfdb_curves.csv`, 800 curves)
+- **Dataset SHA-256:** `9eb9303a69ce66667b3cd5b0b4c8e2e58ce2ba9f24df26750a0c997a271bcb10`
+- **Envelope ($r \le 0.4338 \ln N$):** **`CONFIRMADO`** (violations: `0/800`)
+- **Max $\kappa = r/\ln N$ by CM:** `{'non-CM': 0.3294, 'CM': 0.0868}`
+- **Max $\kappa = r/\ln N$ by root number $w(E)$:** `{'1': 0.3294, '-1': 0.3218}`
+- **Max $\kappa = r/\ln N$ by torsion (top):** `{'[]': 0.3294, '[2]': 0.286, '[3]': 0.2656, '[4]': 0.0869}`
+- **Caveats & Coverage:** Curves represent one member per LMFDB isogeny class (`lmfdb_number=1`) excluding preliminary pilot conductors. LMFDB coverage is incomplete above published complete conductor bounds (all rank-4 rows lie above `500,000`). CM curves in this sample occur only in rank 0/1 controls, so no claims are made about CM behavior at higher ranks. Root numbers were pulled from `ec_localdata` and cross-checked against analytic rank parity.
+
 ## 3. Group-Theoretic & Galois Decomposition (Roadmap for LMFDB Scaling)
 Rather than fitting a single global constant across heterogeneous curves, the next pre-registered LMFDB audit will stratify $\kappa(N) = r/\ln N$ by:
 1. **Mordell–Weil torsion subgroup** $E(\mathbb{Q})_{\text{tors}}$ (15 finite groups by Mazur's theorem).
