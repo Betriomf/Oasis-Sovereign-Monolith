@@ -7,7 +7,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from scripts.oasis_fiscal_cleaner import clean_ocr_text, parse_num, validate_invoice
+from scripts.oasis_fiscal_cleaner import clean_ocr_text, canonicalize_invoice_line, parse_num, validate_invoice
 
 OLLAMA_URL = "http://127.0.0.1:11434/api/generate"
 MODELS = ["oasis-sovereign:1.5b", "oasis-flash:0.5b"]
@@ -42,7 +42,7 @@ def eval_model(model: str) -> dict:
     latencies = []
     rows = []
     for inv in INVOICES:
-        cleaned = clean_ocr_text(inv["raw"])
+        cleaned = canonicalize_invoice_line(inv["raw"])
         prompt = ONE_SHOT.replace("{text}", cleaned)
         payload = {
             "model": model,

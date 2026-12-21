@@ -35,6 +35,25 @@ def validate_invoice(obj: dict, tol: float = 0.01) -> dict:
     )
     return {"base_imponible": b, "iva_eur": i, "irpf_eur": r, "total_eur": t, "cuadra": ok}
 
+
+def canonicalize_invoice_line(raw: str) -> str:
+    """Limpia OCR, normaliza importes y reordena a: BASE | IVA | IRPF | TOTAL."""
+    s = clean_ocr_text(raw)
+    patterns = {
+        "BASE IMPONIBLE": r"(?:BASE\s*IMPONIBLE|Subtotal\s*Base|Importe\s*Base|BASE)\s*:?\s*([+-]?[\d.,]+)",
+        "IVA": r"(?:Cuota\s*IVA|IVA)\s*(?:\([^)]*\)|\d+%)?\s*:?\s*([+-]?[\d.,]+)",
+        "IRPF": r"(?:Retenci[oó]n\s*IRPF|Ret\.\s*IRPF|IRPF)\s*(?:\([^)]*\)|\d+%)?\s*:?\s*([+-]?[\d.,]+)",
+        "TOTAL": r"(?:TOTAL\s*L[ÍI]QUIDO|TOTAL\s*A\s*PAGAR|TOTAL\s*FACTURA|TOTAL)\s*:?\s*([+-]?[\d.,]+)",
+    }
+    parts = []
+    for label, pat in patterns.items():
+        m = re.search(pat, s, flags=re.I)
+        if m:
+            num = parse_num(m.group(1))
+            if num is not None:
+                parts.append(f"{label}: {num:.2f} EUR")
+    return " | ".join(parts) if len(parts) >= 3 else s
+
 if __name__ == "__main__":
     sample = "BASE\nIMPONlBLE: 45O,00 EUR | IVA (21%): +94,5O €\nIRPF (15%): -67,50 EUR | TOTAL\nLIQUIDO: 477,00 €"
     print("Limpio:", clean_ocr_text(sample))
