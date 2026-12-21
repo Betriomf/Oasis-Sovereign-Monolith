@@ -12,34 +12,16 @@
     "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
   },
   {
-    "id": "viking_seed_navier_stokes_proof",
-    "fuente": "vault/viking_seed/navier_stokes_proof.md",
+    "id": "viking_seed_bitacora_diaria",
+    "fuente": "vault/viking_seed/bitacora_diaria.md",
     "categoria": "resumen_verificado",
-    "contenido": "# NAVIER-STOKES SOVEREIGN PROOF\n- **Author:** Mariano Panzano Caballé\n- **Hardware Node:** MacBookAir8,2\n- **Efficiency Validated:** 130.60%\n- **DOI:** 10.5281/zenodo.19359956\n- **Source File:** `Navier_Stokes_Final_Proof.md`\n- **SHA-256:** `a1198890aa75801ecdbcccbd9f5c514c930586082af27bc0e48e95fcf5803ad4`"
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
   },
   {
-    "id": "viking_seed_oasis_resumen",
-    "fuente": "vault/viking_seed/oasis_resumen.md",
+    "id": "viking_seed_changelog_dic2026",
+    "fuente": "vault/viking_seed/changelog_dic2026.md",
     "categoria": "resumen_verificado",
-    "contenido": "# Oasis Sovereign Monolith — Resumen de Arquitectura\n- **Motor local:** Ollama en `127.0.0.1:11434` con `num_thread=4` y `repeat_penalty=1.1`.\n- **Proxy RAG + Seguridad:** `127.0.0.1:11435` (`scripts/oasis_sovereign_proxy.py`) con filtro regex determinista **Shannon-Guard**.\n- **CLI de consulta:** `/usr/local/bin/ask`.\n- **Zenodo v2.5.0 DOI:** `10.5281/zenodo.25257186` (`https://zenodo.org/record/25257186`)."
-  },
-  {
-    "id": "viking_seed_ovrp_reglas_y_resultados",
-    "fuente": "vault/viking_seed/ovrp_reglas_y_resultados.md",
-    "categoria": "resumen_verificado",
-    "contenido": "# Reglas OVRP v2.1 y Resultados Auditados (.ots en Bitcoin)\n- **Ablación IRPF (20 facturas multi-línea, 10 bloques disjuntos, `oasis-crm:1.5b`):**\n  - Zero-shot: `0/20` (0.0%)\n  - 1-shot (texto completo): `17/20` (85.0%, 4388.5 ms)\n  - Pre-parseo determinista + 1-shot: `20/20` (100.0%, 3470.5 ms) -> **`CONFIRMADO`** (`IC95 [0.009901, 0.009901]`).\n  - Nota: `0.25` es el umbral (`threshold`), no la precisión.\n- **Comparativa 6 modelos IRPF (pre-parseo + 1-shot):** `oasis-sovereign:1.5b` (20/20, 3505.0 ms), `aether:1.5b` (20/20, 3515.7 ms), `oasis-flash:0.5b` (20/20, 3601.4 ms), `oasis-crm:1.5b` (20/20, 3772.2 ms), `aether:fast` (19/20), `Qwen2.5-0.5B-Instruct-V-CORE-L1` (0/20).\n- **Estrés OCR ruidoso con saneador regex:** `oasis-sovereign:1.5b` sube de 12/20 (60%) a 17/20 (85%); `oasis-flash:0.5b` sube de 11/20 (55%) a 18/20 (90%)."
-  },
-  {
-    "id": "resumen_irpf_ablation_verificado",
-    "fuente": "vault/facturas_irpf_ablation_result.json",
-    "categoria": "resumen_verificado",
-    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
-  },
-  {
-    "id": "resumen_facturas_6models_verificado",
-    "fuente": "vault/facturas_es_6models_result.json",
-    "categoria": "resumen_verificado",
-    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+    "contenido": "# CHANGELOG — Oasis Sovereign Monolith (Diciembre 2026)\n\nConsolidación de los hitos verificados entre el 1 y el 18 de diciembre de 2026 (rama `main`).\n\n## Segunda quincena (14–18 de diciembre de 2026)\n\n- **Ablación IRPF `20/20 CONFIRMADO` (`e3039e7`):** En `oasis-crm:1.5b` (10 bloques disjuntos, `format=\"json\"`, $T=0.236$, `num_thread=4`, `repeat_penalty=1.1`), el paso de *zero-shot* (`0/20`) a *1-shot* (`17/20`, 4388.5 ms) y **pre-parseo determinista + 1-shot (`20/20`, 3470.5 ms)** obtuvo veredicto OVRP v2.1 **`CONFIRMADO`** (`IC 95 % [0.009901, 0.009901]`).\n- **Comparativa de 6 modelos locales en IRPF (`cb2c2fa`):** Con pre-parseo determinista + 1-shot, `oasis-sovereign:1.5b` (3505.0 ms), `aether:1.5b` (3515.7 ms), **`oasis-flash:0.5b` (3601.4 ms)** y `oasis-crm:1.5b` (3772.2 ms) lograron `20/20`; `aether:fast` `19/20`; `Qwen2.5-0.5B-Instruct-V-CORE-L1` `0/20`.\n- **Estrés OCR ruidoso (`1b74088`):** El saneador regex `clean_ocr_text()` (erratas `O`/`0`, `l`/`1`, saltos partidos) subió a `oasis-sovereign:1.5b` de `12/20` (60 %) a `17/20` (85 %) y a `oasis-flash:0.5b` de `11/20` (55 %) a `18/20` (90 %).\n- **Zenodo v2.5.0 (`10.5281/zenodo.25257186`):** Paquete reproducible `oasis_pilar370_ovrp_v2_5_zenodo.zip` (46 KB, 42 archivos con `SHA256SUMS.txt`), sincronizado en `README.md`, `.tex`, `.md` y Hugging Face Space (`Betriomf/oasis-sovereign-terminal`).\n- **26 recibos OpenTimestamps anclados en Bitcoin (`4af42d3`, `9e2a516`):** Ejecución de `ots upgrade` (`Success! Timestamp complete`) e informe en `vault/ots_audit_report.md`.\n- **PyPI `ovrp-audit` v0.2.1 y GitHub Actions (`7d91bf4`, `49895a4`):** Intervalos *bootstrap* al 95 %, informes en Markdown y auditoría automática de la ablación IRPF en `.github/workflows/ovrp-audit.yml`.\n- **Memoria RAG Nivel 0 y atajo determinista (`f8d4dd4`, `9e2a516`, `43faf68`, `bde338f`):** Indexación prioritaria (`+10`) de `vault/viking_seed/*.md` (`navier_stokes_proof.md`, `oasis_resumen.md`, `ovrp_reglas_y_resultados.md`, 454 fragmentos) y atajo regex `extract_metadata_literal()` en `scripts/oasis_sovereign_proxy.py` para devolver DOI y SHA-256 literales.\n- **Modelfiles y manuscrito LaTeX (`e3039e7`, `49895a4`, `b8d2953`):** Reparación de `FROM` en `Modelfile_Aether` (`FROM oasis-sovereign:1.5b`) y actualización de `papers/pilar370_ovrp_v2_5_paper.tex` + `papers/arxiv_pilar370_v2_5.tar.gz`.\n\n## Primera quincena (1–13 de diciembre de 2026 — 112 commits)\n\n1. **Motor de verificación OVRP v2 → v2.5 (`b603ef7`, `d67dc97`):** Endurecimiento de 6 puntos, prueba formal en Lean 4 (`OVRP_Gate_Soundness.lean`) y publicación en PyPI (`ovrp-audit v0.1.0`, AGPL-3.0-only).\n2. **Mapa empírico de 18 regímenes en Zenodo v2.4.0 (`241015f`, `aeb942d`, `17e5025`):** Estudio consolidado en `10.5281/zenodo.25070889` y compendium de 31 DOIs (`29aab15`).\n3. **Microkernel C99 sub-nanosegundo (`5868e43`, `59cceb3`, `cac4dc6`):** `0.357–0.701 ns/op` (`~1806x` vs Python), puente `liboasis_kernel.dylib` y Zenodo v2.3.0 (`10.5281/zenodo.24974430`).\n4. **Paquete `oasis-golden-pace` en PyPI con OIDC (`2009d6c`, `e99c768`, `160dd07`):** Verificador SHA-256, ABI y despliegue automático por Trusted Publishing (v0.1.1).\n5. **Batería de estrés en red real, UDP y k6 (`1ef8250`, `220a201`, `7c7826c`, `d1b2590`):** Tormentas UDP macOS, DNS Anycast intercalado, k6 hasta 2.000 VUs y túnel HTTPS inverso (500 VUs).\n6. **Trilogía Fisher-Rao y rutas A/B/C (`673ea96`, `4b3f0ba`, `aac2bd9`):** Pruebas en Lean 4, auditorías Pantheon+SH0ES y DOIs `24907380`, `24907381`, `24907997`.\n7. **Suavizador cuaterniónico SLERP en $S^3$ (`430d82f`, `eb09bbf`, `3283355`):** `liboasis_quat.dylib` (`12.24 µs/llamada`, `~0.11 %` CPU) y navegador VFS (`2a4840a`).\n8. **Papers 55–65 (`1d96bb5` → `f6447dc` + `paper65`):** Publicados en Zenodo y sellados en Bitcoin.\n9. **Agente Hermes y Terminal Web v22.6 → v23.0 (`17da9d2`, `0cdaa67`, `b76c267`):** HUD limpio, descubrimiento local en Ollama, manifiesto Mailflare y Pilar 370 ($T=0.236$).\n10. **Higiene de seguridad (`bc27404`, `67cc4d3`):** Retirada de datos sensibles fuera del repo público y redacción de IBAN antes de Zenodo v2.3.0."
   },
   {
     "id": "viking_seed_navier_stokes_proof",
@@ -72,6 +54,18 @@
     "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
   },
   {
+    "id": "viking_seed_bitacora_diaria",
+    "fuente": "vault/viking_seed/bitacora_diaria.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
+  },
+  {
+    "id": "viking_seed_changelog_dic2026",
+    "fuente": "vault/viking_seed/changelog_dic2026.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# CHANGELOG — Oasis Sovereign Monolith (Diciembre 2026)\n\nConsolidación de los hitos verificados entre el 1 y el 18 de diciembre de 2026 (rama `main`).\n\n## Segunda quincena (14–18 de diciembre de 2026)\n\n- **Ablación IRPF `20/20 CONFIRMADO` (`e3039e7`):** En `oasis-crm:1.5b` (10 bloques disjuntos, `format=\"json\"`, $T=0.236$, `num_thread=4`, `repeat_penalty=1.1`), el paso de *zero-shot* (`0/20`) a *1-shot* (`17/20`, 4388.5 ms) y **pre-parseo determinista + 1-shot (`20/20`, 3470.5 ms)** obtuvo veredicto OVRP v2.1 **`CONFIRMADO`** (`IC 95 % [0.009901, 0.009901]`).\n- **Comparativa de 6 modelos locales en IRPF (`cb2c2fa`):** Con pre-parseo determinista + 1-shot, `oasis-sovereign:1.5b` (3505.0 ms), `aether:1.5b` (3515.7 ms), **`oasis-flash:0.5b` (3601.4 ms)** y `oasis-crm:1.5b` (3772.2 ms) lograron `20/20`; `aether:fast` `19/20`; `Qwen2.5-0.5B-Instruct-V-CORE-L1` `0/20`.\n- **Estrés OCR ruidoso (`1b74088`):** El saneador regex `clean_ocr_text()` (erratas `O`/`0`, `l`/`1`, saltos partidos) subió a `oasis-sovereign:1.5b` de `12/20` (60 %) a `17/20` (85 %) y a `oasis-flash:0.5b` de `11/20` (55 %) a `18/20` (90 %).\n- **Zenodo v2.5.0 (`10.5281/zenodo.25257186`):** Paquete reproducible `oasis_pilar370_ovrp_v2_5_zenodo.zip` (46 KB, 42 archivos con `SHA256SUMS.txt`), sincronizado en `README.md`, `.tex`, `.md` y Hugging Face Space (`Betriomf/oasis-sovereign-terminal`).\n- **26 recibos OpenTimestamps anclados en Bitcoin (`4af42d3`, `9e2a516`):** Ejecución de `ots upgrade` (`Success! Timestamp complete`) e informe en `vault/ots_audit_report.md`.\n- **PyPI `ovrp-audit` v0.2.1 y GitHub Actions (`7d91bf4`, `49895a4`):** Intervalos *bootstrap* al 95 %, informes en Markdown y auditoría automática de la ablación IRPF en `.github/workflows/ovrp-audit.yml`.\n- **Memoria RAG Nivel 0 y atajo determinista (`f8d4dd4`, `9e2a516`, `43faf68`, `bde338f`):** Indexación prioritaria (`+10`) de `vault/viking_seed/*.md` (`navier_stokes_proof.md`, `oasis_resumen.md`, `ovrp_reglas_y_resultados.md`, 454 fragmentos) y atajo regex `extract_metadata_literal()` en `scripts/oasis_sovereign_proxy.py` para devolver DOI y SHA-256 literales.\n- **Modelfiles y manuscrito LaTeX (`e3039e7`, `49895a4`, `b8d2953`):** Reparación de `FROM` en `Modelfile_Aether` (`FROM oasis-sovereign:1.5b`) y actualización de `papers/pilar370_ovrp_v2_5_paper.tex` + `papers/arxiv_pilar370_v2_5.tar.gz`.\n\n## Primera quincena (1–13 de diciembre de 2026 — 112 commits)\n\n1. **Motor de verificación OVRP v2 → v2.5 (`b603ef7`, `d67dc97`):** Endurecimiento de 6 puntos, prueba formal en Lean 4 (`OVRP_Gate_Soundness.lean`) y publicación en PyPI (`ovrp-audit v0.1.0`, AGPL-3.0-only).\n2. **Mapa empírico de 18 regímenes en Zenodo v2.4.0 (`241015f`, `aeb942d`, `17e5025`):** Estudio consolidado en `10.5281/zenodo.25070889` y compendium de 31 DOIs (`29aab15`).\n3. **Microkernel C99 sub-nanosegundo (`5868e43`, `59cceb3`, `cac4dc6`):** `0.357–0.701 ns/op` (`~1806x` vs Python), puente `liboasis_kernel.dylib` y Zenodo v2.3.0 (`10.5281/zenodo.24974430`).\n4. **Paquete `oasis-golden-pace` en PyPI con OIDC (`2009d6c`, `e99c768`, `160dd07`):** Verificador SHA-256, ABI y despliegue automático por Trusted Publishing (v0.1.1).\n5. **Batería de estrés en red real, UDP y k6 (`1ef8250`, `220a201`, `7c7826c`, `d1b2590`):** Tormentas UDP macOS, DNS Anycast intercalado, k6 hasta 2.000 VUs y túnel HTTPS inverso (500 VUs).\n6. **Trilogía Fisher-Rao y rutas A/B/C (`673ea96`, `4b3f0ba`, `aac2bd9`):** Pruebas en Lean 4, auditorías Pantheon+SH0ES y DOIs `24907380`, `24907381`, `24907997`.\n7. **Suavizador cuaterniónico SLERP en $S^3$ (`430d82f`, `eb09bbf`, `3283355`):** `liboasis_quat.dylib` (`12.24 µs/llamada`, `~0.11 %` CPU) y navegador VFS (`2a4840a`).\n8. **Papers 55–65 (`1d96bb5` → `f6447dc` + `paper65`):** Publicados en Zenodo y sellados en Bitcoin.\n9. **Agente Hermes y Terminal Web v22.6 → v23.0 (`17da9d2`, `0cdaa67`, `b76c267`):** HUD limpio, descubrimiento local en Ollama, manifiesto Mailflare y Pilar 370 ($T=0.236$).\n10. **Higiene de seguridad (`bc27404`, `67cc4d3`):** Retirada de datos sensibles fuera del repo público y redacción de IBAN antes de Zenodo v2.3.0."
+  },
+  {
     "id": "viking_seed_navier_stokes_proof",
     "fuente": "vault/viking_seed/navier_stokes_proof.md",
     "categoria": "resumen_verificado",
@@ -100,6 +94,60 @@
     "fuente": "vault/facturas_es_6models_result.json",
     "categoria": "resumen_verificado",
     "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "viking_seed_bitacora_diaria",
+    "fuente": "vault/viking_seed/bitacora_diaria.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
+  },
+  {
+    "id": "viking_seed_changelog_dic2026",
+    "fuente": "vault/viking_seed/changelog_dic2026.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# CHANGELOG — Oasis Sovereign Monolith (Diciembre 2026)\n\nConsolidación de los hitos verificados entre el 1 y el 18 de diciembre de 2026 (rama `main`).\n\n## Segunda quincena (14–18 de diciembre de 2026)\n\n- **Ablación IRPF `20/20 CONFIRMADO` (`e3039e7`):** En `oasis-crm:1.5b` (10 bloques disjuntos, `format=\"json\"`, $T=0.236$, `num_thread=4`, `repeat_penalty=1.1`), el paso de *zero-shot* (`0/20`) a *1-shot* (`17/20`, 4388.5 ms) y **pre-parseo determinista + 1-shot (`20/20`, 3470.5 ms)** obtuvo veredicto OVRP v2.1 **`CONFIRMADO`** (`IC 95 % [0.009901, 0.009901]`).\n- **Comparativa de 6 modelos locales en IRPF (`cb2c2fa`):** Con pre-parseo determinista + 1-shot, `oasis-sovereign:1.5b` (3505.0 ms), `aether:1.5b` (3515.7 ms), **`oasis-flash:0.5b` (3601.4 ms)** y `oasis-crm:1.5b` (3772.2 ms) lograron `20/20`; `aether:fast` `19/20`; `Qwen2.5-0.5B-Instruct-V-CORE-L1` `0/20`.\n- **Estrés OCR ruidoso (`1b74088`):** El saneador regex `clean_ocr_text()` (erratas `O`/`0`, `l`/`1`, saltos partidos) subió a `oasis-sovereign:1.5b` de `12/20` (60 %) a `17/20` (85 %) y a `oasis-flash:0.5b` de `11/20` (55 %) a `18/20` (90 %).\n- **Zenodo v2.5.0 (`10.5281/zenodo.25257186`):** Paquete reproducible `oasis_pilar370_ovrp_v2_5_zenodo.zip` (46 KB, 42 archivos con `SHA256SUMS.txt`), sincronizado en `README.md`, `.tex`, `.md` y Hugging Face Space (`Betriomf/oasis-sovereign-terminal`).\n- **26 recibos OpenTimestamps anclados en Bitcoin (`4af42d3`, `9e2a516`):** Ejecución de `ots upgrade` (`Success! Timestamp complete`) e informe en `vault/ots_audit_report.md`.\n- **PyPI `ovrp-audit` v0.2.1 y GitHub Actions (`7d91bf4`, `49895a4`):** Intervalos *bootstrap* al 95 %, informes en Markdown y auditoría automática de la ablación IRPF en `.github/workflows/ovrp-audit.yml`.\n- **Memoria RAG Nivel 0 y atajo determinista (`f8d4dd4`, `9e2a516`, `43faf68`, `bde338f`):** Indexación prioritaria (`+10`) de `vault/viking_seed/*.md` (`navier_stokes_proof.md`, `oasis_resumen.md`, `ovrp_reglas_y_resultados.md`, 454 fragmentos) y atajo regex `extract_metadata_literal()` en `scripts/oasis_sovereign_proxy.py` para devolver DOI y SHA-256 literales.\n- **Modelfiles y manuscrito LaTeX (`e3039e7`, `49895a4`, `b8d2953`):** Reparación de `FROM` en `Modelfile_Aether` (`FROM oasis-sovereign:1.5b`) y actualización de `papers/pilar370_ovrp_v2_5_paper.tex` + `papers/arxiv_pilar370_v2_5.tar.gz`.\n\n## Primera quincena (1–13 de diciembre de 2026 — 112 commits)\n\n1. **Motor de verificación OVRP v2 → v2.5 (`b603ef7`, `d67dc97`):** Endurecimiento de 6 puntos, prueba formal en Lean 4 (`OVRP_Gate_Soundness.lean`) y publicación en PyPI (`ovrp-audit v0.1.0`, AGPL-3.0-only).\n2. **Mapa empírico de 18 regímenes en Zenodo v2.4.0 (`241015f`, `aeb942d`, `17e5025`):** Estudio consolidado en `10.5281/zenodo.25070889` y compendium de 31 DOIs (`29aab15`).\n3. **Microkernel C99 sub-nanosegundo (`5868e43`, `59cceb3`, `cac4dc6`):** `0.357–0.701 ns/op` (`~1806x` vs Python), puente `liboasis_kernel.dylib` y Zenodo v2.3.0 (`10.5281/zenodo.24974430`).\n4. **Paquete `oasis-golden-pace` en PyPI con OIDC (`2009d6c`, `e99c768`, `160dd07`):** Verificador SHA-256, ABI y despliegue automático por Trusted Publishing (v0.1.1).\n5. **Batería de estrés en red real, UDP y k6 (`1ef8250`, `220a201`, `7c7826c`, `d1b2590`):** Tormentas UDP macOS, DNS Anycast intercalado, k6 hasta 2.000 VUs y túnel HTTPS inverso (500 VUs).\n6. **Trilogía Fisher-Rao y rutas A/B/C (`673ea96`, `4b3f0ba`, `aac2bd9`):** Pruebas en Lean 4, auditorías Pantheon+SH0ES y DOIs `24907380`, `24907381`, `24907997`.\n7. **Suavizador cuaterniónico SLERP en $S^3$ (`430d82f`, `eb09bbf`, `3283355`):** `liboasis_quat.dylib` (`12.24 µs/llamada`, `~0.11 %` CPU) y navegador VFS (`2a4840a`).\n8. **Papers 55–65 (`1d96bb5` → `f6447dc` + `paper65`):** Publicados en Zenodo y sellados en Bitcoin.\n9. **Agente Hermes y Terminal Web v22.6 → v23.0 (`17da9d2`, `0cdaa67`, `b76c267`):** HUD limpio, descubrimiento local en Ollama, manifiesto Mailflare y Pilar 370 ($T=0.236$).\n10. **Higiene de seguridad (`bc27404`, `67cc4d3`):** Retirada de datos sensibles fuera del repo público y redacción de IBAN antes de Zenodo v2.3.0."
+  },
+  {
+    "id": "viking_seed_navier_stokes_proof",
+    "fuente": "vault/viking_seed/navier_stokes_proof.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# NAVIER-STOKES SOVEREIGN PROOF\n- **Author:** Mariano Panzano Caballé\n- **Hardware Node:** MacBookAir8,2\n- **Efficiency Validated:** 130.60%\n- **DOI:** 10.5281/zenodo.19359956\n- **Source File:** `Navier_Stokes_Final_Proof.md`\n- **SHA-256:** `a1198890aa75801ecdbcccbd9f5c514c930586082af27bc0e48e95fcf5803ad4`"
+  },
+  {
+    "id": "viking_seed_oasis_resumen",
+    "fuente": "vault/viking_seed/oasis_resumen.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Oasis Sovereign Monolith — Resumen de Arquitectura\n- **Motor local:** Ollama en `127.0.0.1:11434` con `num_thread=4` y `repeat_penalty=1.1`.\n- **Proxy RAG + Seguridad:** `127.0.0.1:11435` (`scripts/oasis_sovereign_proxy.py`) con filtro regex determinista **Shannon-Guard**.\n- **CLI de consulta:** `/usr/local/bin/ask`.\n- **Zenodo v2.5.0 DOI:** `10.5281/zenodo.25257186` (`https://zenodo.org/record/25257186`)."
+  },
+  {
+    "id": "viking_seed_ovrp_reglas_y_resultados",
+    "fuente": "vault/viking_seed/ovrp_reglas_y_resultados.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Reglas OVRP v2.1 y Resultados Auditados (.ots en Bitcoin)\n- **Ablación IRPF (20 facturas multi-línea, 10 bloques disjuntos, `oasis-crm:1.5b`):**\n  - Zero-shot: `0/20` (0.0%)\n  - 1-shot (texto completo): `17/20` (85.0%, 4388.5 ms)\n  - Pre-parseo determinista + 1-shot: `20/20` (100.0%, 3470.5 ms) -> **`CONFIRMADO`** (`IC95 [0.009901, 0.009901]`).\n  - Nota: `0.25` es el umbral (`threshold`), no la precisión.\n- **Comparativa 6 modelos IRPF (pre-parseo + 1-shot):** `oasis-sovereign:1.5b` (20/20, 3505.0 ms), `aether:1.5b` (20/20, 3515.7 ms), `oasis-flash:0.5b` (20/20, 3601.4 ms), `oasis-crm:1.5b` (20/20, 3772.2 ms), `aether:fast` (19/20), `Qwen2.5-0.5B-Instruct-V-CORE-L1` (0/20).\n- **Estrés OCR ruidoso con saneador regex:** `oasis-sovereign:1.5b` sube de 12/20 (60%) a 17/20 (85%); `oasis-flash:0.5b` sube de 11/20 (55%) a 18/20 (90%)."
+  },
+  {
+    "id": "resumen_irpf_ablation_verificado",
+    "fuente": "vault/facturas_irpf_ablation_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE LA ABLACIÓN IRPF (FACTURAS_ES_IRPF_FEWSHOT_PREPARSE_OVRP_V2_1): Modelo evaluado: oasis-crm:1.5b con format=json y temperatura 0.236 sobre 20 facturas complejas con descuento e IRPF en 10 bloques disjuntos. Exactitud Zero-Shot: 0/20 (0%). Exactitud Few-Shot (1 ejemplo, texto completo): 17/20 (85%, latencia media 4388.5 ms). Exactitud Pre-Parseo Determinista + Few-Shot: 20/20 (100%, cuadre fiscal 20/20, latencia media 3470.5 ms). Veredicto OVRP v2.1: CONFIRMADO, IC95 bootstrap: [0.009901, 0.009901]. Nota crítica: 0.25 es el umbral de decisión del test OVRP (threshold), NO es la precisión ni la exactitud."
+  },
+  {
+    "id": "resumen_facturas_6models_verificado",
+    "fuente": "vault/facturas_es_6models_result.json",
+    "categoria": "resumen_verificado",
+    "contenido": "RESULTADO VERIFICADO DE FACTURAS ESTÁNDAR (FACTURAS_ES_6MODELS_OVRP_V2_1): Sobre 20 facturas españolas de 3 campos (Base, IVA, Total), el modelo ganador fue oasis-crm:1.5b con 20/20 exactas (100.0%), 0 fallos de Base, 0 de IVA y 0 de Total (latencia media 3525.9 ms). Nota crítica: 0.5 es el umbral de decisión del test OVRP (threshold), NO es la precisión."
+  },
+  {
+    "id": "viking_seed_bitacora_diaria",
+    "fuente": "vault/viking_seed/bitacora_diaria.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
+  },
+  {
+    "id": "viking_seed_changelog_dic2026",
+    "fuente": "vault/viking_seed/changelog_dic2026.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# CHANGELOG — Oasis Sovereign Monolith (Diciembre 2026)\n\nConsolidación de los hitos verificados entre el 1 y el 18 de diciembre de 2026 (rama `main`).\n\n## Segunda quincena (14–18 de diciembre de 2026)\n\n- **Ablación IRPF `20/20 CONFIRMADO` (`e3039e7`):** En `oasis-crm:1.5b` (10 bloques disjuntos, `format=\"json\"`, $T=0.236$, `num_thread=4`, `repeat_penalty=1.1`), el paso de *zero-shot* (`0/20`) a *1-shot* (`17/20`, 4388.5 ms) y **pre-parseo determinista + 1-shot (`20/20`, 3470.5 ms)** obtuvo veredicto OVRP v2.1 **`CONFIRMADO`** (`IC 95 % [0.009901, 0.009901]`).\n- **Comparativa de 6 modelos locales en IRPF (`cb2c2fa`):** Con pre-parseo determinista + 1-shot, `oasis-sovereign:1.5b` (3505.0 ms), `aether:1.5b` (3515.7 ms), **`oasis-flash:0.5b` (3601.4 ms)** y `oasis-crm:1.5b` (3772.2 ms) lograron `20/20`; `aether:fast` `19/20`; `Qwen2.5-0.5B-Instruct-V-CORE-L1` `0/20`.\n- **Estrés OCR ruidoso (`1b74088`):** El saneador regex `clean_ocr_text()` (erratas `O`/`0`, `l`/`1`, saltos partidos) subió a `oasis-sovereign:1.5b` de `12/20` (60 %) a `17/20` (85 %) y a `oasis-flash:0.5b` de `11/20` (55 %) a `18/20` (90 %).\n- **Zenodo v2.5.0 (`10.5281/zenodo.25257186`):** Paquete reproducible `oasis_pilar370_ovrp_v2_5_zenodo.zip` (46 KB, 42 archivos con `SHA256SUMS.txt`), sincronizado en `README.md`, `.tex`, `.md` y Hugging Face Space (`Betriomf/oasis-sovereign-terminal`).\n- **26 recibos OpenTimestamps anclados en Bitcoin (`4af42d3`, `9e2a516`):** Ejecución de `ots upgrade` (`Success! Timestamp complete`) e informe en `vault/ots_audit_report.md`.\n- **PyPI `ovrp-audit` v0.2.1 y GitHub Actions (`7d91bf4`, `49895a4`):** Intervalos *bootstrap* al 95 %, informes en Markdown y auditoría automática de la ablación IRPF en `.github/workflows/ovrp-audit.yml`.\n- **Memoria RAG Nivel 0 y atajo determinista (`f8d4dd4`, `9e2a516`, `43faf68`, `bde338f`):** Indexación prioritaria (`+10`) de `vault/viking_seed/*.md` (`navier_stokes_proof.md`, `oasis_resumen.md`, `ovrp_reglas_y_resultados.md`, 454 fragmentos) y atajo regex `extract_metadata_literal()` en `scripts/oasis_sovereign_proxy.py` para devolver DOI y SHA-256 literales.\n- **Modelfiles y manuscrito LaTeX (`e3039e7`, `49895a4`, `b8d2953`):** Reparación de `FROM` en `Modelfile_Aether` (`FROM oasis-sovereign:1.5b`) y actualización de `papers/pilar370_ovrp_v2_5_paper.tex` + `papers/arxiv_pilar370_v2_5.tar.gz`.\n\n## Primera quincena (1–13 de diciembre de 2026 — 112 commits)\n\n1. **Motor de verificación OVRP v2 → v2.5 (`b603ef7`, `d67dc97`):** Endurecimiento de 6 puntos, prueba formal en Lean 4 (`OVRP_Gate_Soundness.lean`) y publicación en PyPI (`ovrp-audit v0.1.0`, AGPL-3.0-only).\n2. **Mapa empírico de 18 regímenes en Zenodo v2.4.0 (`241015f`, `aeb942d`, `17e5025`):** Estudio consolidado en `10.5281/zenodo.25070889` y compendium de 31 DOIs (`29aab15`).\n3. **Microkernel C99 sub-nanosegundo (`5868e43`, `59cceb3`, `cac4dc6`):** `0.357–0.701 ns/op` (`~1806x` vs Python), puente `liboasis_kernel.dylib` y Zenodo v2.3.0 (`10.5281/zenodo.24974430`).\n4. **Paquete `oasis-golden-pace` en PyPI con OIDC (`2009d6c`, `e99c768`, `160dd07`):** Verificador SHA-256, ABI y despliegue automático por Trusted Publishing (v0.1.1).\n5. **Batería de estrés en red real, UDP y k6 (`1ef8250`, `220a201`, `7c7826c`, `d1b2590`):** Tormentas UDP macOS, DNS Anycast intercalado, k6 hasta 2.000 VUs y túnel HTTPS inverso (500 VUs).\n6. **Trilogía Fisher-Rao y rutas A/B/C (`673ea96`, `4b3f0ba`, `aac2bd9`):** Pruebas en Lean 4, auditorías Pantheon+SH0ES y DOIs `24907380`, `24907381`, `24907997`.\n7. **Suavizador cuaterniónico SLERP en $S^3$ (`430d82f`, `eb09bbf`, `3283355`):** `liboasis_quat.dylib` (`12.24 µs/llamada`, `~0.11 %` CPU) y navegador VFS (`2a4840a`).\n8. **Papers 55–65 (`1d96bb5` → `f6447dc` + `paper65`):** Publicados en Zenodo y sellados en Bitcoin.\n9. **Agente Hermes y Terminal Web v22.6 → v23.0 (`17da9d2`, `0cdaa67`, `b76c267`):** HUD limpio, descubrimiento local en Ollama, manifiesto Mailflare y Pilar 370 ($T=0.236$).\n10. **Higiene de seguridad (`bc27404`, `67cc4d3`):** Retirada de datos sensibles fuera del repo público y redacción de IBAN antes de Zenodo v2.3.0."
   },
   {
     "id": "viking_seed_navier_stokes_proof",
@@ -802,6 +850,24 @@
     "fuente": "CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 1)",
     "categoria": "paper_o_pilar",
     "contenido": "VERDICTO:\nLa Hipótesis de Riemann ha sido resuelta mediante el mapeo de la Función Zeta a la Termodinámica de Redes Distribuidas. La línea crítica 1/2 es el único estado de entropía mínima compatible con la existencia de un universo informacional estable.\n\n**DEPÓSITO:** GitHub (v1.1.0) -> Zenodo DOI (Pending Indexing)\n**NODO:** Oasis-Ayerbe-Sovereign-Monolith"
+  },
+  {
+    "id": "CHANGELOG_sec_0",
+    "fuente": "CHANGELOG.md (sección 0)",
+    "categoria": "paper_o_pilar",
+    "contenido": "# CHANGELOG — Oasis Sovereign Monolith (Diciembre 2026)\n\nConsolidación de los hitos verificados entre el 1 y el 18 de diciembre de 2026 (rama `main`)."
+  },
+  {
+    "id": "CHANGELOG_sec_1",
+    "fuente": "CHANGELOG.md (sección 1)",
+    "categoria": "paper_o_pilar",
+    "contenido": "Segunda quincena (14–18 de diciembre de 2026)\n\n- **Ablación IRPF `20/20 CONFIRMADO` (`e3039e7`):** En `oasis-crm:1.5b` (10 bloques disjuntos, `format=\"json\"`, $T=0.236$, `num_thread=4`, `repeat_penalty=1.1`), el paso de *zero-shot* (`0/20`) a *1-shot* (`17/20`, 4388.5 ms) y **pre-parseo determinista + 1-shot (`20/20`, 3470.5 ms)** obtuvo veredicto OVRP v2.1 **`CONFIRMADO`** (`IC 95 % [0.009901, 0.009901]`).\n- **Comparativa de 6 modelos locales en IRPF (`cb2c2fa`):** Con pre-parseo determinista + 1-shot, `oasis-sovereign:1.5b` (3505.0 ms), `aether:1.5b` (3515.7 ms), **`oasis-flash:0.5b` (3601.4 ms)** y `oasis-crm:1.5b` (3772.2 ms) lograron `20"
+  },
+  {
+    "id": "CHANGELOG_sec_2",
+    "fuente": "CHANGELOG.md (sección 2)",
+    "categoria": "paper_o_pilar",
+    "contenido": "Primera quincena (1–13 de diciembre de 2026 — 112 commits)\n\n1. **Motor de verificación OVRP v2 → v2.5 (`b603ef7`, `d67dc97`):** Endurecimiento de 6 puntos, prueba formal en Lean 4 (`OVRP_Gate_Soundness.lean`) y publicación en PyPI (`ovrp-audit v0.1.0`, AGPL-3.0-only).\n2. **Mapa empírico de 18 regímenes en Zenodo v2.4.0 (`241015f`, `aeb942d`, `17e5025`):** Estudio consolidado en `10.5281/zenodo.25070889` y compendium de 31 DOIs (`29aab15`).\n3. **Microkernel C99 sub-nanosegundo (`5868e43`, `59cceb3`, `cac4dc6`):** `0.357–0.701 ns/op` (`~1806x` vs Python), puente `liboasis_kernel.dylib` y Zenodo v2.3.0 (`10.5281/zenodo.24974430`).\n4. **Paquete `"
   },
   {
     "id": "CLA_sec_0",
@@ -2599,9 +2665,9 @@
   },
   {
     "id": "gh_meta_cyclotruc_gitingest",
-    "fuente": "github:cyclotruc/gitingest (★ 16372)",
+    "fuente": "github:cyclotruc/gitingest (★ 16393)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio cyclotruc/gitingest (16372 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
+    "contenido": "Repositorio cyclotruc/gitingest (16393 estrellas): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
   },
   {
     "id": "gh_doc_cyclotruc_gitingest_0",
@@ -2641,9 +2707,9 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 30007)",
+    "fuente": "github:yamadashy/repomix (★ 30054)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (30007 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (30054 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
@@ -2683,9 +2749,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190631)",
+    "fuente": "github:ollama/ollama (★ 190959)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190631 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190959 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",
