@@ -1,0 +1,192 @@
+{
+  "results": [
+    {
+      "model": "oasis-sovereign:1.5b",
+      "exact": 8,
+      "total": 12,
+      "accuracy_pct": 66.7,
+      "cuadra": 8,
+      "avg_latency_ms": 3718.6,
+      "rows": [
+        {
+          "id": 1,
+          "desc": "IVA 21% + IRPF 15% (clásico)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 9440.1
+        },
+        {
+          "id": 2,
+          "desc": "IVA 10% + IRPF 0% (hostelería)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 2664.7
+        },
+        {
+          "id": 3,
+          "desc": "IVA 4% + IRPF 0% (superreducido)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 2651.6
+        },
+        {
+          "id": 4,
+          "desc": "IVA 21% + IRPF 7% (nuevo autónomo)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 3231.9
+        },
+        {
+          "id": 5,
+          "desc": "IVA 21% + IRPF 19% (alquiler local)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 3105.5
+        },
+        {
+          "id": 6,
+          "desc": "IVA 21% + IRPF 15% (OCR O/0)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 2790.9
+        },
+        {
+          "id": 7,
+          "desc": "IVA 10% + IRPF 7% (reforma)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3646.5
+        },
+        {
+          "id": 8,
+          "desc": "IVA 21% + IRPF 0% (SaaS B2B)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3385.1
+        },
+        {
+          "id": 9,
+          "desc": "IVA 4% + IRPF 15% (mixto)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3028.8
+        },
+        {
+          "id": 10,
+          "desc": "IVA 21% + IRPF 15% (formato US)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 4123.3
+        },
+        {
+          "id": 11,
+          "desc": "IVA 10% + IRPF 15% (saltos partidos)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3273.7
+        },
+        {
+          "id": 12,
+          "desc": "IVA 21% + IRPF 19% (orden inverso)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 3281.4
+        }
+      ]
+    },
+    {
+      "model": "oasis-flash:0.5b",
+      "exact": 7,
+      "total": 12,
+      "accuracy_pct": 58.3,
+      "cuadra": 8,
+      "avg_latency_ms": 4005.3,
+      "rows": [
+        {
+          "id": 1,
+          "desc": "IVA 21% + IRPF 15% (clásico)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 11014.1
+        },
+        {
+          "id": 2,
+          "desc": "IVA 10% + IRPF 0% (hostelería)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3489.0
+        },
+        {
+          "id": 3,
+          "desc": "IVA 4% + IRPF 0% (superreducido)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3217.4
+        },
+        {
+          "id": 4,
+          "desc": "IVA 21% + IRPF 7% (nuevo autónomo)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 3316.8
+        },
+        {
+          "id": 5,
+          "desc": "IVA 21% + IRPF 19% (alquiler local)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 3840.2
+        },
+        {
+          "id": 6,
+          "desc": "IVA 21% + IRPF 15% (OCR O/0)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3145.0
+        },
+        {
+          "id": 7,
+          "desc": "IVA 10% + IRPF 7% (reforma)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3158.3
+        },
+        {
+          "id": 8,
+          "desc": "IVA 21% + IRPF 0% (SaaS B2B)",
+          "ok": false,
+          "cuadra": true,
+          "ms": 3420.1
+        },
+        {
+          "id": 9,
+          "desc": "IVA 4% + IRPF 15% (mixto)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3013.5
+        },
+        {
+          "id": 10,
+          "desc": "IVA 21% + IRPF 15% (formato US)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3202.2
+        },
+        {
+          "id": 11,
+          "desc": "IVA 10% + IRPF 15% (saltos partidos)",
+          "ok": true,
+          "cuadra": true,
+          "ms": 3561.3
+        },
+        {
+          "id": 12,
+          "desc": "IVA 21% + IRPF 19% (orden inverso)",
+          "ok": false,
+          "cuadra": false,
+          "ms": 3686.3
+        }
+      ]
+    }
+  ]
+}

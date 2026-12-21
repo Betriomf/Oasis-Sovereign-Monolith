@@ -47,6 +47,13 @@ def extract_metadata_literal(prompt: str, hits: list) -> str | None:
     if not any((want_doi, want_sha, want_commit, want_btc, want_path, want_bench)):
         return None
 
+    if want_btc and Path("vault/viking_seed/ots_audit_report.md").exists():
+        ots_txt = Path("vault/viking_seed/ots_audit_report.md").read_text(encoding="utf-8")
+        blks = re.findall(r"BitcoinBlockHeaderAttestation\((\d+)\)", ots_txt)
+        if blks:
+            uniq = ", ".join(f"`{b}`" for b in dict.fromkeys(blks[:8]))
+            return f"Metadatos literales verificados (fuente: `vault/viking_seed/ots_audit_report.md`):\n- **Bloques Bitcoin (.ots):** {uniq} ({len(blks)} recibos anclados)"
+
     results = []
     seen_entries = set()
     for d in hits:
