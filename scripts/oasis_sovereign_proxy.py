@@ -205,6 +205,15 @@ class OasisSovereignHandler(BaseHTTPRequestHandler):
                     body["messages"].insert(0, {"role": "system", "content": memory_block})
 
         # 3. Reenvío a cualquier modelo en Ollama (:11434)
+        # Router 0.5B/1.5B + keep_alive + num_predict dinámico
+        body.setdefault("keep_alive", "30m")
+        opts = body.setdefault("options", {})
+        if body.get("format") == "json":
+            body["model"] = "oasis-flash:0.5b"
+            opts.setdefault("num_predict", 96)
+        else:
+            opts.setdefault("num_predict", 240)
+
         req = urllib.request.Request(
             OLLAMA_UPSTREAM + self.path,
             data=json.dumps(body).encode("utf-8"),

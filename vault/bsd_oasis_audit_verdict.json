@@ -1,0 +1,87 @@
+{
+  "hypothesis": "r ≈ 0.809 * log10(N) (tolerancia ±0.5) sobre curvas LMFDB",
+  "alpha": 0.809,
+  "c_max_ln": 0.4338,
+  "hits_tol_05": "4/7",
+  "under_bound_0434": "7/7",
+  "verdict": "REFUTADO",
+  "rows": [
+    {
+      "label": "11.a1",
+      "N": 11,
+      "r_real": 0,
+      "r_pred_0809": 0.842,
+      "err_abs": 0.842,
+      "r_max_0434": 1.04,
+      "under_bound": true,
+      "kappa_log10": 0.0,
+      "kappa_ln": 0.0
+    },
+    {
+      "label": "37.a1",
+      "N": 37,
+      "r_real": 1,
+      "r_pred_0809": 1.269,
+      "err_abs": 0.269,
+      "r_max_0434": 1.566,
+      "under_bound": true,
+      "kappa_log10": 0.638,
+      "kappa_ln": 0.277
+    },
+    {
+      "label": "389.a1",
+      "N": 389,
+      "r_real": 2,
+      "r_pred_0809": 2.095,
+      "err_abs": 0.095,
+      "r_max_0434": 2.587,
+      "under_bound": true,
+      "kappa_log10": 0.772,
+      "kappa_ln": 0.335
+    },
+    {
+      "label": "5077.a1",
+      "N": 5077,
+      "r_real": 3,
+      "r_pred_0809": 2.998,
+      "err_abs": 0.002,
+      "r_max_0434": 3.701,
+      "under_bound": true,
+      "kappa_log10": 0.81,
+      "kappa_ln": 0.352
+    },
+    {
+      "label": "234446.a1",
+      "N": 234446,
+      "r_real": 4,
+      "r_pred_0809": 4.344,
+      "err_abs": 0.344,
+      "r_max_0434": 5.364,
+      "under_bound": true,
+      "kappa_log10": 0.745,
+      "kappa_ln": 0.323
+    },
+    {
+      "label": "19047851",
+      "N": 19047851,
+      "r_real": 5,
+      "r_pred_0809": 5.889,
+      "err_abs": 0.889,
+      "r_max_0434": 7.272,
+      "under_bound": true,
+      "kappa_log10": 0.687,
+      "kappa_ln": 0.298
+    },
+    {
+      "label": "5187563742",
+      "N": 5187563742,
+      "r_real": 6,
+      "r_pred_0809": 7.859,
+      "err_abs": 1.859,
+      "r_max_0434": 9.704,
+      "under_bound": true,
+      "kappa_log10": 0.618,
+      "kappa_ln": 0.268
+    }
+  ]
+}

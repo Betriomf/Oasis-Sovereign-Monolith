@@ -1,0 +1,13 @@
+{
+  "study_id": "PREREG_BSD_OPENAI_OVRP_V2_2026_12_21",
+  "created_utc": "2026-12-21T20:22:55.499586+00:00",
+  "hypothesis": "Evaluar reproducibilidad y verificabilidad formal (Lean 4 / OVRP v2) de resultados BSD atribuidos a OpenAI/LLMs.",
+  "input_snapshot": "vault/bsd_openai_scrape.json",
+  "input_sha256": "f105e2b938aecba741dba10aa9affbfdb8b3db224c9aa0913b2349290155b209",
+  "threshold": 0.25,
+  "allowed_verdicts": [
+    "CONFIRMADO",
+    "REFUTADO",
+    "NO CONCLUYENTE"
+  ]
+}

@@ -15,7 +15,13 @@
     "id": "viking_seed_bitacora_diaria",
     "fuente": "vault/viking_seed/bitacora_diaria.md",
     "categoria": "resumen_verificado",
-    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable\n- **2026-12-21** | `8db8488` | Fix KeyError en bench_facturas_layout_variado y atajo literal para bloques Bitcoin .ots"
+  },
+  {
+    "id": "viking_seed_bsd_vs_oasis_pillars",
+    "fuente": "vault/viking_seed/bsd_vs_oasis_pillars.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Contraste BSD (`2612.02859v1`) vs Pilares de Oasis Sovereign Monolith\n\n**Título:** Hasse principles from BSD for small Selmer corank\n**URL:** https://arxiv.org/abs/2612.02859v1\n\n## Abstract (arXiv)\nWe discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1. The Hasse principle with the Brauer--Manin obstruction is established for explicit families of Kummer surfaces and quartic del Pezzo surfaces of Picard rank 1 over Q.\n\n## Mapa de cruce con Oasis Sovereign Monolith\n| Concepto / Pilar | Fuentes coincidentes en tu bóveda |\n| :--- | :--- |\n| `bsd` | *(sin coincidencias directas)* |\n| `birch` | *(sin coincidencias directas)* |\n| `swinnerton` | *(sin coincidencias directas)* |\n| `selmer` | *(sin coincidencias directas)* |\n| `hasse` | *(sin coincidencias directas)* |\n| `elliptic` | *(sin coincidencias directas)* |\n| `l-function` | *(sin coincidencias directas)* |\n| `lean` | `vault/viking_seed/bitacora_diaria.md`, `vault/viking_seed/changelog_dic2026.md`, `vault/PAPER_Y_GITHUB_QR.json`, `vault/admission_phi_overload_env_manifest.json` |\n| `ovrp` | `vault/facturas_irpf_ablation_result.json`, `vault/facturas_es_6models_result.json`, `vault/viking_seed/changelog_dic2026.md`, `vault/viking_seed/ots_audit_report.md` |\n| `fisher-rao` | `vault/viking_seed/changelog_dic2026.md`, `vault/ovrp_v2_literature_and_self_scrape.json`, `vault/ruta_c_fisher_rao_rg_ovrp.json`, `CLAY_INSTITUTE_SUBMISSION_RIEMANN.md (sección 2)` |\n| `riemann` | `vault/mailflare_recovery_sha256.json`, `vault/zenodo_classified_catalog.json`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 0)`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 1)` |"
   },
   {
     "id": "viking_seed_changelog_dic2026",
@@ -63,7 +69,13 @@
     "id": "viking_seed_bitacora_diaria",
     "fuente": "vault/viking_seed/bitacora_diaria.md",
     "categoria": "resumen_verificado",
-    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable\n- **2026-12-21** | `8db8488` | Fix KeyError en bench_facturas_layout_variado y atajo literal para bloques Bitcoin .ots"
+  },
+  {
+    "id": "viking_seed_bsd_vs_oasis_pillars",
+    "fuente": "vault/viking_seed/bsd_vs_oasis_pillars.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Contraste BSD (`2612.02859v1`) vs Pilares de Oasis Sovereign Monolith\n\n**Título:** Hasse principles from BSD for small Selmer corank\n**URL:** https://arxiv.org/abs/2612.02859v1\n\n## Abstract (arXiv)\nWe discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1. The Hasse principle with the Brauer--Manin obstruction is established for explicit families of Kummer surfaces and quartic del Pezzo surfaces of Picard rank 1 over Q.\n\n## Mapa de cruce con Oasis Sovereign Monolith\n| Concepto / Pilar | Fuentes coincidentes en tu bóveda |\n| :--- | :--- |\n| `bsd` | *(sin coincidencias directas)* |\n| `birch` | *(sin coincidencias directas)* |\n| `swinnerton` | *(sin coincidencias directas)* |\n| `selmer` | *(sin coincidencias directas)* |\n| `hasse` | *(sin coincidencias directas)* |\n| `elliptic` | *(sin coincidencias directas)* |\n| `l-function` | *(sin coincidencias directas)* |\n| `lean` | `vault/viking_seed/bitacora_diaria.md`, `vault/viking_seed/changelog_dic2026.md`, `vault/PAPER_Y_GITHUB_QR.json`, `vault/admission_phi_overload_env_manifest.json` |\n| `ovrp` | `vault/facturas_irpf_ablation_result.json`, `vault/facturas_es_6models_result.json`, `vault/viking_seed/changelog_dic2026.md`, `vault/viking_seed/ots_audit_report.md` |\n| `fisher-rao` | `vault/viking_seed/changelog_dic2026.md`, `vault/ovrp_v2_literature_and_self_scrape.json`, `vault/ruta_c_fisher_rao_rg_ovrp.json`, `CLAY_INSTITUTE_SUBMISSION_RIEMANN.md (sección 2)` |\n| `riemann` | `vault/mailflare_recovery_sha256.json`, `vault/zenodo_classified_catalog.json`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 0)`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 1)` |"
   },
   {
     "id": "viking_seed_changelog_dic2026",
@@ -111,7 +123,13 @@
     "id": "viking_seed_bitacora_diaria",
     "fuente": "vault/viking_seed/bitacora_diaria.md",
     "categoria": "resumen_verificado",
-    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable\n- **2026-12-21** | `8db8488` | Fix KeyError en bench_facturas_layout_variado y atajo literal para bloques Bitcoin .ots"
+  },
+  {
+    "id": "viking_seed_bsd_vs_oasis_pillars",
+    "fuente": "vault/viking_seed/bsd_vs_oasis_pillars.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Contraste BSD (`2612.02859v1`) vs Pilares de Oasis Sovereign Monolith\n\n**Título:** Hasse principles from BSD for small Selmer corank\n**URL:** https://arxiv.org/abs/2612.02859v1\n\n## Abstract (arXiv)\nWe discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1. The Hasse principle with the Brauer--Manin obstruction is established for explicit families of Kummer surfaces and quartic del Pezzo surfaces of Picard rank 1 over Q.\n\n## Mapa de cruce con Oasis Sovereign Monolith\n| Concepto / Pilar | Fuentes coincidentes en tu bóveda |\n| :--- | :--- |\n| `bsd` | *(sin coincidencias directas)* |\n| `birch` | *(sin coincidencias directas)* |\n| `swinnerton` | *(sin coincidencias directas)* |\n| `selmer` | *(sin coincidencias directas)* |\n| `hasse` | *(sin coincidencias directas)* |\n| `elliptic` | *(sin coincidencias directas)* |\n| `l-function` | *(sin coincidencias directas)* |\n| `lean` | `vault/viking_seed/bitacora_diaria.md`, `vault/viking_seed/changelog_dic2026.md`, `vault/PAPER_Y_GITHUB_QR.json`, `vault/admission_phi_overload_env_manifest.json` |\n| `ovrp` | `vault/facturas_irpf_ablation_result.json`, `vault/facturas_es_6models_result.json`, `vault/viking_seed/changelog_dic2026.md`, `vault/viking_seed/ots_audit_report.md` |\n| `fisher-rao` | `vault/viking_seed/changelog_dic2026.md`, `vault/ovrp_v2_literature_and_self_scrape.json`, `vault/ruta_c_fisher_rao_rg_ovrp.json`, `CLAY_INSTITUTE_SUBMISSION_RIEMANN.md (sección 2)` |\n| `riemann` | `vault/mailflare_recovery_sha256.json`, `vault/zenodo_classified_catalog.json`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 0)`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 1)` |"
   },
   {
     "id": "viking_seed_changelog_dic2026",
@@ -159,7 +177,13 @@
     "id": "viking_seed_bitacora_diaria",
     "fuente": "vault/viking_seed/bitacora_diaria.md",
     "categoria": "resumen_verificado",
-    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable"
+    "contenido": "# Bitácora Diaria — Oasis Sovereign Monolith\n\n- **2026-12-21** | `2c1c8fa` | Router 0.5B/1.5B, num_predict dinámico (96/240) y cleaner OCR reutilizable\n- **2026-12-21** | `8db8488` | Fix KeyError en bench_facturas_layout_variado y atajo literal para bloques Bitcoin .ots"
+  },
+  {
+    "id": "viking_seed_bsd_vs_oasis_pillars",
+    "fuente": "vault/viking_seed/bsd_vs_oasis_pillars.md",
+    "categoria": "resumen_verificado",
+    "contenido": "# Contraste BSD (`2612.02859v1`) vs Pilares de Oasis Sovereign Monolith\n\n**Título:** Hasse principles from BSD for small Selmer corank\n**URL:** https://arxiv.org/abs/2612.02859v1\n\n## Abstract (arXiv)\nWe discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1. The Hasse principle with the Brauer--Manin obstruction is established for explicit families of Kummer surfaces and quartic del Pezzo surfaces of Picard rank 1 over Q.\n\n## Mapa de cruce con Oasis Sovereign Monolith\n| Concepto / Pilar | Fuentes coincidentes en tu bóveda |\n| :--- | :--- |\n| `bsd` | *(sin coincidencias directas)* |\n| `birch` | *(sin coincidencias directas)* |\n| `swinnerton` | *(sin coincidencias directas)* |\n| `selmer` | *(sin coincidencias directas)* |\n| `hasse` | *(sin coincidencias directas)* |\n| `elliptic` | *(sin coincidencias directas)* |\n| `l-function` | *(sin coincidencias directas)* |\n| `lean` | `vault/viking_seed/bitacora_diaria.md`, `vault/viking_seed/changelog_dic2026.md`, `vault/PAPER_Y_GITHUB_QR.json`, `vault/admission_phi_overload_env_manifest.json` |\n| `ovrp` | `vault/facturas_irpf_ablation_result.json`, `vault/facturas_es_6models_result.json`, `vault/viking_seed/changelog_dic2026.md`, `vault/viking_seed/ots_audit_report.md` |\n| `fisher-rao` | `vault/viking_seed/changelog_dic2026.md`, `vault/ovrp_v2_literature_and_self_scrape.json`, `vault/ruta_c_fisher_rao_rg_ovrp.json`, `CLAY_INSTITUTE_SUBMISSION_RIEMANN.md (sección 2)` |\n| `riemann` | `vault/mailflare_recovery_sha256.json`, `vault/zenodo_classified_catalog.json`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 0)`, `CERTIFICADO_MILLENNIUM_RIEMANN.md (sección 1)` |"
   },
   {
     "id": "viking_seed_changelog_dic2026",
@@ -238,6 +262,12 @@
     "fuente": "vault/bitcoin_ots_manifest.json",
     "categoria": "experimento_ovrp",
     "contenido": "{\"timestamp_utc\": \"2026-11-11 13:15:39 UTC\", \"author\": \"Mariano Panzano Caballé\", \"did_key\": \"did:key:zOasisClinicalNode01\", \"files_sealed\": {\"AUTHORS.md\": {\"sha256\": \"ac78baed0ffabada0375d8351b93b012f77c8f544cbab3cc2e524c49a38e3467\", \"bitcoin_blocks\": [975442], \"status\": \"CONFIRMED_ON_CHAIN\"}, \"LICENSE\": {\"sha256\": \"d7a66230f0422dd24b7ac26ff48d27a7772bfc24c2d3bfd0aace1ea0ec13c38e\", \"bitcoin_blocks\": [975442], \"status\": \"CONFIRMED_ON_CHAIN\"}, \"VERDAD_OASIS.txt\": {\"sha256\": \"43e5a62c8d3fd45628fc23a29ef4c6c183645ab2a1575ec0d60a86761d129b5e\", \"bitcoin_blocks\": [975442], \"status\": \"CONFIRMED_ON_CH"
+  },
+  {
+    "id": "bsd_openai_scrape",
+    "fuente": "vault/bsd_openai_scrape.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"timestamp_utc\": \"2026-12-21T20:22:55.496465+00:00\", \"source\": \"arxiv_api\", \"query\": \"all:\\\"Birch and Swinnerton-Dyer\\\" AND (all:OpenAI OR all:LLM OR all:Lean)\", \"count\": 1, \"entries\": [{\"title\": \"Hasse principles from BSD for small Selmer corank\", \"published\": \"2026-12-01T22:32:53Z\", \"url\": \"http://arxiv.org/abs/2612.02859v1\", \"summary_len\": 408}]}"
   },
   {
     "id": "c99_cpu_energy_efficiency_env_manifest",
@@ -376,6 +406,12 @@
     "fuente": "vault/facturas_irpf_ocr_result.json",
     "categoria": "experimento_ovrp",
     "contenido": "{\"results\": [{\"model\": \"oasis-sovereign:1.5b\", \"cleaner\": false, \"exact\": 12, \"accuracy_pct\": 60.0, \"cuadra\": 12, \"delivered\": 20, \"avg_latency_ms\": 3236.7}, {\"model\": \"oasis-sovereign:1.5b\", \"cleaner\": true, \"exact\": 17, \"accuracy_pct\": 85.0, \"cuadra\": 17, \"delivered\": 20, \"avg_latency_ms\": 3235.4}, {\"model\": \"oasis-flash:0.5b\", \"cleaner\": false, \"exact\": 11, \"accuracy_pct\": 55.0, \"cuadra\": 11, \"delivered\": 20, \"avg_latency_ms\": 5058.6}, {\"model\": \"oasis-flash:0.5b\", \"cleaner\": true, \"exact\": 18, \"accuracy_pct\": 90.0, \"cuadra\": 18, \"delivered\": 20, \"avg_latency_ms\": 5144.1}]}"
+  },
+  {
+    "id": "facturas_layout_variado_result",
+    "fuente": "vault/facturas_layout_variado_result.json",
+    "categoria": "experimento_ovrp",
+    "contenido": "{\"results\": [{\"model\": \"oasis-sovereign:1.5b\", \"exact\": 12, \"total\": 12, \"accuracy_pct\": 100.0, \"cuadra\": 12, \"avg_latency_ms\": 3388.8, \"rows\": [{\"id\": 1, \"desc\": \"IVA 21% + IRPF 15% (clásico)\", \"ok\": true, \"cuadra\": true, \"ms\": 8219.5}, {\"id\": 2, \"desc\": \"IVA 10% + IRPF 0% (hostelería)\", \"ok\": true, \"cuadra\": true, \"ms\": 3001.6}, {\"id\": 3, \"desc\": \"IVA 4% + IRPF 0% (superreducido)\", \"ok\": true, \"cuadra\": true, \"ms\": 2680.5}, {\"id\": 4, \"desc\": \"IVA 21% + IRPF 7% (nuevo autónomo)\", \"ok\": true, \"cuadra\": true, \"ms\": 2702.8}, {\"id\": 5, \"desc\": \"IVA 21% + IRPF 19% (alquiler local)\", \"ok\": true, \"c"
   },
   {
     "id": "hubble_covariant_ovrp_audit",
@@ -2731,9 +2767,9 @@
   },
   {
     "id": "gh_meta_yamadashy_repomix",
-    "fuente": "github:yamadashy/repomix (★ 30054)",
+    "fuente": "github:yamadashy/repomix (★ 30055)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio yamadashy/repomix (30054 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+    "contenido": "Repositorio yamadashy/repomix (30055 estrellas): 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
   },
   {
     "id": "gh_doc_yamadashy_repomix_0",
@@ -2773,9 +2809,9 @@
   },
   {
     "id": "gh_meta_ollama_ollama",
-    "fuente": "github:ollama/ollama (★ 190960)",
+    "fuente": "github:ollama/ollama (★ 190961)",
     "categoria": "github_top_repo",
-    "contenido": "Repositorio ollama/ollama (190960 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    "contenido": "Repositorio ollama/ollama (190961 estrellas): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
   },
   {
     "id": "gh_doc_ollama_ollama_0",

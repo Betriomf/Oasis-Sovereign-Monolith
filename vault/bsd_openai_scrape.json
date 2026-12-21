@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-21T20:22:55.496465+00:00",
+  "source": "arxiv_api",
+  "query": "all:\"Birch and Swinnerton-Dyer\" AND (all:OpenAI OR all:LLM OR all:Lean)",
+  "count": 1,
+  "entries": [
+    {
+      "title": "Hasse principles from BSD for small Selmer corank",
+      "published": "2026-12-01T22:32:53Z",
+      "url": "http://arxiv.org/abs/2612.02859v1",
+      "summary_len": 408
+    }
+  ]
+}
