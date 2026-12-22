@@ -1,0 +1,76 @@
+{
+  "created": "2026-12-22T10:23:21.397455+00:00",
+  "modified": "2026-12-22T10:23:22.824763+00:00",
+  "id": 25522531,
+  "conceptrecid": "25505716",
+  "doi": "10.5281/zenodo.25522531",
+  "conceptdoi": "10.5281/zenodo.25505716",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522531",
+  "metadata": {
+    "title": "Exhaustive Out-of-Sample Audit of the Conductor–Rank Envelope r ≤ 0.4338·ln(N) on 3,064,705 Rational Elliptic Curves (N < 500,000) under OVRP v2",
+    "doi": "10.5281/zenodo.25522531",
+    "publication_date": "2026-12-22",
+    "description": "Version 2.0.0: Pre-registered exhaustive audit across the complete LMFDB census of rational elliptic curve isogeny classes with N &lt; 500,000 (3,064,705 classes; compressed SHA-256: 66d1ad2be952367c93ceffa1cba86842dd5a0712298be065c6f37891c23c84a5). Pre-registration .ots timestamped prior to audit execution (11:07:18 vs. 11:08:07). Result: 0/3,064,705 violations (CONFIRMADO; max kappa = 0.3516). Data attribution: LMFDB Collaboration and John Cremona (CC BY-SA). Previous version (800-curve preliminary audit) remains available in the same DOI lineage.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Panzano Caballé, Mariano",
+        "affiliation": "Oasis Sovereign Node"
+      }
+    ],
+    "keywords": [
+      "Birch and Swinnerton-Dyer",
+      "elliptic curves",
+      "LMFDB",
+      "OVRP",
+      "reproducible research",
+      "number theory"
+    ],
+    "version": "2.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25522531",
+      "recid": 25522531
+    }
+  },
+  "title": "Exhaustive Out-of-Sample Audit of the Conductor–Rank Envelope r ≤ 0.4338·ln(N) on 3,064,705 Rational Elliptic Curves (N < 500,000) under OVRP v2",
+  "links": {
+    "self": "https://zenodo.org/api/records/25522531",
+    "html": "https://zenodo.org/records/25522531",
+    "doi": "https://doi.org/10.5281/zenodo.25522531",
+    "parent_doi": "https://doi.org/10.5281/zenodo.25505716",
+    "badge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25522531.svg",
+    "conceptbadge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25505716.svg",
+    "files": "https://zenodo.org/api/records/25522531/files",
+    "bucket": "https://zenodo.org/api/files/57facd86-8a6a-4921-bd5f-df5db76145c3",
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25522531",
+    "latest_draft_html": "https://zenodo.org/deposit/25522531",
+    "publish": "https://zenodo.org/api/deposit/depositions/25522531/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25522531/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25522531/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25522531/actions/newversion",
+    "record": "https://zenodo.org/api/records/25522531",
+    "record_html": "https://zenodo.org/record/25522531",
+    "latest": "https://zenodo.org/api/records/25522531/versions/latest",
+    "latest_html": "https://zenodo.org/records/25522531/latest"
+  },
+  "record_id": 25522531,
+  "owner": 1492360,
+  "files": [
+    {
+      "id": "eaaf0dff-a190-4632-a6cd-99d2cace1e2f",
+      "filename": "bsd_lmfdb_500k_zenodo_bundle.zip",
+      "filesize": 6774,
+      "checksum": "173e1bb3a532c1735e40e9a77ac33118",
+      "links": {
+        "self": "https://zenodo.org/api/records/25522531/files/eaaf0dff-a190-4632-a6cd-99d2cace1e2f",
+        "download": "https://zenodo.org/api/records/25522531/draft/files/bsd_lmfdb_500k_zenodo_bundle.zip/content"
+      }
+    }
+  ],
+  "state": "done",
+  "submitted": true
+}
