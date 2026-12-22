@@ -1,0 +1,86 @@
+{
+  "created": "2026-12-22T16:23:54.926030+00:00",
+  "modified": "2026-12-22T16:23:55.181707+00:00",
+  "id": 25535013,
+  "conceptrecid": "25505716",
+  "doi": "10.5281/zenodo.25535013",
+  "conceptdoi": "10.5281/zenodo.25505716",
+  "doi_url": "https://doi.org/10.5281/zenodo.25535013",
+  "metadata": {
+    "title": "Exhaustive Out-of-Sample Audit of the Conductor–Rank Envelope r ≤ 0.4338·ln(N) on 3,064,705 Rational Elliptic Curves (N < 500,000) under OVRP v2",
+    "doi": "10.5281/zenodo.25535013",
+    "publication_date": "2026-12-22",
+    "description": "Version 2.0.1: corrects the census description (3,064,705 curve rows spanning 2,164,260 distinct isogeny classes) and attaches the frozen dataset (lmfdb_ecq_completo.csv.gz, compressed SHA-256: 66d1ad2be952367c93ceffa1cba86842dd5a0712298be065c6f37891c23c84a5). Pre-registered exhaustive audit across the complete LMFDB census of rational elliptic curves with N &lt; 500,000. Pre-registration .ots timestamped prior to audit execution (11:07:18 vs. 11:08:07). Result: 0/3,064,705 violations (CONFIRMADO; max kappa = 0.3516). No results change with respect to v2.0.0. Data attribution: LMFDB Collaboration and John Cremona (CC BY-SA). Previous versions remain available in the same DOI lineage.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Panzano Caballé, Mariano",
+        "affiliation": "Oasis Sovereign Node"
+      }
+    ],
+    "keywords": [
+      "Birch and Swinnerton-Dyer",
+      "elliptic curves",
+      "LMFDB",
+      "OVRP",
+      "reproducible research",
+      "number theory"
+    ],
+    "version": "2.0.1",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25535013",
+      "recid": 25535013
+    }
+  },
+  "title": "Exhaustive Out-of-Sample Audit of the Conductor–Rank Envelope r ≤ 0.4338·ln(N) on 3,064,705 Rational Elliptic Curves (N < 500,000) under OVRP v2",
+  "links": {
+    "self": "https://zenodo.org/api/records/25535013",
+    "html": "https://zenodo.org/records/25535013",
+    "doi": "https://doi.org/10.5281/zenodo.25535013",
+    "parent_doi": "https://doi.org/10.5281/zenodo.25505716",
+    "badge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25535013.svg",
+    "conceptbadge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25505716.svg",
+    "files": "https://zenodo.org/api/records/25535013/files",
+    "bucket": "https://zenodo.org/api/files/c0bc6c7a-3c1f-4fc8-8c29-91769882b171",
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25535013",
+    "latest_draft_html": "https://zenodo.org/deposit/25535013",
+    "publish": "https://zenodo.org/api/deposit/depositions/25535013/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25535013/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25535013/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25535013/actions/newversion",
+    "record": "https://zenodo.org/api/records/25535013",
+    "record_html": "https://zenodo.org/record/25535013",
+    "latest": "https://zenodo.org/api/records/25535013/versions/latest",
+    "latest_html": "https://zenodo.org/records/25535013/latest"
+  },
+  "record_id": 25535013,
+  "owner": 1492360,
+  "files": [
+    {
+      "id": "0b176646-695d-4cc3-82c2-2579cfc3defe",
+      "filename": "bsd_lmfdb_500k_zenodo_bundle.zip",
+      "filesize": 6823,
+      "checksum": "4d13793d101a5d5a6ac80edae2af9ca4",
+      "links": {
+        "self": "https://zenodo.org/api/records/25535013/files/0b176646-695d-4cc3-82c2-2579cfc3defe",
+        "download": "https://zenodo.org/api/records/25535013/draft/files/bsd_lmfdb_500k_zenodo_bundle.zip/content"
+      }
+    },
+    {
+      "id": "c040ff76-fd34-41a2-8a19-1d21c36f3a02",
+      "filename": "lmfdb_ecq_completo.csv.gz",
+      "filesize": 10790298,
+      "checksum": "a44d48764d12a0f64cf3c3dc33213420",
+      "links": {
+        "self": "https://zenodo.org/api/records/25535013/files/c040ff76-fd34-41a2-8a19-1d21c36f3a02",
+        "download": "https://zenodo.org/api/records/25535013/draft/files/lmfdb_ecq_completo.csv.gz/content"
+      }
+    }
+  ],
+  "state": "done",
+  "submitted": true
+}

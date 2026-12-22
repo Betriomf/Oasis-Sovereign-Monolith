@@ -7,10 +7,10 @@
 **Data Attribution:** LMFDB Collaboration and John Cremona (`CC BY-SA`)
 
 ## Abstract
-We execute a pre-registered, exhaustive audit of the empirical upper envelope $r \le c_{\max} \ln N$ ($c_{\max} = 0.4338069031$) across the complete LMFDB census of rational elliptic curve isogeny classes with conductor $N < 500{,}000$ ($3{,}064{,}705$ classes; compressed archive SHA-256: `66d1ad2be952367c93ceffa1cba86842dd5a0712298be065c6f37891c23c84a5`). The pre-registration `.ots` timestamp (`11:07:18`) precedes the audit execution (`11:08:07`). The envelope holds with **0 violations out of 3,064,705 classes (`CONFIRMADO`)**. We present this strictly as an exhaustive empirical observation for $N < 500{,}000$—not as a proof of BSD or a universal asymptotic theorem—and document the exact stratification of $\kappa_{\max} = \max(r/\ln N)$ by complex multiplication (CM), root number $w(E)$, and Mordell–Weil torsion subgroup.
+We execute a pre-registered, exhaustive audit of the empirical upper envelope $r \le c_{\max} \ln N$ ($c_{\max} = 0.4338069031$) across the complete LMFDB census of rational elliptic curve curves with conductor $N < 500{,}000$ ($3{,}064{,}705$ curve rows spanning $2{,}164{,}260$ distinct isogeny classes; compressed archive SHA-256: `66d1ad2be952367c93ceffa1cba86842dd5a0712298be065c6f37891c23c84a5`). The pre-registration `.ots` timestamp (`11:07:18`) precedes the audit execution (`11:08:07`). The envelope holds with **0 violations out of 3,064,705 curve rows spanning 2,164,260 distinct isogeny classes (`CONFIRMADO`)**. We present this strictly as an exhaustive empirical observation for $N < 500{,}000$—not as a proof of BSD or a universal asymptotic theorem—and document the exact stratification of $\kappa_{\max} = \max(r/\ln N)$ by complex multiplication (CM), root number $w(E)$, and Mordell–Weil torsion subgroup.
 
 ## 1. Census Composition & Rank Distribution ($N < 500{,}000$)
-- **Total isogeny classes:** `3,064,705` (complete LMFDB census)
+- **Total curve rows:** `3,064,705` spanning `2,164,260` distinct isogeny classes (complete LMFDB census)
 - **Rank 0:** `1,170,876`
 - **Rank 1:** `1,535,669`
 - **Rank 2:** `348,672`
