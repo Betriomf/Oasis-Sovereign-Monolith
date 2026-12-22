@@ -1,0 +1,21 @@
+{
+  "study_id": "PREREG_ECC_PARAMETER_AUDIT_OVRP_V2_2026_12_22",
+  "created_utc": "2026-12-22T16:40:21.193294+00:00",
+  "hypothesis": "All standard production curves (secp256k1, NIST P-256, Curve25519) pass the 3 baseline group-safety checks (non-supersingular, non-anomalous, cofactor h <= 8 with subgroup order >= 2^220), whereas intentionally weak or anomalous/supersingular test curves fail at least one check.",
+  "curves_evaluated": [
+    "secp256k1",
+    "NIST_P256",
+    "Curve25519",
+    "Test_Anomalous_F11",
+    "Test_Supersingular_F11"
+  ],
+  "checks": [
+    "non_supersingular",
+    "non_anomalous",
+    "cofactor_le_8_and_large_n"
+  ],
+  "allowed_verdicts": [
+    "CONFIRMADO",
+    "REFUTADO"
+  ]
+}

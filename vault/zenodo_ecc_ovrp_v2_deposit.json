@@ -1,0 +1,77 @@
+{
+  "created": "2026-12-22T16:57:15.234585+00:00",
+  "modified": "2026-12-22T16:57:15.427326+00:00",
+  "id": 25536124,
+  "conceptrecid": "25536123",
+  "doi": "10.5281/zenodo.25536124",
+  "conceptdoi": "10.5281/zenodo.25536123",
+  "doi_url": "https://doi.org/10.5281/zenodo.25536124",
+  "metadata": {
+    "title": "Reproducible Baseline for Elliptic Curve Parameter Verification under OVRP v2",
+    "doi": "10.5281/zenodo.25536124",
+    "publication_date": "2026-12-22",
+    "description": "Reproducible OVRP v2 baseline for elliptic curve domain parameter verification. Checks published official parameters for secp256k1 (SEC 2 v2.0), NIST P-256 (FIPS 186-4), and Curve25519 (RFC 7748) against non-supersingularity, non-anomalous order, and cofactor/subgroup bounds. Includes two synthetic control curves over F_11 whose point counts #E(F_11) and Frobenius traces are computed directly from their Weierstrass equations via brute force: Test_Anomalous_F11 (y^2 = x^3 + x + 5 mod 11, #E = 11, t = 1) and Test_Supersingular_F11 (y^2 = x^3 + 1 mod 11, #E = 12, t = 0). Pre-registration .ots included. Independent deposit from the BSD/LMFDB series.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Panzano Caballé, Mariano",
+        "affiliation": "Oasis Sovereign Node"
+      }
+    ],
+    "keywords": [
+      "elliptic curve cryptography",
+      "ECC",
+      "SafeCurves",
+      "OVRP",
+      "reproducible research",
+      "anomalous curve",
+      "supersingular curve"
+    ],
+    "version": "1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25536124",
+      "recid": 25536124
+    }
+  },
+  "title": "Reproducible Baseline for Elliptic Curve Parameter Verification under OVRP v2",
+  "links": {
+    "self": "https://zenodo.org/api/records/25536124",
+    "html": "https://zenodo.org/records/25536124",
+    "doi": "https://doi.org/10.5281/zenodo.25536124",
+    "parent_doi": "https://doi.org/10.5281/zenodo.25536123",
+    "badge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25536124.svg",
+    "conceptbadge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25536123.svg",
+    "files": "https://zenodo.org/api/records/25536124/files",
+    "bucket": "https://zenodo.org/api/files/150c5670-3de4-4946-a005-688f29e91d2c",
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25536124",
+    "latest_draft_html": "https://zenodo.org/deposit/25536124",
+    "publish": "https://zenodo.org/api/deposit/depositions/25536124/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25536124/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25536124/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25536124/actions/newversion",
+    "record": "https://zenodo.org/api/records/25536124",
+    "record_html": "https://zenodo.org/record/25536124",
+    "latest": "https://zenodo.org/api/records/25536124/versions/latest",
+    "latest_html": "https://zenodo.org/records/25536124/latest"
+  },
+  "record_id": 25536124,
+  "owner": 1492360,
+  "files": [
+    {
+      "id": "1bbbe593-22e2-4935-9285-dc46a6627294",
+      "filename": "ecc_ovrp_v2_zenodo_bundle.zip",
+      "filesize": 7442,
+      "checksum": "791fb46faee4f72f29249c9544e558e6",
+      "links": {
+        "self": "https://zenodo.org/api/records/25536124/files/1bbbe593-22e2-4935-9285-dc46a6627294",
+        "download": "https://zenodo.org/api/records/25536124/draft/files/ecc_ovrp_v2_zenodo_bundle.zip/content"
+      }
+    }
+  ],
+  "state": "done",
+  "submitted": true
+}
