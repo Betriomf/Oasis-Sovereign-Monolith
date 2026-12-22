@@ -1,23 +1,29 @@
 {
-  "source_csv": "vault/lmfdb_curves.csv",
-  "sha256": "9eb9303a69ce66667b3cd5b0b4c8e2e58ce2ba9f24df26750a0c997a271bcb10",
-  "n_curves": 800,
+  "source_csv": "vault/lmfdb_ecq_N_lt_500000.csv",
+  "sha256": "a78a2c99c9f55f66fa5f57452fcd8700b13e31a75fbf6911bcf7e353ac74a7e5",
+  "n_curves": 3064705,
   "c_max_prereg": 0.4338,
   "violations_count": 0,
   "violations": [],
   "verdict_envelope": "CONFIRMADO",
   "kappa_max_by_cm": {
-    "non-CM": 0.3294,
-    "CM": 0.0868
+    "non-CM": 0.3516,
+    "CM": 0.2373
   },
   "kappa_max_by_root_number": {
-    "1": 0.3294,
-    "-1": 0.3218
+    "1": 0.3354,
+    "-1": 0.3516
   },
   "kappa_max_by_torsion_top": {
-    "[]": 0.3294,
+    "[]": 0.3516,
     "[2]": 0.286,
     "[3]": 0.2656,
-    "[4]": 0.0869
+    "[2,2]": 0.2603,
+    "[4]": 0.2603,
+    "[5]": 0.2332,
+    "[6]": 0.2085,
+    "[2,4]": 0.2083,
+    "[8]": 0.1607,
+    "[7]": 0.1574
   }
 }

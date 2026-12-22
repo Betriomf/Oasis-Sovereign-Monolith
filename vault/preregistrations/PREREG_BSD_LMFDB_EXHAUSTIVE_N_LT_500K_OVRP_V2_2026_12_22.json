@@ -1,0 +1,22 @@
+{
+  "study_id": "PREREG_BSD_LMFDB_EXHAUSTIVE_N_LT_500K_OVRP_V2_2026_12_22",
+  "created_utc": "2026-12-22T10:07:16.127844+00:00",
+  "dataset_file": "vault/lmfdb_ecq_N_lt_500000.csv.gz",
+  "dataset_sha256": "66d1ad2be952367c93ceffa1cba86842dd5a0712298be065c6f37891c23c84a5",
+  "n_curves_expected": 3064705,
+  "rank_distribution_expected": {
+    "0": 1170876,
+    "1": 1535669,
+    "2": 348672,
+    "3": 9487,
+    "4": 1
+  },
+  "c_max_prereg": 0.4338069031,
+  "hypothesis": "r <= 0.4338069031 * ln(N) holds across the exhaustive LMFDB census for N < 500,000 (one representative per isogeny class).",
+  "overlap_policy": "The previous 800-curve deposit (DOI 10.5281/zenodo.25505717) is reported separately from this exhaustive census analysis.",
+  "attribution": "LMFDB Collaboration and John Cremona (CC BY-SA).",
+  "allowed_verdicts": [
+    "CONFIRMADO",
+    "REFUTADO"
+  ]
+}
