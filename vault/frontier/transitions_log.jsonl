@@ -1,0 +1,2 @@
+{"study_id": "PAPER65_FIBONACCI_COLLISION", "env_level": "1_sim", "axis_name": "S", "cell_a": "p65_S13", "cell_b": "p65_S14", "pair": [13, 14], "verdicts": ["CONFIRMADO", "REFUTADO"], "status": "TRANSICION_RESUELTA"}
+{"study_id": "ECC_BASELINE_OVRP_V2", "env_level": "2_local", "axis_name": "curve", "cell_a": "ecc_secp256k1", "cell_b": "ecc_anomalous_f11", "pair": ["secp256k1", "Test_Anomalous_F11"], "verdicts": ["CONFIRMADO", "REFUTADO"], "status": "TRANSICION_RESUELTA"}

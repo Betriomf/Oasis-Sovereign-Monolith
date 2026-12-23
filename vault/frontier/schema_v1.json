@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frontier Audit Cell Schema v1.0",
+  "type": "object",
+  "required": [
+    "cell_id", "study_id", "env_level", "independence", "retrospective",
+    "axis_name", "axis_value", "axis_order", "comparator",
+    "delta_min", "estimate", "ci_low", "ci_high", "verdict", "ots_status"
+  ],
+  "properties": {
+    "cell_id": {"type": "string"},
+    "study_id": {"type": "string"},
+    "doi": {"type": "string"},
+    "env_level": {"enum": ["1_sim", "2_local", "3_lan", "4_wan"]},
+    "independence": {"enum": ["original", "reproduction", "independent_replication"]},
+    "retrospective": {"type": "boolean"},
+    "axis_name": {"type": "string"},
+    "axis_value": {"type": ["number", "string"]},
+    "axis_order": {"type": "integer"},
+    "comparator": {"type": "string"},
+    "delta_min": {"type": "number"},
+    "estimate": {"type": "number"},
+    "ci_low": {"type": "number"},
+    "ci_high": {"type": "number"},
+    "verdict": {"enum": ["CONFIRMADO", "REFUTADO", "NO_CONCLUYENTE", "EMPATE"]},
+    "prereg_sha256": {"type": "string"},
+    "ots_status": {"enum": ["pending", "anchored", "absent"]}
+  }
+}
