@@ -1,0 +1,77 @@
+{
+  "created": "2026-12-23T12:15:23.941248+00:00",
+  "modified": "2026-12-23T12:15:24.232476+00:00",
+  "id": 25565840,
+  "conceptrecid": "25565839",
+  "doi": "10.5281/zenodo.25565840",
+  "conceptdoi": "10.5281/zenodo.25565839",
+  "doi_url": "https://doi.org/10.5281/zenodo.25565840",
+  "metadata": {
+    "title": "The Frontier Method: Evidence Ladders, Falsifiable Verdicts, and Regime-Transition Maps for Computational Claims",
+    "doi": "10.5281/zenodo.25565840",
+    "publication_date": "2026-12-23",
+    "description": "Methodological preprint introducing the Frontier Method (Método Frontera) and Frontier Operator v1.1 (pure Python stdlib, Schema v1.1). Defines an auditable JSONL publication contract with explicit evidence ladders, per-study thresholds, deterministic vs. statistical interval_type, strict adjacency on ordered axes (excluding categorical comparisons from regime transitions), and full 64-char operator_sha256 provenance. Validated retrospectively on Paper 65 (2-cell slice), BSD LMFDB census (10.5281/zenodo.25535013), and ECC parameter baseline (10.5281/zenodo.25536124), with 4/4 automated contract self-tests passing.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Panzano Caballé, Mariano",
+        "affiliation": "Oasis Sovereign Node"
+      }
+    ],
+    "keywords": [
+      "Frontier Method",
+      "OVRP",
+      "reproducible research",
+      "pre-registration",
+      "regime transitions",
+      "JSON Schema",
+      "OpenTimestamps"
+    ],
+    "version": "1.0.0",
+    "license": "cc-by-4.0",
+    "imprint_publisher": "Zenodo",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "prereserve_doi": {
+      "doi": "10.5281/zenodo.25565840",
+      "recid": 25565840
+    }
+  },
+  "title": "The Frontier Method: Evidence Ladders, Falsifiable Verdicts, and Regime-Transition Maps for Computational Claims",
+  "links": {
+    "self": "https://zenodo.org/api/records/25565840",
+    "html": "https://zenodo.org/records/25565840",
+    "doi": "https://doi.org/10.5281/zenodo.25565840",
+    "parent_doi": "https://doi.org/10.5281/zenodo.25565839",
+    "badge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25565840.svg",
+    "conceptbadge": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.25565839.svg",
+    "files": "https://zenodo.org/api/records/25565840/files",
+    "bucket": "https://zenodo.org/api/files/11a92679-bdc9-41f0-914d-625ec99cb5ad",
+    "latest_draft": "https://zenodo.org/api/deposit/depositions/25565840",
+    "latest_draft_html": "https://zenodo.org/deposit/25565840",
+    "publish": "https://zenodo.org/api/deposit/depositions/25565840/actions/publish",
+    "edit": "https://zenodo.org/api/deposit/depositions/25565840/actions/edit",
+    "discard": "https://zenodo.org/api/deposit/depositions/25565840/actions/discard",
+    "newversion": "https://zenodo.org/api/deposit/depositions/25565840/actions/newversion",
+    "record": "https://zenodo.org/api/records/25565840",
+    "record_html": "https://zenodo.org/record/25565840",
+    "latest": "https://zenodo.org/api/records/25565840/versions/latest",
+    "latest_html": "https://zenodo.org/records/25565840/latest"
+  },
+  "record_id": 25565840,
+  "owner": 1492360,
+  "files": [
+    {
+      "id": "083ebac6-4979-4599-b64c-9c04b8d975e6",
+      "filename": "frontier_paper1_zenodo_bundle.zip",
+      "filesize": 8628,
+      "checksum": "4d058d06f43e13c485f4e204b0fec918",
+      "links": {
+        "self": "https://zenodo.org/api/records/25565840/files/083ebac6-4979-4599-b64c-9c04b8d975e6",
+        "download": "https://zenodo.org/api/records/25565840/draft/files/frontier_paper1_zenodo_bundle.zip/content"
+      }
+    }
+  ],
+  "state": "done",
+  "submitted": true
+}
