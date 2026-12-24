@@ -1,0 +1,36 @@
+{
+  "bound_threshold": 0.15,
+  "claim_direction": "bound_holds",
+  "created_utc": "2026-12-24T16:35:00+00:00",
+  "model": "qwen2.5:0.5b",
+  "negative_control": "forced repetitive prompt loop (must REFUTADO)",
+  "num_predict": 160,
+  "primary_metric": "repetition_rate_4gram (fraction of repeated 4-grams)",
+  "prompts": [
+    "Explain in one concise paragraph why numerical reproducibility across operating systems matters in scientific computing.",
+    "Describe in one concise paragraph how a feedback loop can cause an autonomous software agent to stall.",
+    "Summarize in one concise paragraph the trade-off between precision and speed in quantized local language models."
+  ],
+  "retrospective": false,
+  "secondary_metric": "ttr_lexical_diversity (type-token ratio: unique words / total words)",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "study_id": "PREREG_LLM_DEGENERACY_OLLAMA_V2_120GEN_2026_12_24",
+  "temperatures": [
+    0.0,
+    0.2,
+    0.5,
+    0.8
+  ],
+  "total_experimental_generations": 120
+}
