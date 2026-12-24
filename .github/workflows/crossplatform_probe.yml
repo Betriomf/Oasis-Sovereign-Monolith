@@ -1,0 +1,28 @@
+name: Cross-Platform Reproducibility Probe
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'reproducibility/probes/crossplatform_probe.py'
+      - '.github/workflows/crossplatform_probe.yml'
+
+jobs:
+  probe:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run deterministic probe
+        run: python3 reproducibility/probes/crossplatform_probe.py "reproducibility/results/ci_${{ matrix.os }}.json"
+      - name: Print canonical summary
+        run: cat "reproducibility/results/ci_${{ matrix.os }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe-${{ matrix.os }}
+          path: reproducibility/results/ci_${{ matrix.os }}.json
