@@ -1,0 +1,46 @@
+[
+  {
+    "ctx_repeats": 4,
+    "approx_words": 117,
+    "n": 10,
+    "rep_4gram_mean": 0.0,
+    "rep_4gram_ci95": [
+      0.0,
+      0.0
+    ],
+    "ttr_mean": 0.926689
+  },
+  {
+    "ctx_repeats": 12,
+    "approx_words": 333,
+    "n": 10,
+    "rep_4gram_mean": 0.0,
+    "rep_4gram_ci95": [
+      0.0,
+      0.0
+    ],
+    "ttr_mean": 0.919809
+  },
+  {
+    "ctx_repeats": 28,
+    "approx_words": 765,
+    "n": 10,
+    "rep_4gram_mean": 0.0,
+    "rep_4gram_ci95": [
+      0.0,
+      0.0
+    ],
+    "ttr_mean": 0.938047
+  },
+  {
+    "ctx_repeats": 60,
+    "approx_words": 1629,
+    "n": 10,
+    "rep_4gram_mean": 0.0,
+    "rep_4gram_ci95": [
+      0.0,
+      0.0
+    ],
+    "ttr_mean": 0.883816
+  }
+]
