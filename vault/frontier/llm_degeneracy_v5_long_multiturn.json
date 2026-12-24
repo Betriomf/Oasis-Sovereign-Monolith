@@ -1,0 +1,91 @@
+{
+  "long_512": [
+    {
+      "seed": 1,
+      "rep_4gram": 0.290865,
+      "eval_count": 512,
+      "done_reason": "length"
+    },
+    {
+      "seed": 2,
+      "rep_4gram": 0.509847,
+      "eval_count": 512,
+      "done_reason": "length"
+    },
+    {
+      "seed": 3,
+      "rep_4gram": 0.050575,
+      "eval_count": 512,
+      "done_reason": "length"
+    },
+    {
+      "seed": 4,
+      "rep_4gram": 0.041284,
+      "eval_count": 512,
+      "done_reason": "length"
+    },
+    {
+      "seed": 5,
+      "rep_4gram": 0.126147,
+      "eval_count": 512,
+      "done_reason": "length"
+    }
+  ],
+  "multiturn_5": [
+    {
+      "seed": 1,
+      "rep_4gram_per_turn": [
+        0.06015,
+        0.031746,
+        0.015625,
+        0.032,
+        0.015625
+      ],
+      "rep_4gram_full_history": 0.30643
+    },
+    {
+      "seed": 2,
+      "rep_4gram_per_turn": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rep_4gram_full_history": 0.655827
+    },
+    {
+      "seed": 3,
+      "rep_4gram_per_turn": [
+        0.03125,
+        0.086957,
+        0.086957,
+        0.086957,
+        0.086957
+      ],
+      "rep_4gram_full_history": 0.777236
+    },
+    {
+      "seed": 4,
+      "rep_4gram_per_turn": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rep_4gram_full_history": 0.750449
+    },
+    {
+      "seed": 5,
+      "rep_4gram_per_turn": [
+        0.015267,
+        0.0,
+        0.0,
+        0.016129,
+        0.170732
+      ],
+      "rep_4gram_full_history": 0.132414
+    }
+  ]
+}
