@@ -1,0 +1,16 @@
+{
+  "axis_name": "temperature",
+  "axis_values": [
+    0.0,
+    0.2,
+    0.5,
+    0.8
+  ],
+  "bound_threshold": 0.15,
+  "claim_direction": "bound_holds",
+  "created_utc": "2026-12-24T13:45:00+00:00",
+  "metric": "repetition_rate_4gram (fraction of repeated 4-grams across greedy/low-temp continuations)",
+  "negative_control": "forced repetitive prompt loop (must REFUTADO)",
+  "retrospective": false,
+  "study_id": "PREREG_LLM_DEGENERACY_OLLAMA_V1_2026_12_24"
+}

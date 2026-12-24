@@ -1,0 +1,33 @@
+{
+  "canonical_sha256_hex": "223b5f73be0ef4cb54178a88fe414e556ffbe9baca540582caa3b14d49abb6df",
+  "environment": {
+    "captured_utc": "2026-12-24T12:33:52.082750+00:00",
+    "float_info_epsilon": "0x1.0000000000000p-52",
+    "machine": "x86_64",
+    "numpy_version": null,
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "processor": "",
+    "python_compiler": "GCC 15.2.0",
+    "python_implementation": "CPython",
+    "python_version": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+    "release": "7.0.0-1024-azure",
+    "system": "Linux",
+    "threads": {
+      "MKL_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null
+    }
+  },
+  "platform_tag": "Linux_x86_64",
+  "probe_version": "1.0",
+  "results_decimal": {
+    "harmonic_sum_stdlib": 12.78329081042982,
+    "ill_conditioned_cancellation": 9.9371337890625,
+    "libm_transcendental_chain": 74443.67023296095
+  },
+  "results_ieee754_hex": {
+    "harmonic_sum_stdlib": "0x1.9910b7e3c1b59p+3",
+    "ill_conditioned_cancellation": "0x1.3dfd000000000p+3",
+    "libm_transcendental_chain": "0x1.22cbab9463280p+16"
+  }
+}
