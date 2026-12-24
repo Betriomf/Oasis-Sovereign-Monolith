@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-24T12:15:00+00:00",
+  "negative_control": {
+    "atol": 1e-09,
+    "expected_verdict": "REFUTADO",
+    "name": "synthetic_perturbation_1e-4"
+  },
+  "note_on_intervals": "Deterministic probes use interval_type='deterministic' (ci_low=ci_high=observed_diff).",
+  "platforms_policy": "auto-detected via platform.system() and platform.machine()",
+  "probes": [
+    "harmonic_sum_stdlib",
+    "libm_transcendental_chain",
+    "ill_conditioned_cancellation"
+  ],
+  "secondary_checks": [
+    "bit_exact: canonical_sha256 of IEEE-754 float.hex() outputs",
+    "numeric_equiv: bound_holds on abs_diff <= atol"
+  ],
+  "study_id": "CROSSPLATFORM_REPRO_V2_2026_12_24",
+  "tolerances_ordered": [
+    1e-06,
+    1e-09,
+    1e-12,
+    1e-15
+  ]
+}
