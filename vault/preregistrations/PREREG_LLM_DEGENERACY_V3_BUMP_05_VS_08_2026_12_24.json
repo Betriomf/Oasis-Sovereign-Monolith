@@ -1,0 +1,37 @@
+{
+  "contrast": "paired diff = rep_4gram(temp=0.5) - rep_4gram(temp=0.8)",
+  "model": "qwen2.5:0.5b",
+  "null_hypothesis": "CI95 of paired diff contains 0",
+  "num_predict": 160,
+  "prompts": [
+    "Explain in one concise paragraph why numerical reproducibility across operating systems matters in scientific computing.",
+    "Describe in one concise paragraph how a feedback loop can cause an autonomous software agent to stall.",
+    "Summarize in one concise paragraph the trade-off between precision and speed in quantized local language models.",
+    "Explain in one concise paragraph why deterministic seeding is useful when benchmarking language models.",
+    "Describe in one concise paragraph how memory limits affect local inference on consumer laptops.",
+    "Summarize in one concise paragraph the difference between syntax errors and logic errors in Python scripts."
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+  ],
+  "study_id": "PREREG_LLM_DEGENERACY_V3_BUMP_05_VS_08_2026_12_24"
+}
